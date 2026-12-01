@@ -312,5 +312,5 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 - LMArena 镜像的「最新期」可能是**残缺快照**，采用前必须验：数一下票数为 0 的行（正常期应为 0 行），并抽查榜首的价格/上下文列是否还在。2026-11-06 期就是 167 行里 71 行零票、价格与上下文列空掉，而 Elo 和置信区间与 10-19 期逐字相同（说明是沿用旧值，不是新测）——这种期一律不刷新。
 - 镜像各期是**独立 URL**：`select#date-select` 的 option value 就是路径（`./` = 最新，`./2026-10-19/` = 该期）。要复核库内旧读数，直接抓对应期的 URL，比切下拉框稳。
 - 站是 `base: "./"` 的纯静态产物，路由走 hash（`#/…`），不依赖服务端 rewrite；线上一切 404 先查 `dist/` 里的路径而不是本地 dev。
-- `yoyi.inon.space` 是一次性配置：Cloudflare 的 `inon.space` zone 加一条 CNAME 指向 `cname.vercel-dns.com`，Vercel 项目里绑这个域名；`deploy.sh` 只管发产物，不碰 DNS。
+- `yoyi.inon.space` 的解析记录已在 Cloudflare 上生效（指向 Vercel edge），域名绑在 Vercel 项目上；换项目发布只要在 Vercel 侧挪域名，不必改 DNS。`deploy.sh` 只管发产物。
 - 视觉数字最容易串口径：MMMU-Pro 有 0-shot / 4-shot / Standard 10 之分，引用必须带口径。
