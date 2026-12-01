@@ -1,0 +1,58 @@
+[
+ {
+  "id": "ideogram",
+  "name": "Ideogram",
+  "reason": "官网触发 Cloudflare 人机验证，按规范不代过验证码",
+  "url": "https://ideogram.ai/",
+  "blockedAt": "2026-10-28"
+ },
+ {
+  "id": "pika",
+  "name": "Pika",
+  "reason": "官网在浏览器与 curl 下均无响应（000）",
+  "url": "https://pika.art/",
+  "blockedAt": "2026-10-28"
+ },
+ {
+  "id": "midjourney-model",
+  "name": "Midjourney 模型条目",
+  "reason": "官网可读但没有版本号，需从 docs.midjourney.com 确认当前版本",
+  "url": "https://docs.midjourney.com/",
+  "blockedAt": "2026-10-28"
+ },
+ {
+  "id": "zhihu-sections",
+  "name": "知乎综述第 3、7 节",
+  "reason": "长文阅读强制登录，滚动与点目录均触发登录墙；需人工登录一次后补读",
+  "url": "https://zhuanlan.zhihu.com/p/2065955081925702569",
+  "blockedAt": "2026-10-28"
+ },
+ {
+  "id": "lucy-edit",
+  "name": "Lucy-Edit-Dev 目录条目",
+  "reason": "只有社区镜像（ThePun1sher/…），无官方仓库，不建目录条目",
+  "url": "https://huggingface.co/ThePun1sher/Lucy-Edit-Dev-5b",
+  "blockedAt": "2026-10-28"
+ },
+ {
+  "id": "gpt-image-25",
+  "name": "GPT Image 2.5 目录条目",
+  "reason": "openai.com 在 curl 下 403，未找到可核实的模型页",
+  "url": "https://openai.com/",
+  "blockedAt": "2026-10-28"
+ },
+ {
+  "id": "ernie-image",
+  "name": "ERNIE Image 目录条目",
+  "reason": "HF 上只有社区打包（Comfy-Org / unsloth），无百度官方仓库",
+  "url": "https://huggingface.co/Comfy-Org/ERNIE-Image",
+  "blockedAt": "2026-10-28"
+ },
+ {
+  "id": "h-jepa",
+  "name": "H-JEPA 目录条目",
+  "reason": "预印本阶段，无权重与代码，只有媒体转述",
+  "url": "",
+  "blockedAt": "2026-10-28"
+ }
+]

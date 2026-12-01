@@ -1,0 +1,7847 @@
+[
+ {
+  "id": "matrix-game-4-0",
+  "name": "Matrix-Game 4.0",
+  "org": "昆仑万维天工",
+  "teamId": "kunlun",
+  "date": "26-10-15",
+  "category": "realtime",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "单张 5090 跑 480p / 60fps，端到端 112–150ms",
+  "verdict": "本期工程价值最高：唯一「硬指标可复现 + 消费级单卡 + 完整开源」的真逐帧实时系统。",
+  "specs": [
+   {
+    "label": "模态输入",
+    "value": "键盘/鼠标动作、引擎输出的低模结构画面、动态语义 caption、自然语言（改规则走 Coding Agent）"
+   },
+   {
+    "label": "模态输出",
+    "value": "480p 实时游戏画面，60fps"
+   },
+   {
+    "label": "参数",
+    "value": "约 5B（Wan2.2 5B 改造，148 通道拼接，30 层因果 DiT）"
+   },
+   {
+    "label": "延迟",
+    "value": "官方「<150ms」，正文口径 112ms；单步去噪稳态 83fps；显存峰值 18.5 GiB"
+   },
+   {
+    "label": "对照",
+    "value": "Code World Model ≈10.2s（1×H200 141GB）、StreamRender-H3 ≈545ms（8×GB200）、AgentGarten ≈878ms（1×H100）"
+   },
+   {
+    "label": "特点",
+    "value": "引擎管世界状态与规则、Coding Agent 把自然语言编译成游戏代码、视频模型只当画师。解决「画面看起来对但规则不可靠」"
+   },
+   {
+    "label": "开源",
+    "value": "权重 + 推理代码 + 浏览器 demo + 游戏源码；训练代码未开"
+   }
+  ],
+  "note": "License 细则、refiner 路线、多人视角一致性（官方称为未来工作）都需要实测确认。",
+  "links": [
+   {
+    "label": "项目页",
+    "url": "https://matrix-game-v4-0.github.io/page/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/SkyworkAI/Matrix-Game"
+   },
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/Skywork/Matrix-Game-4.0"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（Apache-2.0，下载 770）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "Skywork/Matrix-Game-4.0",
+   "license": "Apache-2.0",
+   "downloads": 770,
+   "note": "官方 Skywork 组织，权重与推理代码均在；训练代码仍未开放"
+  },
+  "catalogId": "kunlun--matrix-game-4-0",
+  "arch": [
+   "自回归",
+   "因果生成",
+   "DiT",
+   "蒸馏",
+   "世界模型"
+  ]
+ },
+ {
+  "id": "genie-4",
+  "name": "Genie 4",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "date": "26-10-27",
+  "category": "realtime",
+  "evidence": [
+   "③"
+  ],
+  "sig": "mid",
+  "headline": "2 分钟一致性 + 原生音频 + 实时语言改世界",
+  "verdict": "信号最强、可测性最差：这一代通稿一个技术指标都没给，只有候补名单。",
+  "specs": [
+   {
+    "label": "模态输入",
+    "value": "自然语言（含运行中实时插入的编辑指令）、键盘导航/镜头、参考图"
+   },
+   {
+    "label": "模态输出",
+    "value": "实时交互视频 + 原生音频（环境音、音乐、可交互对白）"
+   },
+   {
+    "label": "参数 / 规格",
+    "value": "均未公开。分辨率与帧率官方未公布，国内媒体转述「约 24fps」属二手口径"
+   },
+   {
+    "label": "特点",
+    "value": "自由形态实时编辑；Genie 系列首次原生音频与即兴对话；一致性从约 1 分钟翻倍到 2 分钟；Gemini Omni 锚定外观，Gemini 3.8 Flash 在环内当「导演」，Gemini 4 Argon 联合 Robotics 拆解机器人任务；音视频均带 SynthID"
+   },
+   {
+    "label": "获取",
+    "value": "研究预览，仅受信测试者；后续给 AI Ultra（Project Genie）与 API 早期伙伴"
+   },
+   {
+    "label": "官方承认短板",
+    "value": "长时间后细节漂移、物体偏移；实时音频准确度、画面内文字可读性未解决"
+   }
+  ],
+  "note": "对比 Genie 3 当年给了分辨率与帧率，这代零指标零 benchmark —— 只能当方向信号，别引用数字。",
+  "links": [
+   {
+    "label": "DeepMind 发布说明",
+    "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方发布，但未公布任何技术指标"
+  },
+  "availability": {
+   "weights": "closed"
+  },
+  "catalogId": "google-deepmind--genie-4",
+  "arch": [
+   "自回归",
+   "因果生成",
+   "世界模型"
+  ]
+ },
+ {
+  "id": "hy-nomas",
+  "name": "Hy-Nomas",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "26-10-21",
+  "category": "realtime",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "段间交互 + lifelong KV cache，单张 4090 可跑",
+  "verdict": "中文报道普遍写成「实时交互」，实际是段间交互：段内不可干预。值钱的是把长程一致从训练问题变成缓存问题。",
+  "specs": [
+   {
+    "label": "模态输入",
+    "value": "文本（Qwen2.5-VL-7B-Instruct 编码）+ 相机轨迹（c2ws 4×4 + 内参 3×3，按 4 帧分组压成 64 维走 cross-attn），段间可交替"
+   },
+   {
+    "label": "模态输出",
+    "value": "720p 档视频，24fps —— 是输出播放帧率，不是生成吞吐"
+   },
+   {
+    "label": "参数",
+    "value": "未公布。54 个 double-stream MMDiT block、hidden 2048、16 头×128；latent 32 通道；解码器 PixelUMM（36 层、4096 维）"
+   },
+   {
+    "label": "能力指标",
+    "value": "8 步蒸馏（Euler ODE）；无第三方横评，自建 Hy-Nomas-Bench 280 例"
+   },
+   {
+    "label": "特点",
+    "value": "分段自回归、段边界注入指令；lifelong KV cache 跨段保留历史；相机是一等输入；LoRA 秩/α 均 256，内置电影感与双臂机器人两套适配器"
+   },
+   {
+    "label": "部署",
+    "value": "标准 8 GPU（sp_size=8）；单 4090 是降级配置：INT8 + 滑窗 + CPU offload，历史压到 18 个 latent 帧"
+   },
+   {
+    "label": "开源",
+    "value": "Apache-2.0，权重 + 推理 + 训练 + 标注代码全开"
+   }
+  ],
+  "note": "总参数量、分辨率口径（1280×704 还是 720×1280）、单卡实际延迟都待确认。",
+  "links": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/Tencent-Hunyuan/Hy-Nomas"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hy-Nomas"
+   },
+   {
+    "label": "项目主页",
+    "url": "https://hy-nomas.hy.tencent.com/"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（Apache-2.0，下载 38105）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "tencent/Hy-Nomas",
+   "license": "Apache-2.0",
+   "downloads": 38105
+  },
+  "catalogId": "tencent-hunyuan--hy-nomas",
+  "arch": [
+   "自回归",
+   "DiT",
+   "VAE / 潜空间",
+   "KV Cache",
+   "蒸馏"
+  ]
+ },
+ {
+  "id": "cosmos3-dreams",
+  "name": "Cosmos3-H-Dreams",
+  "org": "NVIDIA",
+  "teamId": "nvidia",
+  "date": "26-10-20",
+  "category": "realtime",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "动作条件手术仿真，单卡 832×480 / 30–43fps",
+  "verdict": "「动作条件 + 单卡闭环」的范式样板。领域太窄，与我们无关。",
+  "specs": [
+   {
+    "label": "模态输入",
+    "value": "初始内窥镜帧 + 机器人动作流（28 维：每臂 14 维，含平移、6D 旋转、钳口、电外科能量、摇杆）"
+   },
+   {
+    "label": "模态输出",
+    "value": "内窥镜视频 832×480"
+   },
+   {
+    "label": "参数",
+    "value": "15.17B（基于 Cosmos3-H-Embodied-Nano 16B 微调）；MoT：Qwen3-VL-8B 推理塔 + latent diffusion 专家，跑 Wan2.2 VAE latent"
+   },
+   {
+    "label": "能力指标",
+    "value": "单张 RTX PRO 6000：4 步 30fps / 2 步 43.2fps；动作对齐 10Hz；训练 4,792 例、约 1,700 万帧"
+   },
+   {
+    "label": "特点",
+    "value": "动作条件而非视频外推；Self-Forcing 蒸馏解决「训练用真帧、推理用自产帧」的误差累积；FadeMem 压缩 KV；块因果流式"
+   },
+   {
+    "label": "开源",
+    "value": "权重 + 代码同日发布，NVIDIA Open Model License 可商用"
+   }
+  ],
+  "note": "官方明确未通过面向患者的验证：视觉可信不等于生物力学正确。",
+  "links": [
+   {
+    "label": "NVIDIA 公告",
+    "url": "https://huggingface.co/blog/nvidia/cosmos3-h-dreams"
+   },
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/nvidia/Cosmos3-Nano"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（other，下载 133356）"
+  },
+  "availability": {
+   "weights": "partial",
+   "repo": "nvidia/Cosmos3-Nano",
+   "license": "other",
+   "downloads": 133356,
+   "note": "Cosmos3 系列 Nano/Edge/Super 已在 HF 开放；H-Dreams 专项检查点未检索到"
+  },
+  "catalogId": "nvidia--cosmos3-h-dreams",
+  "arch": [
+   "DiT",
+   "VAE / 潜空间",
+   "蒸馏",
+   "KV Cache",
+   "因果生成"
+  ]
+ },
+ {
+  "id": "odyssey-3",
+  "name": "Odyssey-3",
+  "org": "Odyssey",
+  "teamId": "odyssey",
+  "date": "26-10-08",
+  "category": "realtime",
+  "evidence": [
+   "②",
+   "③"
+  ],
+  "sig": "mid",
+  "headline": "Physics-IQ Verified 视频转视频 66.1（best-of-8）",
+  "verdict": "「看起来是 SOTA，其实口径有问题」的典型：66.1 是八选一采样，常规四次均值 63.37，benchmark 规则不允许用它报纪录。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 → 可交互环境；第一/第三人称导航 + 独立相机；运行中注入事件"
+   },
+   {
+    "label": "参数",
+    "value": "14B；832×480（Pro 版 1280×720）"
+   },
+   {
+    "label": "能力指标",
+    "value": "Physics-IQ Verified：v2v 66.1 best-of-8 / 基础 63.4；i2v 54.7。WorldMark 四分项占三第一，first-person real 80.6 落后 Lyra 2.0（84.4）与 AlayaWorld（83.0），且为厂商自评"
+   },
+   {
+    "label": "获取",
+    "value": "浏览器免费研究预览；API 需申请；闭源"
+   }
+  ],
+  "note": "引用 66.1 必须同时说明是 best-of-8，否则是错的。",
+  "links": [
+   {
+    "label": "产品页",
+    "url": "https://odyssey.systems/"
+   },
+   {
+    "label": "在线体验",
+    "url": "https://experience.odyssey.systems/"
+   }
+  ],
+  "verified": {
+   "level": "vendor",
+   "at": "2026-10-28",
+   "note": "厂商自评，Physics-IQ 为 best-of-8 口径"
+  },
+  "availability": {
+   "weights": "closed"
+  },
+  "catalogId": "odyssey--odyssey-3"
+ },
+ {
+  "id": "wan-3",
+  "name": "Wan 3.0 / Prime",
+  "org": "阿里",
+  "teamId": "alibaba",
+  "date": "26-08",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "AA 文生视频第 1，Elo 1173–1175（10-26 读数）",
+  "verdict": "唯一公认的通用第一。注意 Prime 是更快的变体，不是新一代。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文/图 → 视频，30s 单次、1080p"
+   },
+   {
+    "label": "价格",
+    "value": "$0.05 / $0.10 / $0.20 每秒（480p / 720p / 1080p）"
+   },
+   {
+    "label": "开放度",
+    "value": "闭源，仅 API；与开放权重的 Wan 2.x 是两条线"
+   }
+  ],
+  "baseline": true,
+  "note": "基线项，不在本期窗口内；榜单读数会漂移，引用请带日期。",
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "OpenRouter 视频模型接口（/api/v1/videos/models）核实到接口与每秒单价"
+  },
+  "availability": {
+   "weights": "closed",
+   "api": "OpenRouter alibaba/wan-3.0",
+   "price": "480p $0.05 / 720p $0.10 / 1080p $0.20 每秒（2–30s）"
+  },
+  "links": [],
+  "catalogId": "alibaba--wan-3-0",
+  "arch": [
+   "Diffusion",
+   "DiT"
+  ]
+ },
+ {
+  "id": "flux-3-max",
+  "name": "FLUX 3 Max",
+  "org": "fal × Black Forest Labs",
+  "teamId": "fal",
+  "date": "26-10-19",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "AA 图生视频第 2（1138，统计并列第 1），Physics 全榜最高",
+  "verdict": "价格是核心变量，不是能力：促销期每秒 $0.0425，比 Seedance 便宜一个数量级。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本或起始图 → 视频 + 原生音频；5–20s"
+   },
+   {
+    "label": "规格",
+    "value": "720p（可上采样 1080p）；10 秒片约 11 秒出"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA 图生视频 #2（1138）、文生视频 #4（1159）；Physics 能力全榜最高，Marketing & Advertising / Live-Action Film 用例最高"
+   },
+   {
+    "label": "价格",
+    "value": "$0.0425/s 促销（至 11-07）→ 之后 $0.17/s"
+   }
+  ],
+  "note": "促销价到期后与 MiniMax H3 的价格差会反转，做成本对比要注明读价日期。",
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "AA 榜读数 + OpenRouter 同族 FLUX 3 Video 单价"
+  },
+  "availability": {
+   "weights": "closed",
+   "note": "FLUX 3 底座闭源；同代的 FLUX 3 Image Klein 权重开放（black-forest-labs/flux-3-image-klein，128k 下载）",
+   "api": "同族 FLUX 3 Video 在 OpenRouter 有接口",
+   "price": "FLUX 3 Video 720p $0.17/s、1080p $0.29/s（Max 为 fal 后训练版，价格另计）"
+  },
+  "links": [],
+  "catalogId": "bfl--flux-3-video",
+  "catalogNote": "Max 是在 FLUX 3 底座上由 fal 后训练的版本，价格与规格与底座不同",
+  "arch": [
+   "Diffusion",
+   "DiT",
+   "Flow Matching"
+  ]
+ },
+ {
+  "id": "kling-4",
+  "name": "Kling 4.0",
+  "org": "快手可灵",
+  "teamId": "kuaishou",
+  "date": "26-10-15",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "high",
+  "headline": "30s 原生 + 10 关键帧 + 15 项多模态参考",
+  "verdict": "宣称规格与可交付规格差距最大的一代：4K / HDR / 21:9 / 2 分钟延伸 / API 全部 coming soon，且未进 AA 榜。",
+  "specs": [
+   {
+    "label": "模态输入",
+    "value": "文本、最多 10 张关键帧、15 项参考（图 ≤10 / 视频 ≤5 共 30s / 主体 ≤7）、提示词上限 8000 token"
+   },
+   {
+    "label": "模态输出",
+    "value": "单次最长 30s；双声道音频；9 语种 + 多种口音口型"
+   },
+   {
+    "label": "未落地",
+    "value": "4K / 10-bit HDR / 21:9 / 约 2 分钟续拍 / 企业 API —— 均为 coming soon"
+   },
+   {
+    "label": "获取",
+    "value": "官网全量开放；MCP + CLI 供 Agent 调用"
+   }
+  ],
+  "note": "写评估结论时规格表要分「已上线 / 即将上线」两栏，别混着引用。",
+  "links": [
+   {
+    "label": "快手 IR 发布",
+    "url": "https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kelingaixinyidaimoxingklin1g-40zhengshishangxian"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "快手 IR 公告为上线的依据；OpenRouter 无 4.0 接口，反证 API 未开"
+  },
+  "availability": {
+   "weights": "closed",
+   "api": "未上线",
+   "price": "OpenRouter 视频接口最高只到 kling-v3.0，4.0 无接口，与「API coming soon」一致"
+  },
+  "catalogId": "kuaishou--kling-4-0",
+  "arch": [
+   "Diffusion"
+  ]
+ },
+ {
+  "id": "heygen-1",
+  "name": "HeyGen Video 1",
+  "org": "HeyGen",
+  "teamId": "heygen",
+  "date": "26-10",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生视频第 3（1160），$2.40/min",
+  "verdict": "数字人这条线的价格锚点。",
+  "specs": [
+   {
+    "label": "定位",
+    "value": "数字人 / 口播视频"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA 文生视频 #3，Elo 1160"
+   },
+   {
+    "label": "价格",
+    "value": "$2.40 / min"
+   }
+  ],
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "OpenRouter 视频模型接口（/api/v1/videos/models）核实到接口与每秒单价"
+  },
+  "availability": {
+   "weights": "closed",
+   "api": "OpenRouter heygen/heygen-video-1",
+   "price": "480p $0.02 / 768p $0.036 / 2K $0.10 每秒"
+  },
+  "links": [],
+  "catalogId": "heygen--heygen-video"
+ },
+ {
+  "id": "videogen-1",
+  "name": "VideoGen Model 1",
+  "org": "VideoGen",
+  "teamId": "videogen",
+  "date": "26-10-20",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "单 prompt → 最长 10 分钟多镜头成片",
+  "verdict": "「长视频 + agent 规划」的形态信号，别当能力结论。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 / 最多 16 张参考图 → 多镜头成片，带剧本、对白、分镜规划"
+   },
+   {
+    "label": "特点",
+    "value": "联合音视频注意力，latent 空间生成；8 步适配器比 28 步基线渲染快 58.2%（内部实验）"
+   },
+   {
+    "label": "现状",
+    "value": "私有 beta，无第三方验证、无定价"
+   }
+  ],
+  "verified": {
+   "level": "vendor",
+   "at": "2026-10-28",
+   "note": "未检索到开放权重，闭源判断为间接证据"
+  },
+  "availability": {
+   "weights": "closed"
+  },
+  "links": [],
+  "catalogId": "videogen--videogen-model-1"
+ },
+ {
+  "id": "seedance-2-5",
+  "name": "Seedance 2.5",
+  "org": "字节跳动",
+  "teamId": "bytedance",
+  "date": "26-07-31",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生视频第 3–5，$34.12/min",
+  "verdict": "作为成本对照基准留着：同分数下最贵的一档。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 30s 原生 4K + 同步音频；最多 50 项多模态参考"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA 文生视频 #3–5（1158–1159）"
+   },
+   {
+    "label": "价格",
+    "value": "$34.12 / min（AA 列价）"
+   }
+  ],
+  "baseline": true,
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "OpenRouter 视频模型接口（/api/v1/videos/models）核实到接口与每秒单价"
+  },
+  "availability": {
+   "weights": "closed",
+   "api": "OpenRouter bytedance/seedance-2.5",
+   "price": "按 video token 计费（$0.0000107/token）；480p/720p，4–30s"
+  },
+  "links": [],
+  "catalogId": "bytedance--seedance-2-5",
+  "arch": [
+   "Diffusion",
+   "DiT"
+  ]
+ },
+ {
+  "id": "lucy-edit",
+  "name": "Lucy-Edit-Dev",
+  "org": "开源",
+  "teamId": "decart",
+  "date": "26-10-26",
+  "category": "video-gen",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "Wan2.2 5B + 六类编辑，非商用许可",
+  "verdict": "本地起一个编辑基线的最低成本选择，别指望它领先。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "源视频 + 文本 → 换装/加配饰、角色替换、物体替换、风格转换、改色、加物体"
+   },
+   {
+    "label": "参数",
+    "value": "5B（Wan2.2 5B + 高压缩 VAE + DiT）"
+   },
+   {
+    "label": "许可",
+    "value": "非商用（lucy-edit-dev-model-non-commercial-license-v1.0）"
+   }
+  ],
+  "kind": "edit",
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（许可见仓库，下载 738）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "ThePun1sher/Lucy-Edit-Dev-5b",
+   "downloads": 738,
+   "note": "社区镜像，非官方仓库；许可为非商用"
+  },
+  "links": [
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/ThePun1sher/Lucy-Edit-Dev-5b"
+   }
+  ],
+  "catalogId": "decart--lucy-edit"
+ },
+ {
+  "id": "gpt-image-25",
+  "name": "GPT Image 2.5（Sunburst / Flare）",
+  "org": "OpenAI",
+  "teamId": "openai",
+  "date": "26-09-08",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "Arena 文生图 1427 / 1401 前二，编辑同样前二",
+  "verdict": "通用第一，图片内文字和复杂指令跟随最强。对我们是参照物，不是工具。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "Arena T2I 1427 / 1401；Arena 编辑 1524 / 1481；AA T2I 1222 / 1207"
+   },
+   {
+    "label": "注意",
+    "value": "前二名的票数约 1.7 万，第三名有 9 万，Sunburst–Flare 之间的差距是暂定值"
+   }
+  ],
+  "baseline": true,
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "Arena / AA 双榜读数，日期 2026-10-26"
+  },
+  "availability": {
+   "weights": "closed",
+   "api": "OpenAI 官方 API",
+   "note": "OpenRouter 上有 openai/gpt-5-image（image_output $0.04），与 GPT Image 2.5 是否同一模型待确认"
+  },
+  "links": [],
+  "arch": [
+   "自回归"
+  ]
+ },
+ {
+  "id": "nano-banana-21",
+  "name": "Nano Banana 2.1",
+  "org": "Google",
+  "teamId": "google-deepmind",
+  "date": "26-10-06",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生图第 4（1160）、编辑第 4（1137），$33.6/千张",
+  "verdict": "稳定第四，不是有争议的第一。真正的问题是价格只要前代一半。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA T2I #4 1160（6,055 样本）、编辑 #4 1137；比自家前代高 34 Elo"
+   },
+   {
+    "label": "价格",
+    "value": "$0.0336 / $0.0504 / $0.113 每张（1K / 2K / 4K），约为 Nano Banana 2 的一半"
+   },
+   {
+    "label": "注意",
+    "value": "第 4–6 名只差 9 Elo，在噪声范围内，排名不等于优劣"
+   }
+  ],
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "OpenRouter 注册表核实到接口与价格（$0.03 / 张（image_output），context 65536）"
+  },
+  "availability": {
+   "weights": "closed",
+   "api": "OpenRouter google/gemini-nano-banana-2.1",
+   "price": "$0.03 / 张（image_output），context 65536"
+  },
+  "links": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/google/gemini-nano-banana-2.1"
+   }
+  ],
+  "catalogId": "google-deepmind--nano-banana-2-1",
+  "arch": [
+   "Diffusion"
+  ]
+ },
+ {
+  "id": "krea-3",
+  "name": "Krea 3",
+  "org": "Krea",
+  "teamId": "krea",
+  "date": "26-10-15",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 图像编辑 Ultra 第 5（1150.58），原生 2K 编辑 <8 秒",
+  "verdict": "专用编辑模型的性价比样本：把算力只花在你改动的区域。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文/图 → 图；区域编辑（bounding box）、最多 8 张参考图"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA 图像编辑 Ultra #5（1150.58，5,378 样本）、Fast #11；Arena 多图编辑 #4"
+   },
+   {
+    "label": "价格",
+    "value": "$0.03 / 1K、$0.06 / 2K；2K 端到端 <8 秒（厂商口径）"
+   },
+   {
+    "label": "获取",
+    "value": "API 与产品；权重不开放，自托管属企业洽谈"
+   }
+  ],
+  "note": "厂商自己的图把 Ultra 排在 #4、榜上其实是并列第 5 —— 引用按榜。",
+  "links": [
+   {
+    "label": "产品页",
+    "url": "https://www.krea.ai/krea-3"
+   }
+  ],
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "AA 图像编辑榜，日期 2026-10-20"
+  },
+  "availability": {
+   "weights": "closed",
+   "note": "HF 上只有 Krea-2（Comfy-Org/Krea-2），Krea 3 权重未开"
+  },
+  "catalogId": "krea--krea-3",
+  "arch": [
+   "Diffusion"
+  ]
+ },
+ {
+  "id": "qwen-image-2-1",
+  "name": "Qwen-Image-2.1 / 3.0-Pro",
+  "org": "阿里",
+  "teamId": "alibaba",
+  "date": "26-09-20",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "四个榜上排名最高的开源权重图像模型",
+  "verdict": "开源第一，但许可只允许研究与评估，不是「免费可商用」。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "Arena T2I #12–19、AA 各榜 19–21 名区间，开源权重里最高"
+   },
+   {
+    "label": "许可",
+    "value": "研究/评估用途，商用需另谈"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（other，下载 200640）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "Qwen/Qwen-Image-2.1",
+   "license": "other",
+   "downloads": 200640
+  },
+  "links": [
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/Qwen/Qwen-Image-2.1"
+   }
+  ],
+  "catalogId": "alibaba--qwen-image-2-1",
+  "arch": [
+   "Diffusion",
+   "DiT"
+  ]
+ },
+ {
+  "id": "seedream-5",
+  "name": "Seedream 5.0 Pro",
+  "org": "字节跳动",
+  "teamId": "bytedance",
+  "date": "26-10",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "low",
+  "headline": "Arena 文生图第 12–14（1250–1256）",
+  "verdict": "性价比路线：中游排名、票数多、单价低。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "Arena T2I 1250–1256，约 10 万票"
+   },
+   {
+    "label": "强项",
+    "value": "高分辨率与设计类用途"
+   }
+  ],
+  "verified": {
+   "level": "vendor",
+   "at": "2026-10-28",
+   "note": "榜单读数来自 Arena；未见开放权重"
+  },
+  "availability": {
+   "weights": "closed",
+   "note": "HF 未检索到官方权重（只有社区镜像）"
+  },
+  "catalogId": "bytedance--seedream-5-0-pro",
+  "arch": [
+   "Diffusion",
+   "DiT"
+  ]
+ },
+ {
+  "id": "ernie-image",
+  "name": "ERNIE Image Turbo",
+  "org": "百度",
+  "teamId": "baidu",
+  "date": "26-10",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生图 Elo 914（20 个模型里第 11）",
+  "verdict": "自家基线，公开榜上处于中后段 —— 这是要追的差距，不是能对外的成绩。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 文生图 914；同代 ERNIE Image 907"
+   },
+   {
+    "label": "同榜参照",
+    "value": "榜首 FLUX 3 Image 1117、Qwen-Image-2.1 1042"
+   }
+  ],
+  "note": "榜单口径与读取来源为第三方镜像，正式引用前需回源核对。",
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（许可见仓库，下载 86412）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "Comfy-Org/ERNIE-Image",
+   "downloads": 86412,
+   "note": "社区打包发布（另有 unsloth GGUF），官方仓库本轮未检索到"
+  },
+  "links": [
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/Comfy-Org/ERNIE-Image"
+   }
+  ],
+  "catalogId": "baidu--ernie-image",
+  "arch": [
+   "Diffusion",
+   "DiT"
+  ]
+ },
+ {
+  "id": "qwen3-vl",
+  "name": "Qwen3-VL-30B-A3B",
+  "org": "阿里通义千问",
+  "teamId": "alibaba",
+  "date": "26-10-04",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "30 亿激活对标 GPT-5-Mini；Screenspot 94.7%",
+  "verdict": "低激活成本 + 视觉 Agent：能看懂屏幕并直接操作。开源里最能打的一档。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "图 / 视频 / 屏幕 → 文本与动作；视频理解时长扩展到 2 小时以上；支持 3D Grounding"
+   },
+   {
+    "label": "参数",
+    "value": "总参 30B、激活约 3B（MoE）；同时开源 235B-A22B 的 FP8 版；另有 Instruct / Thinking 两版"
+   },
+   {
+    "label": "能力指标",
+    "value": "官方称 32 项核心能力超 Gemini 2.5-Pro 与 GPT-5；Screenspot 94.7%（第三方平台，30B 版与 235B 旗舰差 0.7 分）"
+   },
+   {
+    "label": "价格",
+    "value": "输入 $0.2 / 输出 $0.7 每百万 token（30B 档）"
+   }
+  ],
+  "note": "「超 Gemini / GPT」是厂商自述，只有 Screenspot 那一条是第三方。",
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（Apache-2.0，下载 397532）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+   "license": "Apache-2.0",
+   "downloads": 397532,
+   "api": "OpenRouter qwen/qwen3-vl-30b-a3b-instruct",
+   "price": "$0.15 / $0.60 每百万 token（入/出）"
+  },
+  "links": [
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Instruct"
+   },
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct"
+   }
+  ],
+  "catalogId": "alibaba--qwen3-vl",
+  "arch": [
+   "VLM",
+   "Transformer",
+   "MoE"
+  ]
+ },
+ {
+  "id": "wevisone",
+  "name": "WeVisOne-VL",
+  "org": "腾讯微信视觉",
+  "teamId": "tencent-wechat",
+  "date": "26-10-22",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "2B / 4B，LVIS F1 55.3（开源最好 50.7）",
+  "verdict": "一个小模型替掉「检测器 + SAM」两段流水线，9.6M 参数的像素解码器是亮点。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "图 → 开放词汇检测、计数、OCR、指代分割、alpha matting（对象级 + 像素级统一）"
+   },
+   {
+    "label": "参数",
+    "value": "2B / 4B（基于 Qwen3-VL）+ 9.6M 像素解码器"
+   },
+   {
+    "label": "能力指标",
+    "value": "LVIS F1 55.3 vs 50.7；Dense200 71.3 vs 58.7；P3M-500-NP matting MAD 7.3 vs 15.4；拒识缺失目标 96.4% vs 73.0%"
+   },
+   {
+    "label": "开源",
+    "value": "Apache-2.0，权重在 HuggingFace，arXiv 2610.31329"
+   }
+  ],
+  "note": "分数是团队自评，微调代码未放。",
+  "links": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2610.31329"
+   },
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/tencent/WeVisOne-VL-4B"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（Apache-2.0，下载 4724）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "tencent/WeVisOne-VL-4B",
+   "license": "Apache-2.0",
+   "downloads": 4724
+  },
+  "catalogId": "tencent-wechat--wevisone-vl",
+  "arch": [
+   "VLM",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "qwen3-omni",
+  "name": "Qwen3-Omni",
+  "org": "阿里",
+  "teamId": "alibaba",
+  "date": "26-10",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "音视频方向 32 项开源最佳性能",
+  "verdict": "全模态：文本、图像、音频、视频同训且互不降智，这是它真正的卖点。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 / 图 / 音频 / 视频 输入，语音与文本输出"
+   },
+   {
+    "label": "特点",
+    "value": "混合单模态与跨模态预训练，音频能力提升的同时文本与图像性能不下降"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（other，下载 637317）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+   "license": "other",
+   "downloads": 637317
+  },
+  "links": [
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+   }
+  ],
+  "catalogId": "alibaba--qwen3-omni",
+  "arch": [
+   "VLM",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "hi3d-1",
+  "name": "Hi3D V1.0",
+  "org": "Hi3D",
+  "teamId": "hi3d",
+  "date": "26-10-23",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "200 万资产训练、1536³、切片成功率 90%",
+  "verdict": "第一个「生产流程验证过」的开源 3D 模型：可打印这件事第一次被量化成指标。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "单图 → 带纹理三维网格；导出 GLB / OBJ / STL / 3MF / USDZ"
+   },
+   {
+    "label": "训练",
+    "value": "约 200 万筛选 3D 资产（原 50 万）；有效稀疏网格分辨率 1536³"
+   },
+   {
+    "label": "能力指标",
+    "value": "多视图保真与细节丰富度列报第一；3D 打印切片成功率约 90%"
+   },
+   {
+    "label": "开源",
+    "value": "代码 + 权重开源，可在适用授权下商用；第三方验证参考 96GB 级显存"
+   }
+  ],
+  "note": "「列报第一」与 90% 均为厂商标称；显存门槛是真实门槛。",
+  "links": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/hi3d-official/Hi3Dv1.0"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/hi3d-official/Hi3Dv1.0"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（other（需读 LICENSE），下载 0）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "hi3d-official/Hi3Dv1.0",
+   "license": "other（需读 LICENSE）",
+   "downloads": 0
+  },
+  "catalogId": "hi3d--hi3d-v1-0",
+  "arch": [
+   "Diffusion",
+   "VAE / 潜空间"
+  ]
+ },
+ {
+  "id": "hunyuan3d",
+  "name": "Hunyuan3D-2 / 2.1",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "26-10-14",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "权重 + 推理 + 训练脚本全开，含 Turbo / mini",
+  "verdict": "3D 开源生态最完整的一家：连训练脚本都放，mini 版能在 32GB 内存的笔电上跑。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "单图 → 高分辨率带纹理 3D 模型"
+   },
+   {
+    "label": "开放度",
+    "value": "权重、推理代码、Gradio、Blender 插件、2.1 训练脚本全开"
+   },
+   {
+    "label": "硬件",
+    "value": "mini 版可在 Apple M4 / 32GB 上运行；Turbo 与完整版差异主要在速度"
+   }
+  ],
+  "note": "复杂拓扑（表情、眨眼）精度仍不够；背面细节靠推断。",
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（other，下载 84076）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "tencent/Hunyuan3D-2.1",
+   "license": "other",
+   "downloads": 84076
+  },
+  "links": [
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-2.1"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--hunyuan3d-2",
+  "arch": [
+   "Diffusion",
+   "DiT",
+   "VAE / 潜空间"
+  ]
+ },
+ {
+  "id": "h-jepa",
+  "name": "H-JEPA",
+  "org": "AMI Labs",
+  "teamId": "ami-labs",
+  "date": "26-10-08",
+  "category": "jepa",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "分层规划：三级抽象把 AntMaze 成功率做到 HWM 的近两倍",
+  "verdict": "LeCun 离开 Meta 后最清楚的一次路线交代：把多个 JEPA 叠起来，每层规划更长的时间尺度。方向意义大于数字，论文自报且无第三方复现。",
+  "specs": [
+   {
+    "label": "提出者",
+    "value": "AMI Labs（LeCun 任执行主席，2026-03 完成 10.3 亿美元种子轮）+ 学术合作者"
+   },
+   {
+    "label": "模态",
+    "value": "视频观察 + 动作 → 潜空间状态预测，不重建像素"
+   },
+   {
+    "label": "做法",
+    "value": "每层各有状态编码器、动作编码器、预测器；自顶向下规划，高层产出子目标交给下一层；执行一小段后持续重规划"
+   },
+   {
+    "label": "能力指标",
+    "value": "FourRoom Distractors / Visual AntMaze / Push-T / OGBench Cube 四个基准；三层的 AntMaze 成功率接近 HWM 两倍，规划算力更低"
+   },
+   {
+    "label": "短板（论文自承）",
+    "value": "层数不是越多越好，收益取决于训练数据覆盖面；除 AntMaze 外没给具体百分比"
+   }
+  ],
+  "note": "预印本，需独立复现才能当参照值。下一步论文方向是把高层表征接到语言上，用自然语言下目标。",
+  "verified": {
+   "level": "vendor",
+   "at": "2026-10-28",
+   "note": "据媒体转述的预印本，未读到原文"
+  },
+  "availability": {
+   "weights": "unknown",
+   "note": "论文阶段，未见官方权重"
+  },
+  "links": [],
+  "arch": [
+   "JEPA",
+   "VAE / 潜空间"
+  ]
+ },
+ {
+  "id": "v-jepa-2-1",
+  "name": "V-JEPA 2.1",
+  "org": "Meta FAIR",
+  "teamId": "meta-fair",
+  "date": "26-03-15",
+  "category": "jepa",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "baseline": true,
+  "headline": "Ego4D 短期动作预判 7.71 mAP，真机抓取成功率 +20 点",
+  "verdict": "JEPA 路线目前最实的落地证据：把自监督目标铺到多个中间层，特征在时空上更贴地，机器人抓取直接受益。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "视频（>100 万小时）+ 图像 → 稠密时空表征；不含像素生成"
+   },
+   {
+    "label": "做法",
+    "value": "deep self-supervision（JEPA 目标施加在多个中间层）+ 稠密预测损失（可见与遮蔽 token 都参与）"
+   },
+   {
+    "label": "能力指标",
+    "value": "Ego4D 短期动作预判 7.71 mAP、EPIC-KITCHENS 40.8 Recall@5、真机抓取 +20 点、Something-Something-V2 77.7"
+   },
+   {
+    "label": "获取",
+    "value": "Meta 研究发布，arXiv:2603.14482"
+   }
+  ],
+  "note": "基线项，不在本期窗口内。数字均为 Meta 自评。",
+  "verified": {
+   "level": "official",
+   "at": "2026-10-28",
+   "note": "官方权重仓库已核实（MIT，下载 335514）"
+  },
+  "availability": {
+   "weights": "open",
+   "repo": "facebook/vjepa2-vitl-fpc64-256",
+   "license": "MIT",
+   "downloads": 335514,
+   "note": "该仓库为 V-JEPA 2 系列；2.1 的检查点以 arXiv:2603.14482 为准"
+  },
+  "links": [
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/facebook/vjepa2-vitl-fpc64-256"
+   }
+  ],
+  "catalogId": "meta-fair--v-jepa-2",
+  "catalogNote": "2.1 与 2 共用同一权重仓库系列，版本以 arXiv 为准",
+  "arch": [
+   "JEPA",
+   "Transformer",
+   "VAE / 潜空间"
+  ]
+ },
+ {
+  "id": "vidu-s2-avatar",
+  "name": "Vidu S2-Avatar",
+  "org": "生数科技",
+  "teamId": "shengshu",
+  "date": "26-09",
+  "category": "realtime",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "StreamEval 数字人对话 88.98 第一，虚拟人表演 76.71 第一",
+  "verdict": "实时交互里数字人这条线目前最强的一档：音画同步 99.60、稳定性 97.25、身份一致 86.12。但它的指令跟随只有 36.90，且已是七个参评模型里的最高值——说明「保持住」已经解决，「听懂并照做」还没有。榜单持续更新，引用前回源确认当日数字。",
+  "specs": [
+   {
+    "label": "任务表现",
+    "value": "数字人对话 88.98（站点把 overall 标为 undetermined）；虚拟人表演 76.71"
+   },
+   {
+    "label": "分项",
+    "value": "音画同步 99.60 / 稳定性 97.25 / 身份一致性 86.12 / 指令跟随 36.90"
+   },
+   {
+    "label": "输入",
+    "value": "语音指令、文字指令、参考图、源视频帧，按时间轴分批释放"
+   },
+   {
+    "label": "评测",
+    "value": "StreamEval（清华 + NVIDIA + CMU + Berkeley + Princeton + NUS），300 用例 / 38 模型"
+   }
+  ],
+  "note": "绝对分高的是「保持类」指标，指令类指标整体偏低；换任务时指令跟随仍是 36.90，不要跨任务引用综合分。",
+  "links": [
+   {
+    "label": "StreamEval 榜单",
+    "url": "https://streameval.ai"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "note": "商业闭源，官网 www.vidu.cn"
+  },
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "StreamEval 第三方实测榜（2026-10）"
+  },
+  "catalogId": "shengshu--vidu-s2-s2-avatar",
+  "arch": [
+   "Diffusion"
+  ]
+ },
+ {
+  "id": "happyoyster-1",
+  "name": "HappyOyster 1.0 Adventure",
+  "org": "阿里",
+  "teamId": "alibaba",
+  "date": "26",
+  "category": "realtime",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "世界生成画质 58.34、稳定性 56.67 双项最高，但指令跟随仅 5.56",
+  "verdict": "这一轮最值得看的反面样本：画质与稳定性都做到该任务第一，指令跟随却只有 5.56、连续性 2.78。它证明「生成得好看」和「能按指令改变世界」是两种能力，不能互相替代。",
+  "specs": [
+   {
+    "label": "任务表现",
+    "value": "StreamEval 世界生成：画质 58.34（最高）、稳定性 56.67（最高）、指令跟随 5.56、连续性 2.78"
+   },
+   {
+    "label": "评测",
+    "value": "StreamEval 世界生成任务，文本与图像条件统一排名"
+   }
+  ],
+  "note": "如果只看画质榜会严重高估它；实时交互场景下它是当前最典型的「能动但不受控」。",
+  "links": [
+   {
+    "label": "StreamEval 榜单",
+    "url": "https://streameval.ai"
+   }
+  ],
+  "availability": {
+   "weights": "closed"
+  },
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "StreamEval 第三方实测榜（2026-10）"
+  },
+  "catalogId": "alibaba--happyoyster-1-0-adventure",
+  "arch": [
+   "Diffusion",
+   "因果生成"
+  ]
+ },
+ {
+  "id": "memflow",
+  "name": "MemFlow",
+  "org": "学术",
+  "teamId": "hku",
+  "date": "26",
+  "category": "realtime",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "StreamEval 世界生成综合 33.36，该任务最高",
+  "verdict": "「世界生成」任务的当前第一名只有 33.36 分。这个绝对分说明的不是 MemFlow 弱，而是整个实时世界生成还在早期——和数字人任务动辄 90 分形成鲜明对比。",
+  "specs": [
+   {
+    "label": "任务表现",
+    "value": "StreamEval 世界生成综合 33.36（该任务最高）"
+   },
+   {
+    "label": "口径",
+    "value": "四维十指标等权，0–100；五类任务分别排名不合并"
+   }
+  ],
+  "note": "引用「第一」时必须带上 33.36 这个绝对值，否则会误导读成接近可用。",
+  "links": [
+   {
+    "label": "StreamEval 榜单",
+    "url": "https://streameval.ai"
+   }
+  ],
+  "availability": {
+   "weights": "unknown"
+  },
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "StreamEval 第三方实测榜（2026-10）"
+  },
+  "catalogId": "hku--memflow"
+ },
+ {
+  "id": "matrix-game-3-5",
+  "name": "Matrix-Game 3.5",
+  "org": "昆仑万维天工",
+  "teamId": "kunlun",
+  "date": "26",
+  "category": "realtime",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "StreamEval 世界生成连续性 34.50，该子项最高",
+  "verdict": "4.0 的上一代。它在「连续性」这个子项上拿到该任务最高，说明昆仑万维这条「引擎管状态」的路线在长时序稳定上确有优势，只是综合分仍被指令跟随拖住。",
+  "specs": [
+   {
+    "label": "任务表现",
+    "value": "StreamEval 世界生成连续性 34.50（子项最高）"
+   },
+   {
+    "label": "关系",
+    "value": "Matrix-Game 4.0 的前代，4.0 主打开源 + 单卡实时"
+   }
+  ],
+  "note": "与 4.0 并列比较时注意：3.5 的可控性分数不代表 4.0 的表现。",
+  "links": [
+   {
+    "label": "StreamEval 榜单",
+    "url": "https://streameval.ai"
+   }
+  ],
+  "availability": {
+   "weights": "unknown"
+  },
+  "verified": {
+   "level": "third-party",
+   "at": "2026-10-28",
+   "note": "StreamEval 第三方实测榜（2026-10）"
+  },
+  "catalogId": "kunlun--matrix-game-3-5",
+  "arch": [
+   "自回归",
+   "因果生成",
+   "DiT",
+   "世界模型"
+  ]
+ },
+ {
+  "id": "z-image",
+  "name": "Z-Image",
+  "org": "Tongyi-MAI（阿里通义）",
+  "teamId": "alibaba",
+  "date": "25-11-25",
+  "category": "image-gen",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "6B 单流 DiT，8 步蒸馏、H800 亚秒级，16GB 消费卡可跑（25-11-25 开源，Apache-2.0）",
+  "verdict": "效率与中文文字两条专项都站得住：6B 体量 + 8 NFE 是开源侧最省的可用配置，中英双语长文本渲染是其最强差异化。但榜位说法互相打架（二手页分别写 #1 开源 / #4 / 第 8），AA 开源子榜当期 top20 里根本没有它的行，只能按厂商口径记 B。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "6B，S³-DiT（文本 / 语义视觉 token / VAE token 拼成统一流）"
+   },
+   {
+    "label": "推理",
+    "value": "Decoupled-DMD 蒸馏至 8 NFE；官方称 H800 亚秒级，16GB 显存可运行"
+   },
+   {
+    "label": "特色",
+    "value": "原生中英双语文字渲染；官方词错率 0.072（对比 FLUX.2-dev 0.143）"
+   },
+   {
+    "label": "开源",
+    "value": "权重 Apache-2.0，HF 74.1 万下载 / 5522 likes"
+   }
+  ],
+  "note": "引用坑：多家转售页把「AA 开源第一」写成不同名次（#1/#4/第 8），且 AA 开源子榜当期无其行；论文自评表（LongText-Bench 0.935/0.936 居 Qwen-Image 之后第 2）是唯一可核口径。团队归属易混：Tongyi-MAI 与 Qwen 是两条线。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+   },
+   {
+    "label": "开源权重榜（AA Image Arena 口径）",
+    "url": "https://theopenweights.com/leaderboards/text-to-image"
+   }
+  ],
+  "catalogId": "alibaba--z-image",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "qwen-image",
+  "name": "Qwen-Image",
+  "org": "Qwen（阿里）",
+  "teamId": "alibaba",
+  "date": "25-08-02",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "AA 开源文生图 Elo 903，20 个模型第 13（26-10-23 快照）",
+  "verdict": "2025-08 的开源标杆，如今在自家产品线里已被 Qwen-Image-2.1/3.0-Pro 全面取代，AA 开源子榜掉到第 13。机制值得记：MMDiT 双流 + 中文文字渲染是国产开源第一次在文字维度追平闭源。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "20B MMDiT"
+   },
+   {
+    "label": "榜单",
+    "value": "AA 开源子榜 903（#13/20）；LMArena 同族 qwen-image-2512 1131"
+   },
+   {
+    "label": "开源",
+    "value": "Apache-2.0，HF 32.5 万下载 / 2686 likes"
+   }
+  ],
+  "note": "同一 id 下混了多代（Qwen-Image / 2512 / 2.0 / 2.1 / 3.0-Pro），LMArena 分行、AA 分行，读榜时必须核准到具体版本号。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen-Image"
+   },
+   {
+    "label": "开源权重榜",
+    "url": "https://theopenweights.com/leaderboards/text-to-image"
+   }
+  ],
+  "catalogId": "alibaba--qwen-image",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "qwen-image-edit",
+  "name": "Qwen-Image-Edit",
+  "org": "Qwen（阿里）",
+  "teamId": "alibaba",
+  "date": "25-08-17",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "LMArena 图像编辑 1241、202 万票，开源单图编辑第 2（26-10-20）",
+  "verdict": "票数最高、采用度最广的开源编辑模型，与 2511（1233）在置信区间内并列，属开源编辑第一梯队；但离头部闭源（hunyuan-image-3.0-instruct 1302 / 总榜 1312）差约 70 Elo，没有独立优势。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "LMArena 图像编辑 1241（总榜 #38，开源单图编辑 #2）；2511 为 1233"
+   },
+   {
+    "label": "输入输出",
+    "value": "图文指令编辑，支持局部重绘与文字保形"
+   },
+   {
+    "label": "开源",
+    "value": "Apache-2.0，HF 13.5 万下载 / 2562 likes"
+   }
+  ],
+  "note": "总榜名次（#38）与「开源第 2」并存，同一模型两种读法，写 headline 必须点明是哪个子榜。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen-Image-Edit"
+   },
+   {
+    "label": "LMArena 图像编辑榜（开源子榜，26-08-08 期）",
+    "url": "https://www.aitntnews.com/arena/image/image_edit/single_image_edit_open_source/2026-08-08"
+   }
+  ],
+  "catalogId": "alibaba--qwen-image-edit",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "qwen-image-edit-2509",
+  "name": "Qwen-Image-Edit-2509",
+  "org": "Qwen（阿里）",
+  "teamId": "alibaba",
+  "date": "25-09-22",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "HF 50.5 万下载 / 1264 likes（Apache-2.0），主流编辑榜无独立行",
+  "verdict": "榜单把 Qwen-Image-Edit 与 2511 分行，2509 这个中间版本没有独立可复核读数，拿不到可比读数。下载量高说明社区在用，但用量不等于能力。",
+  "specs": [
+   {
+    "label": "定位",
+    "value": "Qwen-Image-Edit 的 2025-09 月度更新，主要改进一致性"
+   },
+   {
+    "label": "开源",
+    "value": "Apache-2.0，HF 50.5 万下载"
+   }
+  ],
+  "note": "月度版本号（2509/2511）在榜单上常被折叠成一个 Qwen-Image-Edit 行，做时间序列对比时会重复计数。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen-Image-Edit-2509"
+   }
+  ],
+  "catalogId": "alibaba--qwen-image-edit-2509",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "qwen-image-edit-2511",
+  "name": "Qwen-Image-Edit-2511",
+  "org": "Qwen（阿里）",
+  "teamId": "alibaba",
+  "date": "25-12-17",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "LMArena 编辑 1233–1237；开源多图编辑 1174（第 4）、多图文字编辑 1169（第 3）",
+  "verdict": "Qwen 开源编辑的最新一版，单图、多图、文字三张子榜都在开源前三，且把常用社区 LoRA 直接并进底座。但三张子榜都落后 FLUX.2 [dev]（1224 / 1202 / 1228）与 HunyuanImage 3.0 Instruct，属于「并列而非领先」。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "编辑总榜 1233（#40）；开源多图编辑 1174（#4）；多图文字编辑 1169（#3）"
+   },
+   {
+    "label": "改进",
+    "value": "人脸 / 多人身份保持、光照与视角控制，内置社区 LoRA"
+   },
+   {
+    "label": "开源",
+    "value": "Apache-2.0，HF 20.3 万下载 / 1506 likes"
+   }
+  ],
+  "note": "同一模型在「单图 / 多图 / 多图文字」三张子榜上名次不同（#3 / #4 / 总榜 #40），只报一个名次会误导。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
+   },
+   {
+    "label": "LMArena 多图编辑·开源子榜（26-10-20）",
+    "url": "https://aitntnews.com/arena/image/image_edit/multi_image_edit_open_source"
+   }
+  ],
+  "catalogId": "alibaba--qwen-image-edit-2511",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "flux-3-image-klein-comfy",
+  "name": "FLUX.3-klein",
+  "org": "Black Forest Labs",
+  "teamId": "bfl",
+  "date": "26-10-13",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "AA 图像 Arena 1043，开放权重第 2，仅次于 FLUX 3 Image（1117）（26-10-23）",
+  "verdict": "BFL 最新一代的开放权重小尺寸版，发布两周就爬到开源第 2，是当前最强的可下载 FLUX。但与同门满血版差 74 Elo，且许可证不是 Apache（HF 标 other），「开放」的商用边界要单独核。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "AA 图像 Arena 1043（开源 #2/20）；同门 FLUX 3 Image 1117（#1）"
+   },
+   {
+    "label": "时间",
+    "value": "26-10-13 上线，HF 12.8 万下载 / 749 likes"
+   },
+   {
+    "label": "许可",
+    "value": "HF cardData 为 other，非 Apache-2.0（需逐条核对商用条款）"
+   }
+  ],
+  "note": "许可证陷阱：FLUX 系「开放权重」≠ 可商用，klein 4B 那支是 Apache-2.0，这支不是。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein"
+   },
+   {
+    "label": "开源权重榜",
+    "url": "https://theopenweights.com/leaderboards/text-to-image"
+   }
+  ],
+  "catalogId": "bfl--flux-3-image-klein-comfy",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "flux-2-klein",
+  "name": "FLUX.2-klein",
+  "org": "Black Forest Labs",
+  "teamId": "bfl",
+  "date": "26-01-14",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "编辑榜 1166–1184（开源多图 #5 / 卡通开源 #7），文生图 837（AA 开源 #16）",
+  "verdict": "典型的能力错位：4B 小模型在编辑任务上还能咬住第一梯队（1166–1184），纯文生图只有 837，排在开源第 16。选它当编辑骨架、别当生成底座。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "4B，Apache-2.0"
+   },
+   {
+    "label": "榜单",
+    "value": "开源多图编辑 1166（#5）、卡通开源编辑 1184（#7）、AA 文生图 837（#16/20）"
+   },
+   {
+    "label": "体量",
+    "value": "HF 61.9 万下载 / 187 likes"
+   }
+  ],
+  "note": "klein 有 4B / 9B 两支，榜单常只写「FLUX.2 [klein]」，4B 与 9B 差 35–80 Elo，不能混引。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B"
+   },
+   {
+    "label": "开源权重榜",
+    "url": "https://theopenweights.com/leaderboards/text-to-image"
+   }
+  ],
+  "catalogId": "bfl--flux-2-klein",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "flux-2-dev",
+  "name": "FLUX.2-dev",
+  "org": "Black Forest Labs",
+  "teamId": "bfl",
+  "date": "25-11-22",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "开源多图文字编辑 1228 第一，多图编辑 1202 第二，单图编辑 1224（26-10-06）",
+  "verdict": "在「开源多图 + 文字渲染」这个细分里是当期第一，压过 Qwen-Image-Edit-2511（1169）与自家 klein 9B（1198）。文生图侧 AA 1000、开源第 4，说明它的强项确实在编辑链路而不是出图。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "多图文字编辑开源 1228（#1）；多图编辑开源 1202（#2）；单图编辑 1224；AA 文生图 1000（#4/20）"
+   },
+   {
+    "label": "许可",
+    "value": "非商用许可（HF 标 other），权重 33.8 万下载 / 2462 likes"
+   }
+  ],
+  "note": "dev 版是研究许可，「开源」三字对外表述要带许可说明；商用需买 pro/max。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.2-dev"
+   },
+   {
+    "label": "LMArena 多图文字编辑·开源子榜（26-10-06）",
+    "url": "https://aitntnews.com/arena/image/image_edit/multi_image_edit_text_rendering_open_source"
+   }
+  ],
+  "catalogId": "bfl--flux-2-dev",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "flux-2-small-decoder",
+  "name": "FLUX.2-small-decoder",
+  "org": "Black Forest Labs",
+  "teamId": "bfl",
+  "date": "26-04-06",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "HF 17.9 万下载 / 187 likes（Apache-2.0），无任何独立榜单行",
+  "verdict": "这不是一个可单独评测的生成模型，而是给 FLUX.2 latent 配的小尺寸解码器组件，任何榜单都不会单独列它。归进模型清单属分类错误，应移到组件/工具层。",
+  "specs": [
+   {
+    "label": "性质",
+    "value": "VAE / 解码器组件，需配 FLUX.2 主干 latent 使用"
+   },
+   {
+    "label": "许可",
+    "value": "Apache-2.0"
+   }
+  ],
+  "note": "口径坑：HF pipeline_tag 被标成 image-to-image，容易被当成编辑模型收进目录。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.2-small-decoder"
+   }
+  ],
+  "catalogId": "bfl--flux-2-small-decoder",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "flux-1-kontext-dev",
+  "name": "FLUX.1-Kontext-dev",
+  "org": "Black Forest Labs",
+  "teamId": "bfl",
+  "date": "25-05-28",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "HF 33.4 万下载 / 2922 likes，2025 年开源编辑标杆，当前榜无 dev 行",
+  "verdict": "把「指令式图像编辑」做成开源范式的是它，但 2026 年的编辑榜只剩 Kontext Pro 一行，dev 权重没有独立读数，无法按现有口径定档。",
+  "specs": [
+   {
+    "label": "定位",
+    "value": "上下文感知的指令编辑（非掩码重绘）"
+   },
+   {
+    "label": "榜单",
+    "value": "LMArena 编辑榜仅有 FLUX.1 Kontext Pro 行，dev 未单列"
+   }
+  ],
+  "note": "Pro / dev 是两个被测对象，用 Pro 的名次代表 dev 属于换主体引用。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev"
+   }
+  ],
+  "catalogId": "bfl--flux-1-kontext-dev",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hunyuanimage-3-0",
+  "name": "HunyuanImage-3.0",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "25-09-25",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "开源单图编辑 1302 第一（26-08-08 期），编辑总榜 1312 第 9（26-10-19）",
+  "verdict": "开源侧图像编辑的天花板：1302 分在单图编辑开源子榜压过 Qwen-Image-Edit 系（1241/1235），总榜第 9 也是国产最高。但文生图只有 989（AA 开源 #7），强项明确在「改图」不在「出图」。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "开源单图编辑 1302（#1）；编辑总榜 1312（#9，国产最高）；AA 文生图 989（#7/20）"
+   },
+   {
+    "label": "票数",
+    "value": "单图编辑 30.8 万票（±3），总榜口径 27.8 万票"
+   },
+   {
+    "label": "开源",
+    "value": "权重在 HF（tencent/HunyuanImage-3.0-Instruct），3.9 万下载 / 1062 likes"
+   }
+  ],
+  "note": "「开源编辑第一」与「文生图第 7」是同一个模型的两面，只报其一都会失真。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HunyuanImage-3.0-Instruct"
+   },
+   {
+    "label": "LMArena 单图编辑·开源子榜（26-08-08）",
+    "url": "https://www.aitntnews.com/arena/image/image_edit/single_image_edit_open_source/2026-08-08"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--hunyuanimage-3-0",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hunyuanimage-2-1",
+  "name": "HunyuanImage 2.1",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "25-09-05",
+  "category": "image-gen",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "自评 SSAE + GSB 人评：对 Seedream 3.0 相对胜率 −1.36%，对 Qwen-Image +2.89%",
+  "verdict": "被 3.0 完全取代的一代，权重几乎无人部署（下载 245），也进不了任何第三方榜。留档意义大于选型意义。（复核：原无可核实分值 的 verdict 只提「下载 245、进不了第三方榜」，未提卡内的量化结论。实查该卡正文用 SSAE（3,500 个要点、12 类，MLLM 打分）与 GSB 人评给出数字：对闭源 Seedream 3.0 相对胜率 −1.36%（基本打平），对开源 Qwen-Image +2.89%。这正是站点 该级别「与第一梯队统计上并列、但无独立优势」的定义，② 封顶 C。注意下载量确实极低，「已被 3.0 取代、选型价值有限」的判断仍然成立，只是不该记作「不可测」。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "开源权重（腾讯混元），HF 下载约 245 / likes 654"
+   },
+   {
+    "label": "对 Seedream 3.0（闭源）",
+    "value": "GSB 相对胜率 −1.36%"
+   },
+   {
+    "label": "对 Qwen-Image（开源）",
+    "value": "GSB 相对胜率 +2.89%"
+   },
+   {
+    "label": "评测方法",
+    "value": "SSAE（3500 要点 / 12 类，MLLM 自动打分）+ GSB 人评"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 厂商自评（对照组为厂商自行组织的评测，无第三方榜位）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。",
+  "links": [
+   {
+    "label": "HF 模型卡（SSAE / GSB 评测段）",
+    "url": "https://huggingface.co/tencent/HunyuanImage-2.1"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--hunyuanimage-2-1",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "glm-image",
+  "name": "GLM-Image",
+  "org": "智谱",
+  "teamId": "zhipu",
+  "date": "26-01-08",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "AA 开源文生图 Elo 885，20 个模型第 15（26-10-23）",
+  "verdict": "在开源子榜处中下游，落后同为国产开源的 ERNIE Image（907）与 Qwen Image（903）。机制可看：把图像生成接进自家 GLM 多模态栈，中文场景适配是它的卖点。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "AA 开源子榜 885（#15/20）"
+   },
+   {
+    "label": "开源",
+    "value": "MIT，HF 6482 下载 / 1125 likes（likes 明显高于下载，属「关注多、部署少」）"
+   }
+  ],
+  "note": "likes/downloads 比高达 0.17，是典型的「发布热度 ≠ 实际使用」，别用 likes 排序。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/zai-org/GLM-Image"
+   },
+   {
+    "label": "开源权重榜",
+    "url": "https://theopenweights.com/leaderboards/text-to-image"
+   }
+  ],
+  "catalogId": "zhipu--glm-image",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "cogview4-6b",
+  "name": "CogView4-6B",
+  "org": "智谱",
+  "teamId": "zhipu",
+  "date": "25-03-03",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "Apache-2.0，HF 3825 下载 / 258 likes，无第三方榜行",
+  "verdict": "国产开源里较早做中文文字渲染的一支，但当前任何主流榜都没有它的读数，无法定档。它被 GLM-Image 取代后下载量极低，已无选型价值。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "6B DiT"
+   },
+   {
+    "label": "体量",
+    "value": "HF 3825 下载 / 258 likes"
+   }
+  ],
+  "note": "论文里的 DPG-Bench / 中文文字指标均为自评，且未进第三方榜。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/zai-org/CogView4-6B"
+   }
+  ],
+  "catalogId": "zhipu--cogview4-6b",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "step1x-edit",
+  "name": "Step1X-Edit",
+  "org": "阶跃星辰",
+  "teamId": "stepfun",
+  "date": "25-04-23",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "Apache-2.0，HF 226 下载 / 335 likes，编辑榜仅在「落后 Qwen/FLUX」的叙述中被提到",
+  "verdict": "属于 2025 年那批开源指令编辑模型，现已被 Qwen-Image-Edit 与 FLUX.2 系甩开；第三方榜只有定性描述没有可比分值，因此没有可比分值。",
+  "specs": [
+   {
+    "label": "定位",
+    "value": "指令式图像编辑（生成 + 编辑统一）"
+   },
+   {
+    "label": "体量",
+    "value": "HF 226 下载 / 335 likes（部署极少）"
+   }
+  ],
+  "note": "榜评里出现它时通常只写「领先于 step1x-edit 等」，这类「被当作下界」的引用不能反推名次。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/stepfun-ai/Step1X-Edit"
+   }
+  ],
+  "catalogId": "stepfun--step1x-edit",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "joyai-image-edit-diffusers",
+  "name": "JoyAI-Image-Edit",
+  "org": "京东（jdopensource）",
+  "teamId": "jd",
+  "date": "26-04-10",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "mid",
+  "headline": "Apache-2.0，HF 9.1 万下载 / 仅 23 likes，图像编辑榜无行",
+  "verdict": "下载量与 likes 严重背离（9.1 万 vs 23），说明是批量拉取而非社区认可；图像侧没有第三方读数。同门 JoyAI-Video-Edit 反而进了 StreamEval 并拿到 Preservation 第一，这条线的强项在视频不在图像。",
+  "specs": [
+   {
+    "label": "体量",
+    "value": "HF 9.1 万下载 / 23 likes"
+   },
+   {
+    "label": "同门",
+    "value": "JoyAI-Video-Edit：StreamEval 指令编辑 Preservation 83.33（全场最高）"
+   }
+  ],
+  "note": "高下载 + 极低 likes 是镜像/批量拉取的典型指纹，别当作采用度证据。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/jdopensource/JoyAI-Image-Edit-Diffusers"
+   }
+  ],
+  "catalogId": "jd--joyai-image-edit-diffusers",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "animagine-xl-4-0",
+  "name": "Animagine XL 4.0",
+  "org": "Cagliostro Lab",
+  "teamId": "cagliostrolab",
+  "date": "25-01-10",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "SDXL 二次元微调，HF 76.6 万下载 / 565 likes（OpenRAIL++），不进通用榜",
+  "verdict": "二次元专项里知名度很高，但它是 SDXL 时代的社区微调，通用图像 Arena 不会收录，也没有可复核的专项榜。风格类目无法用现有第三方口径定档。",
+  "specs": [
+   {
+    "label": "基座",
+    "value": "SDXL（2025-01 发布，属上一代架构）"
+   },
+   {
+    "label": "体量",
+    "value": "HF 76.6 万下载 / 565 likes"
+   },
+   {
+    "label": "许可",
+    "value": "OpenRAIL++（带使用限制条款）"
+   }
+  ],
+  "note": "动漫/风格类微调普遍缺席通用榜，「无榜」不等于「弱」，但目前确实不可测。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/cagliostrolab/animagine-xl-4.0"
+   }
+  ],
+  "catalogId": "cagliostrolab--animagine-xl-4-0",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "midjourney-v7",
+  "name": "Midjourney V7",
+  "org": "Midjourney",
+  "teamId": "midjourney",
+  "date": "25-04-04",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "闭源订阅制、无公开 API，不进 AA / LMArena 主榜（V7 期）",
+  "verdict": "美学标杆，但「不可测」是结构性的：只走订阅、无公开 API 端点，盲测榜无法取样。后续 V8 才出现在 AA 榜（1212 一档），说明缺席是产品形态导致而非能力不足。",
+  "specs": [
+   {
+    "label": "获取方式",
+    "value": "仅订阅（$10–120/月），无公开 API"
+   },
+   {
+    "label": "榜位",
+    "value": "V7 期未进 AA / LMArena；V8 已出现在 AA 榜并被标为「不在 AA」之外的例外"
+   }
+  ],
+  "note": "引用坑：二手文章常把「Midjourney 未上榜」写成「能力不够」，实际是无 API 无法参与盲测。",
+  "links": [
+   {
+    "label": "产品页",
+    "url": "https://www.midjourney.com/"
+   }
+  ],
+  "catalogId": "midjourney--v7",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "ideogram-4",
+  "name": "Ideogram 4",
+  "org": "Ideogram",
+  "teamId": "ideogram",
+  "date": "26-06-03",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "LMArena 文生图 1200（第 20，7.29 万票），文字渲染为全场最强档",
+  "verdict": "排版/文字这个细分的第一梯队：9.3B 开放权重，OCR 准确率约 0.97，是唯一能在图内长文本上稳定对标的开放模型。整体名次只有第 20，属「专项强、通用中游」。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "LMArena 文生图 1200（#20/82，72,865 票，±4）；9 月快照 1204"
+   },
+   {
+    "label": "参数",
+    "value": "9.3B，开放权重（HF 7.2 万下载 / 859 likes）"
+   },
+   {
+    "label": "专项",
+    "value": "图内文字渲染 OCR ≈0.97；原生 2K；JSON 结构化提示"
+   }
+  ],
+  "note": "「开放权重」但 HF 标 other 许可，商用需回官方条款；且 Quality 与 Turbo 评级在榜上是同一行，价格差 3 倍。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/ideogram-ai/ideogram-4-fp8"
+   },
+   {
+    "label": "LMArena 文生图榜（26-10-26）",
+    "url": "https://whatisthelatest.ai/leaderboards"
+   },
+   {
+    "label": "二手横评（AA/OCR 数据出处）",
+    "url": "https://aiwiki.ai/wiki/best_ai_image_generators/revisions/1"
+   }
+  ],
+  "catalogId": "ideogram--4",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "recraft-v4",
+  "name": "Recraft V4",
+  "org": "Recraft",
+  "teamId": "recraft",
+  "date": "26-02-01",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "LMArena 文生图 1169（V4.1 Utility Pro，第 24，26-10-26）",
+  "verdict": "矢量这条细分没有对手：唯一能直出可编辑 SVG 的模型，品牌风格锁定与设计资产一致性是它的护城河。通用名次第 24 说明它不追写实，只吃设计工作流。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "LMArena 文生图 1169（V4.1 Utility Pro，#24）"
+   },
+   {
+    "label": "专项",
+    "value": "原生可编辑 SVG 矢量输出、品牌风格（style lock）、图标/logo 资产"
+   },
+   {
+    "label": "价格",
+    "value": "$0.035/张起，Pro 档 $0.21"
+   }
+  ],
+  "note": "榜单里 V4 与 V4.1 混行，且 Utility / Pro 是不同档，名次引用必须带到评级。",
+  "links": [
+   {
+    "label": "LMArena 文生图榜（26-10-26）",
+    "url": "https://whatisthelatest.ai/leaderboards"
+   }
+  ],
+  "catalogId": "recraft--v4",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "firefly-image-model-5",
+  "name": "Adobe Firefly Image Model 5",
+  "org": "Adobe",
+  "teamId": "adobe",
+  "date": "25-10-28",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "mid",
+  "headline": "闭源、随 CC 分发，4MP 原生 + 分层编辑；无稳定可复核榜位",
+  "verdict": "卖点是合规而非分数：训练数据可商用、直接嵌 Photoshop 分层工作流。但它没有稳定的第三方榜行（二手聚合页转述的 1191 无法回溯到榜单快照），按规则只能无可核实分值。",
+  "specs": [
+   {
+    "label": "能力",
+    "value": "4MP 原生、分层/生成式填充、商用安全训练"
+   },
+   {
+    "label": "获取",
+    "value": "Adobe CC 订阅 / Firefly Services 企业计价，无独立 API 榜单入口"
+   }
+  ],
+  "note": "「商用安全」是法务属性不是能力指标，不能用它抬档；1191 这类数字来自二手聚合页，不可复核。",
+  "links": [
+   {
+    "label": "产品页",
+    "url": "https://www.adobe.com/products/firefly.html"
+   }
+  ],
+  "catalogId": "adobe--firefly-image-model-5",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "seedream-4-0",
+  "name": "Seedream 4.0",
+  "org": "字节跳动 Seed",
+  "teamId": "bytedance",
+  "date": "25-09-09",
+  "category": "image-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "LMArena 编辑 1216（High Res），文生图 1140；已被自家 5.0 Pro 全面超越",
+  "verdict": "统一的生成+编辑架构在编辑侧仍有竞争力（1216，落在闭源中游），但文生图只有 1140、编辑榜 1014（AA 口径），与 5.0 Pro（1250 / 1107）差一个身位。同门 5.0 Pro 已判 D，此条按「并列中游」给 C。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "LMArena 编辑 1216（High Res，fal）/ 1210；文生图 seedream-4-2k 1140"
+   },
+   {
+    "label": "能力",
+    "value": "文生图 + 编辑统一、4K 直出、多图参考"
+   }
+  ],
+  "note": "「4K 直出」是厂商口径，Arena 上的输出分辨率评级与官方宣称不一定一致。",
+  "links": [
+   {
+    "label": "LMArena 文生图榜（26-10-26）",
+    "url": "https://whatisthelatest.ai/leaderboards"
+   }
+  ],
+  "catalogId": "bytedance--seedream-4-0",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "meitu-qixiang-v6",
+  "name": "美图奇想大模型 V6",
+  "org": "美图",
+  "teamId": "meitu",
+  "date": "26-06-17",
+  "category": "image-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "闭源 MoE、多模态输入，无公开权重亦无第三方榜行",
+  "verdict": "只有官方发布稿的定性描述（MoE、视觉决策、多模态输入），没有参数量、没有榜位、没有可复现指标，不具备定档条件。",
+  "specs": [
+   {
+    "label": "架构",
+    "value": "MoE（官方口径，参数量未披露）"
+   },
+   {
+    "label": "获取",
+    "value": "闭源，仅产品内使用"
+   }
+  ],
+  "note": "国内闭源厂商的「第 X 名」多来自自家发布会，未见第三方复核。",
+  "links": [
+   {
+    "label": "官方发布",
+    "url": "https://www.meitu.com/"
+   }
+  ],
+  "catalogId": "meitu--v6",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "trellis-2",
+  "name": "TRELLIS.2",
+  "org": "Microsoft Research",
+  "teamId": "microsoft",
+  "date": "25-12-01",
+  "category": "three-d",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "benchmark.ai 图生 3D 1005（12 个模型第 7，胜率 49.9%，26-10-06），开放权重里分最高",
+  "verdict": "开源侧唯一可进生产的一支：MIT 许可、4B、1536³ 全 PBR（含透明度）、H100 上 1024³ 17 秒。但人类偏好总分只排第 7，落后闭源 Hi3D v3.0（1366）361 分——它是「开源第一」，不是「SOTA」。判 B 的落点是「开源可商用 PBR 资产」这一细分，不是通用第一。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "benchmark.ai 图生 3D 1005（#7/12，40,931 条回答，胜率 49.9%）；榜上开放权重模型里最高（Hunyuan3D 2.1 750、Pixal3D 754、SAM 3D 658）"
+   },
+   {
+    "label": "参数/输出",
+    "value": "4B 流匹配 DiT，O-Voxel 稀疏体素，GLB + PBR（base color / metallic / roughness / opacity），512³–1536³"
+   },
+   {
+    "label": "速度",
+    "value": "H100：3s（512³）/ 17s（1024³）/ 60s（1536³）；显存 ≥24GB"
+   },
+   {
+    "label": "开源",
+    "value": "MIT（权重 + 训练/推理代码）；HF 264 万下载 / 1415 likes"
+   }
+  ],
+  "note": "两个第三方榜结论相反：3D Arena（经二手博客转述）把它排开源第一、总榜第 2（1306），benchmark.ai 排第 7（1005）。差异来自评测对象（转盘视频观感 vs 同图配对），引榜必须说明是哪一个。官方「3 秒」只是 512³ 档，1536³ 要 60 秒。",
+  "links": [
+   {
+    "label": "图生 3D 人类偏好榜",
+    "url": "https://www.benchmark.ai/image-to-3d"
+   },
+   {
+    "label": "项目页（含基准表）",
+    "url": "https://microsoft.github.io/TRELLIS.2"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/microsoft/TRELLIS.2-4B"
+   }
+  ],
+  "catalogId": "microsoft--trellis-2",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  },
+  "arch": [
+   "Diffusion",
+   "VAE / 潜空间",
+   "Flow Matching"
+  ]
+ },
+ {
+  "id": "hunyuan3d-2-1",
+  "name": "Hunyuan3D-2.1",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "25-06-13",
+  "category": "three-d",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "sig": "high",
+  "headline": "benchmark.ai 750 分（12 个模型第 11，胜率 34.6%），落后开源同侪 TRELLIS.2 255 分",
+  "verdict": "自托管 Hunyuan 的天花板（2.5/3.0/3.1 全部 API-only，不开权重），但人类偏好上已被 TRELLIS.2 与 Pixal3D 甩开，属开源第二梯队。它的可记之处是工程完整度：形状 + PBR 绘制两段式、训练代码全开、Tencent 生态（Omni/Part）都长在这上面。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "benchmark.ai 750（#11/12，胜率 34.6%）；对比 Hunyuan3D 3.1 Pro（闭源 API）1144"
+   },
+   {
+    "label": "厂商口径",
+    "value": "形状 ULIP-T 0.0774 / ULIP-I 0.1395 / Uni3D-T 0.2556 / Uni3D-I 0.3213；纹理 CLIP-FiD 24.78 / CMMD 2.191 / CLIP-I 0.9207 / LPIPS 0.1211（均为腾讯自评）"
+   },
+   {
+    "label": "资源",
+    "value": "形状 10GB / 全流程约 29GB 显存；默认 50 万面，可到 150 万"
+   },
+   {
+    "label": "许可",
+    "value": "腾讯社区许可：不含欧盟/英国/韩国，月活超 100 万需另签"
+   }
+  ],
+  "note": "厂商表格里的 ULIP/Uni3D/CLIP-FiD 全是自评且未进第三方榜，二手解读站已明确写「没有第三方评测」；许可的地域排除是实际落地红线。",
+  "links": [
+   {
+    "label": "图生 3D 人类偏好榜",
+    "url": "https://www.benchmark.ai/image-to-3d"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-2.1"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--hunyuan3d-2-1",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hunyuan3d-omni",
+  "name": "Hunyuan3D-Omni",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "25-09-23",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "统一控制编码器：点云 / 体素 / 骨骼 / 包围盒四种条件进同一模型（25-09-23）",
+  "verdict": "机制值得记：不再为每种条件挂一个头，而是单一跨模态控制编码器 + 难度感知采样（偏向骨骼这类难信号）。但没有第三方榜、也没有公开量化对比，只能按厂商自评降档记 D。",
+  "specs": [
+   {
+    "label": "机制",
+    "value": "单一统一控制编码器（点云/体素/骨骼/包围盒），渐进式难度采样"
+   },
+   {
+    "label": "基底",
+    "value": "构建在 Hunyuan3D 2.1 之上"
+   },
+   {
+    "label": "体量",
+    "value": "HF 5683 下载 / 204 likes"
+   }
+  ],
+  "note": "控制条件类能力目前没有任何第三方基准，官方也未给出控制精度的量化表。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-Omni"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--hunyuan3d-omni",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hunyuanworld-1",
+  "name": "HunyuanWorld-1",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "25-07-21",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "全景图/单图生成可漫游 3D 世界，HF 6266 下载 / 606 likes（25-07-21）",
+  "verdict": "「场景级」而非「物体级」的 3D 生成，思路是分层 3D 场景表示。已被自家 HY-World 1.5/2.0 取代（1.5 进 StreamEval 世界生成第 4，31.44），本代无第三方读数。",
+  "specs": [
+   {
+    "label": "输入输出",
+    "value": "全景图 / 单图 → 可漫游 3D 场景（非单体 mesh）"
+   },
+   {
+    "label": "体量",
+    "value": "HF 6266 下载 / 606 likes"
+   }
+  ],
+  "note": "场景生成与物体生成长得一样但评测体系不同（前者看可漫游一致性，后者看配对偏好），不能同榜比。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HunyuanWorld-1"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--hunyuanworld-1",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hy-world-2-0",
+  "name": "HY-World-2.0",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "26-04-10",
+  "category": "realtime",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "前代 HY-World 1.5 WorldPlay 在 StreamEval 世界生成 Overall 31.44（第 4，26-10）；2.0 无独立读数",
+  "verdict": "这条线是「世界生成」而非「资产生成」，正确的评测口径是 StreamEval 而不是 3D Arena。1.5 拿到 31.44 排第 4，落后 MemFlow（33.36）与 Rolling Forcing（33.01）；2.0 目前只有仓库与厂商口径。",
+  "specs": [
+   {
+    "label": "前代读数",
+    "value": "HY-World 1.5 WorldPlay：StreamEval 世界生成 Overall 31.44（第 4）"
+   },
+   {
+    "label": "体量",
+    "value": "HF 3211 下载 / 721 likes（2.0，26-04-10）"
+   }
+  ],
+  "note": "分类错位：它被收进 three-d，但对手是 MemFlow / Matrix-Game 这类交互世界模型，用 3D 资产榜评它会得出错误结论。",
+  "links": [
+   {
+    "label": "StreamEval 论文（arXiv:2610.28402）",
+    "url": "https://arxiv.org/abs/2610.28402"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HY-World-2.0"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--hy-world-2-0",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hy-motion-1-0",
+  "name": "HY-Motion-1.0",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "25-12-29",
+  "category": "three-d",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "文生动作（text-to-motion），HF 530 下载 / 446 likes（25-12-29）",
+  "verdict": "它生成的是骨骼动作而非 mesh，和 three-d 里的资产生成不是同一件事。动作质量有标准基准（HumanML3D 系的 FID/R-precision），但该项目未公布可比数字，也无第三方榜。",
+  "specs": [
+   {
+    "label": "任务",
+    "value": "文本 → 人体动作（motion），非 mesh 生成"
+   },
+   {
+    "label": "体量",
+    "value": "HF 530 下载 / 446 likes"
+   }
+  ],
+  "note": "分类坑：pipeline_tag 写 text-to-3d，实际是 motion 生成，会污染 3D 资产类统计。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HY-Motion-1.0"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--hy-motion-1-0",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "trellis-text-xlarge",
+  "name": "TRELLIS-text-xlarge",
+  "org": "Microsoft Research",
+  "teamId": "microsoft",
+  "date": "25-03-24",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "文生 3D（Toys4k）：CLIP 26.70 / FD_incep 20.48 / KD_incep 0.08 / FD_dinov2 237.48，表内最优",
+  "verdict": "TRELLIS 一代的文生 3D 权重，现被 TRELLIS.2（图生）取代。主流 3D 榜只测图生 3D，文生 3D 没有同一口径的第三方榜，无法定档。（复核：原无可核实分值 的理由是「文生 3D 没有同一口径的第三方榜」。第三方榜确实没有，但论文 Table 2 的 Text-to-3D 列组就是同口径对比：Ours XL 得 CLIP 26.70、FD_incep 20.48、KD_incep 0.08、FD_dinov2 237.48、KD_dinov2 4.10，对照 Shap-E 25.04 / 37.93 / 0.78 / 497.17、LGM 24.83 / 36.18 / 0.77 / 507.47、GaussianCube 24.91 / 27.35 / 0.30 / 460.07、InstantMesh 25.56 / 36.73 / 0.62 / 478.92——CLIP 与 FD 均为表内最优。属 ② 自评，封顶 C。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "2B 级 rectified-flow transformer（SLAT 表征）"
+   },
+   {
+    "label": "CLIP",
+    "value": "26.70（Shap-E 25.04、LGM 24.83、GaussianCube 24.91）"
+   },
+   {
+    "label": "FD_incep ↓",
+    "value": "20.48（GaussianCube 27.35、Shap-E 37.93）"
+   },
+   {
+    "label": "KD_incep ×100 ↓",
+    "value": "0.08（GaussianCube 0.30、Shap-E 0.78）"
+   },
+   {
+    "label": "FD_dinov2 ↓",
+    "value": "237.48（Shap-E 497.17、LGM 507.47）"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 论文自评（Toys4k 集，无第三方榜）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。文生 3D 的评测长期弱于图生 3D：无统一输入图，配对投票难以公平。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/microsoft/TRELLIS-text-xlarge"
+   },
+   {
+    "label": "论文 Table 2（arXiv 2412.01506）",
+    "url": "https://arxiv.org/abs/2412.01506"
+   }
+  ],
+  "catalogId": "microsoft--trellis-text-xlarge",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "trellis",
+  "name": "TRELLIS-text-large",
+  "org": "Microsoft Research",
+  "teamId": "microsoft",
+  "date": "25-03-24",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "文生 3D（Toys4k，L 档）：CLIP 26.60 / FD_incep 20.54 / KD_incep 0.08 / FD_dinov2 238.60",
+  "verdict": "与 xlarge 同代同任务的小尺寸版，likes 只有 22，社区基本转向 TRELLIS.2。无第三方读数，无可核实分值。（复核：原无可核实分值 写「无第三方读数，无可核实分值」。论文 Table 2 的 Ours L 行即该权重：CLIP 26.60、FD_incep 20.54、KD_incep 0.08、FD_dinov2 238.60、KD_dinov2 4.24、FD_point 5.24，与 XL 档几乎持平（26.70 / 20.48），且同样大幅优于 Shap-E / LGM / GaussianCube 同列。② 自评，封顶 C；「likes 仅 22、社区已转 TRELLIS.2」的采纳度判断不变。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "CLIP",
+    "value": "26.60（XL 26.70、Shap-E 25.04）"
+   },
+   {
+    "label": "FD_incep ↓",
+    "value": "20.54（XL 20.48、LGM 36.18）"
+   },
+   {
+    "label": "FD_dinov2 ↓",
+    "value": "238.60（XL 237.48、InstantMesh 478.92）"
+   },
+   {
+    "label": "FD_point ↓",
+    "value": "5.24"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 论文自评"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/microsoft/TRELLIS-text-large"
+   },
+   {
+    "label": "论文 Table 2（arXiv 2412.01506）",
+    "url": "https://arxiv.org/abs/2412.01506"
+   }
+  ],
+  "catalogId": "microsoft--trellis",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "vggt",
+  "name": "VGGT",
+  "org": "Meta AI（FAIR）",
+  "teamId": "meta-fair",
+  "date": "25-03-11",
+  "category": "three-d",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "独立基准 RealX3D：位姿 AUC@10 91.32，退化场景仅掉 2%（全场最稳，26-01 复现）",
+  "verdict": "与 DA3 同一量级、各有胜负：干净输入下精度略低（91.32 vs 94.87），但真实退化条件下几乎不掉（-2% vs -16%）。这符合「统计上并列、各有条件优势」，判 C；工程上它是「鲁棒性优先」那一支。",
+  "specs": [
+   {
+    "label": "独立复现",
+    "value": "RealX3D（IJCV）：位姿 AUC@5/10/20 = 86.13/92.98/96.49（clean），退化后 82.71/91.32/95.66，掉幅 4%/2%/1% 全场最小"
+   },
+   {
+    "label": "论文自评",
+    "value": "HiRoom 56.7 / ETH3D 57.2 / DTU CD 2.05（1.19B）"
+   },
+   {
+    "label": "许可",
+    "value": "CC-BY-NC-4.0（非商用）；HF 51.5 万下载 / 151 likes"
+   }
+  ],
+  "note": "它是重建/几何基础模型，不是 3D 资产生成器，放进 three-d 与 TRELLIS 同榜比较是分类错误。CC-BY-NC 是落地红线。",
+  "links": [
+   {
+    "label": "RealX3D 独立基准（arXiv:2512.23437）",
+    "url": "https://arxiv.org/abs/2512.23437"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/facebook/VGGT-1B"
+   }
+  ],
+  "catalogId": "meta-fair--vggt",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  },
+  "arch": [
+   "前馈重建",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "map-anything",
+  "name": "MapAnything",
+  "org": "Meta AI（FAIR）",
+  "teamId": "meta-fair",
+  "date": "25-09-08",
+  "category": "three-d",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "RealX3D：位姿 AUC@10 仅 70.59，退化后掉 11–20%，明显落后 VGGT/DA3",
+  "verdict": "它其实是一个「框架」而不是一个模型：把位姿、深度、多视 stereo、配准统一成同一输入输出口径，可插拔 VGGT / DA3 / Pi3 当后端。这个抽象很有价值，但自带 checkpoint 的精度在第三方复现里最弱之一。",
+  "specs": [
+   {
+    "label": "独立复现",
+    "value": "RealX3D：位姿 AUC@5/10/20 = 61.21/79.34/89.54（clean），退化后 48.53/70.59/84.58；点云 Acc 4.5 / Comp 4.3（干净条件下几何反而最好）"
+   },
+   {
+    "label": "论文自评",
+    "value": "HiRoom 32.4 / ETH3D 54.8 / DTU CD 7.91（0.56B）"
+   },
+   {
+    "label": "许可",
+    "value": "代码 Apache-2.0，但默认权重另有条款，Apache 权重需取 map-anything-apache"
+   }
+  ],
+  "note": "代码许可 ≠ 权重许可，这是它最容易踩的坑；且它会把 VGGT/DA3 当后端跑，用它「复现」别家结果会污染对比。",
+  "links": [
+   {
+    "label": "RealX3D 独立基准",
+    "url": "https://arxiv.org/abs/2512.23437"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/facebook/map-anything"
+   }
+  ],
+  "catalogId": "meta-fair--map-anything",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  },
+  "arch": [
+   "前馈重建",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "depth-anything-3",
+  "name": "Depth Anything 3（DA3）",
+  "org": "字节跳动 Seed",
+  "teamId": "bytedance",
+  "date": "25-11-13",
+  "category": "three-d",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "ICLR'26 收录；独立基准 RealX3D 位姿 AUC@10 94.87（clean 最高），扫描几何重建全面超 VGGT",
+  "verdict": "前馈 3D 几何这个专项的当期 SOTA：单 Transformer + 深度/光线表示，1.10B 的 Giant 在五个 pose-free 设置上全面超过 VGGT（1.19B）与 Pi3，0.36B 的 Large 也能打平更大模型。短板同样明确——退化图像下掉 16%，是四个模型里对低质输入最敏感的。",
+  "specs": [
+   {
+    "label": "独立复现",
+    "value": "RealX3D：位姿 AUC@5/10/20 = 89.74/94.87/97.43（clean，全场最高），退化后 59.85/79.26/89.57（-33%/-16%/-8%）"
+   },
+   {
+    "label": "论文自评",
+    "value": "DA3-Giant：HiRoom 85.1/95.6、ETH3D 79.0/87.1、DTU CD 1.85mm，相对 VGGT 平均提升 25.1%"
+   },
+   {
+    "label": "规模",
+    "value": "Giant 1.10B / Large 0.36B / Base 0.11B / Small 0.03B；DA3-BASE 权重 Apache-2.0"
+   },
+   {
+    "label": "体量",
+    "value": "HF（DA3-BASE）8.5 万下载 / 45 likes"
+   }
+  ],
+  "note": "它恢复的是几何与位姿，不产出可直接用的带材质资产；与本类目里的 TRELLIS/Hunyuan3D 不可比。论文里 25.1% 的提升是对手自评基线，非第三方复核。",
+  "links": [
+   {
+    "label": "论文（arXiv:2511.10647）",
+    "url": "https://arxiv.org/abs/2511.10647"
+   },
+   {
+    "label": "RealX3D 独立基准",
+    "url": "https://arxiv.org/abs/2512.23437"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/depth-anything/DA3-BASE"
+   }
+  ],
+  "catalogId": "bytedance--da3",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  },
+  "arch": [
+   "前馈重建",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "triposg",
+  "name": "TripoSG",
+  "org": "VAST / Tripo AI",
+  "teamId": "vast-ai",
+  "date": "25-03-24",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "单图生 mesh 开源模型（MIT），HF 9790 下载 / 152 likes（25-03-24）",
+  "verdict": "几何比 TripoSR 干净是社区共识，但那是 2025 年初的对比；benchmark.ai 上同类位置已被 Tripo H3.1（1261）与 TRELLIS.2（1005）占据，TripoSG 自身没有第三方读数。机制值得记（RF + SDF 的 rectified flow），评级按「厂商自评、无第三方榜」降到 D。",
+  "specs": [
+   {
+    "label": "定位",
+    "value": "单图 → mesh（无 PBR），MIT 许可"
+   },
+   {
+    "label": "体量",
+    "value": "HF 9790 下载 / 152 likes"
+   }
+  ],
+  "note": "「比 TripoSR 干净」这类结论来自社区/厂商对比，TripoSR 已停更，拿它当基线会高估。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/VAST-AI/TripoSG"
+   }
+  ],
+  "catalogId": "vast-ai--triposg",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "step1x-3d",
+  "name": "Step1X-3D",
+  "org": "阶跃星辰",
+  "teamId": "stepfun",
+  "date": "25-05-11",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "纹理 CLIP-Score 0.853（表内最高），几何 Uni3D-I 0.361，高于 Trellis 与 Hunyuan3D 2.0",
+  "verdict": "权重在 HF 上几乎没有被拉取过（API 报 0 下载），也没有进任何第三方榜。它的几何分支常被当作对比基线（Hunyuan3D 2.1 的自评表里就有），但「被当作基线」不等于有可复核成绩。（复核：原无可核实分值 写「没有进任何第三方榜……但『被当作基线』不等于有可复核成绩」。论文 Table 1 恰恰给了同口径量化表：Step1X-3D（Ours）CLIP-Score 0.853、Uni3D-I 0.361、OpenShape-sc-I 0.139、OpenShape-pb-I 0.130，对照 Rodin-v1.5* 0.845 / 0.270、Meshy-4* 0.796 / 0.357、Tripo-v2.5* 0.848 / 0.366、Trellis 0.848 / 0.353、Hunyuan3D 2.0 0.829 / 0.352。纹理指标表内第一、几何次于 Tripo-v2.5，属「并列第一梯队、无独立优势」，② 封顶 C。HF 下载为 0 的问题依旧（仓库冷门），但不再等于「不可测」。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "任务",
+    "value": "几何 + 纹理两段式 3D 资产生成（图生 3D）"
+   },
+   {
+    "label": "CLIP-Score ↑",
+    "value": "0.853（Tripo-v2.5 0.848、Trellis 0.848、Hunyuan3D 2.0 0.829）"
+   },
+   {
+    "label": "Uni3D-I ↑",
+    "value": "0.361（Tripo-v2.5 0.366 最高）"
+   },
+   {
+    "label": "OpenShape sc-I / pb-I",
+    "value": "0.139 / 0.130"
+   },
+   {
+    "label": "HF 下载",
+    "value": "API 报 0（权重冷门，非能力指标）"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 厂商自评（同一自建测试集复跑）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。0 下载 + 108 likes 说明权重可能需手动申请或仓库冷门，别据此判断模型能力。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/stepfun-ai/Step1X-3D"
+   },
+   {
+    "label": "论文 Table 1（arXiv 2505.07747）",
+    "url": "https://arxiv.org/abs/2505.07747"
+   }
+  ],
+  "catalogId": "stepfun--step1x-3d",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "lyra-2-0",
+  "name": "Lyra-2.0",
+  "org": "NVIDIA",
+  "teamId": "nvidia",
+  "date": "26-04-06",
+  "category": "realtime",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "单图 → 可探索 3D 世界；厂商自评 WorldMark first-person real 84.4（第一）",
+  "verdict": "本质是世界生成（可漫游场景），被归到 three-d。唯一数字是自评的 WorldMark 84.4，且此前「开源权重」的说法已被核实为不成立（HF 上确有 nvidia/Lyra-2.0 仓库，但需核许可）。沿用既有 realtime 条目的 该级别，避免同一模型两个评级。",
+  "specs": [
+   {
+    "label": "能力",
+    "value": "任意单图 → 可探索 3D 世界（世界生成，非资产 mesh）"
+   },
+   {
+    "label": "自评",
+    "value": "WorldMark first-person real 84.4（厂商口径）"
+   },
+   {
+    "label": "体量",
+    "value": "HF 2417 下载 / 370 likes（26-04-06），许可未标"
+   }
+  ],
+  "note": "重复条目：models.local.json 已把 Lyra 2.0 作为 realtime / C 评估，本目录又收进 three-d，需合并去重，否则站内会出现两个评级。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/Lyra-2.0"
+   }
+  ],
+  "catalogId": "nvidia--lyra-2-0",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "sharp",
+  "name": "Sharp",
+  "org": "Apple",
+  "teamId": "apple",
+  "date": "25-12-12",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "单图→3D 高斯：相对最强前作 LPIPS 降 25–34%、DISTS 降 21–43%，单卡前向 <1 秒",
+  "verdict": "苹果的单图 3D 工作，仓库存在、likes 不低，但没有进任何第三方榜，也没有可复核的量化口径。许可为 Apple 自有 AMLR（研究用途），不能当商用选项。（复核：原无可核实分值 的理由是「没有进任何第三方榜，也没有可复核的量化口径」。实查该卡摘要段给出了明确的相对指标：LPIPS 相对最佳前作下降 25–34%、DISTS 下降 21–43%，并自称在多个数据集上刷新 SOTA，合成速度降低三个数量级（<1s/标准 GPU）。这属于厂商/论文自评（②），可支撑「与第一梯队并列」，按硬规则封顶 C；许可为 Apple AMLR（研究用途），商用限制不变。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "任务",
+    "value": "单图 → 3D Gaussian（度量尺度），实时新视角合成"
+   },
+   {
+    "label": "LPIPS",
+    "value": "相对最佳前作降低 25–34%"
+   },
+   {
+    "label": "DISTS",
+    "value": "相对最佳前作降低 21–43%"
+   },
+   {
+    "label": "速度",
+    "value": "标准 GPU 单次前向 <1 秒（比前作快约三个数量级）"
+   },
+   {
+    "label": "许可",
+    "value": "Apple AMLR（研究用途，不可商用）"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 厂商自评"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。AMLR 许可限制比 CC-BY-NC 更严，常见于苹果研究权重，对外一律按「不可商用」处理。",
+  "links": [
+   {
+    "label": "HF 模型卡（Abstract 段）",
+    "url": "https://huggingface.co/apple/Sharp"
+   }
+  ],
+  "catalogId": "apple--sharp",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "vgg-ttt",
+  "name": "VGG-TTT",
+  "org": "NVIDIA",
+  "teamId": "nvidia",
+  "date": "25-12-10",
+  "category": "three-d",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "HF 915 下载 / 31 likes（25-12-10），无第三方榜、无公开量化口径",
+  "verdict": "仓库标为 image-to-3d 的 NVIDIA 研究权重，除元数据外没有可核的能力描述（命名指向 test-time training 路线，但未见论文与对比表）。本期不可测。",
+  "specs": [
+   {
+    "label": "体量",
+    "value": "HF 915 下载 / 31 likes"
+   },
+   {
+    "label": "许可",
+    "value": "HF 未标（需回仓库确认）"
+   }
+  ],
+  "note": "低下载 + 无论文的研究权重，容易在目录里被误当成产品级模型。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/vgg-ttt"
+   }
+  ],
+  "catalogId": "nvidia--vgg-ttt",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "asset-harvester",
+  "name": "Asset Harvester",
+  "org": "NVIDIA",
+  "teamId": "nvidia",
+  "date": "26-03-03",
+  "category": "three-d",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "HF 766 下载 / 51 likes（26-03-03），无第三方榜、无公开量化口径",
+  "verdict": "名字指向「从场景里收割可复用资产」，但公开信息只有仓库本体，没有对比表也没有榜位。本期不可测。",
+  "specs": [
+   {
+    "label": "体量",
+    "value": "HF 766 下载 / 51 likes"
+   },
+   {
+    "label": "许可",
+    "value": "HF 未标"
+   }
+  ],
+  "note": "研究型权重缺论文链接时，连「它到底解决什么问题」都无法核实。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/asset-harvester"
+   }
+  ],
+  "catalogId": "nvidia--asset-harvester",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "dvlt",
+  "name": "DVLT",
+  "org": "NVIDIA",
+  "teamId": "nvidia",
+  "date": "26-05-29",
+  "category": "three-d",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "HF 546 下载 / 57 likes（26-05-29），无第三方榜、无公开量化口径",
+  "verdict": "最新的一支 NVIDIA 3D 研究权重，上线不到半年、下载 546，除元数据外无可核信息。本期不可测，待论文或榜位出现再评。",
+  "specs": [
+   {
+    "label": "体量",
+    "value": "HF 546 下载 / 57 likes"
+   },
+   {
+    "label": "许可",
+    "value": "HF 未标"
+   }
+  ],
+  "note": "",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/dvlt"
+   }
+  ],
+  "catalogId": "nvidia--dvlt",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "krea-realtime",
+  "name": "Krea Realtime",
+  "org": "Krea",
+  "teamId": "krea",
+  "date": "25-10-08",
+  "category": "realtime",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "StreamEval 世界生成：指令跟随 25.93，17 个配置里全场第一（Overall 31.61 第 3，26-10）",
+  "verdict": "实时侧唯一能进 B 的条目：它综合分只排第 3，但「指令跟随」这一项是全场最高，压过 MemFlow（22.59）与 Reward Forcing（23.33）。这正是实时交互最稀缺的能力——画质可以靠蒸馏换，按时改对目标换不来。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "StreamEval 世界生成：Quality 35.61 / Stability 42.79 / Following 25.93 / Continuity 22.12 / Overall 31.61（Overall 第 3，Following 第 1/17）"
+   },
+   {
+    "label": "对照",
+    "value": "Overall 前二为 MemFlow 33.36、Rolling Forcing 33.01；画质最高为 HappyOyster 1.0（Quality 58.34）但 Following 仅 5.56"
+   },
+   {
+    "label": "架构",
+    "value": "14B 自回归（由 Wan 2.1 14B 经 Self-Forcing 蒸馏而来），首帧约 1s，高端卡约 11fps"
+   }
+  ],
+  "note": "重复风险：video-gen 类目已有「Krea Realtime 14B（25-10-08）」一条，本条目 released 写作 26 且无 repo，疑似同一模型的两处收录，需合并；且「指令跟随第一」与「综合第 3」必须同时报，只报其一都会失真。",
+  "links": [
+   {
+    "label": "StreamEval 论文（arXiv:2610.28402）",
+    "url": "https://arxiv.org/abs/2610.28402"
+   },
+   {
+    "label": "StreamEval 榜单",
+    "url": "https://streameval.ai"
+   },
+   {
+    "label": "模型卡（第三方聚合，14B/11fps 出处）",
+    "url": "https://crafiq.ai/models/video/krea-krea-realtime"
+   }
+  ],
+  "catalogId": "krea--krea-realtime",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "pixverse-r2",
+  "name": "PixVerse R2",
+  "org": "爱诗科技（AIXE）",
+  "teamId": "aishi",
+  "date": "26-08-26",
+  "category": "realtime",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "33Hz 动作输入、提示中位更新 1.3s、长会话画面漂移降 35.8%（均为厂商内测口径，26-08-26）",
+  "verdict": "工程指标是这一批里最具体的（WASD 连续控制、多时间尺度记忆、Error Bank 纠偏），但全部来自厂商自测与 HAR 网络日志，StreamEval 未见其分项名次。按「只有厂商自评则降档」记 D，机制值得记。",
+  "specs": [
+   {
+    "label": "自评指标",
+    "value": "单会话 8 轮提示、约 3355 次结构化动作输入（≈33Hz）；提示更新中位 1.3s；长会话视觉漂移 -35.8%"
+   },
+   {
+    "label": "架构",
+    "value": "Omni Causal AR（能力层）+ Real-Time Acceleration（蒸馏加速层）；动态分块、多时间尺度记忆、Error Bank、块稀疏注意力（稀疏度 >90%）"
+   },
+   {
+    "label": "模态",
+    "value": "文本 / 参考图 / 音频 / 动作信号 → 同步音视频流（非固定时长 mp4）"
+   }
+  ],
+  "note": "官方技术报告自承「单次生成质量与前沿离线视频模型仍有差距」；参评 StreamEval 但未进任何分项前列，具体分值榜单页为 JS 渲染、未能取到，故不引其分数。",
+  "links": [
+   {
+    "label": "官方技术报告解读",
+    "url": "https://openi.cn/319917.html"
+   },
+   {
+    "label": "发布稿（BusinessWire）",
+    "url": "https://windpress.info:/en/press-release/1244126/pixverse-introduces-r2-advancing-its-real-time-world-model-toward-persistent-playable-worlds"
+   }
+  ],
+  "catalogId": "aishi--pixverse-r2",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "tencent-yan",
+  "name": "腾讯 Yan",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "25-08-01",
+  "category": "realtime",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "论文宣称实时 1080P / 60FPS（25-08），无开源权重、无第三方榜位",
+  "verdict": "1080P/60FPS 这个口径在实时生成里非常激进，但既没有权重也没有第三方复现，连参评名单里都找不到它。按「不可测」无可核实分值，等复现或上榜再改档。",
+  "specs": [
+   {
+    "label": "宣称",
+    "value": "实时 1080P / 60FPS（论文口径）"
+   },
+   {
+    "label": "可得性",
+    "value": "无开源权重、无 API 榜位、StreamEval 参评名单未见"
+   }
+  ],
+  "note": "1080P/60FPS 若成立应远超同期（Krea Realtime 约 11fps、Matrix-Game 4.0 为 480p/60fps），差异过大且无复现，属典型「口径待验」。",
+  "links": [
+   {
+    "label": "混元官方",
+    "url": "https://hunyuan.tencent.com/"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--yan",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "runway-gwm-1",
+  "name": "Runway GWM-1",
+  "org": "Runway",
+  "teamId": "runway",
+  "date": "25-12-01",
+  "category": "realtime",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "自回归逐帧实时，三个变体（Worlds / Avatars / Robotics），无技术报告（25-12）",
+  "verdict": "产品线切得很清楚（世界/数字人/机器人三向），但连技术报告都没有，没有参数量、没有延迟、没有榜位。这类「只有网页 demo」的条目无法定档。",
+  "specs": [
+   {
+    "label": "形态",
+    "value": "自回归逐帧生成，三个变体：Worlds / Avatars / Robotics"
+   },
+   {
+    "label": "可得性",
+    "value": "闭源、无技术报告、无第三方榜位"
+   }
+  ],
+  "note": "与 Genie 系同属「厂商叙事先行」的一类：变体命名像产品矩阵，但缺任何一个可测数字。",
+  "links": [
+   {
+    "label": "Runway 官网",
+    "url": "https://runwayml.com/"
+   }
+  ],
+  "catalogId": "runway--runway-gwm-1",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "genie-3",
+  "name": "Genie 3",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "date": "25-08-05",
+  "category": "realtime",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "官方口径 720p / 24fps、一致性可持续数分钟（25-08-05），无第三方复现",
+  "verdict": "概念上最重要的一支（一致性是涌现而非显式 3D 表征），但正因为「涌现」不可控，官方也没给出可复核的量化协议；StreamEval 未收录。同门 Genie 4 已无可核实分值，此条口径一致。",
+  "specs": [
+   {
+    "label": "官方口径",
+    "value": "720p / 24fps 实时交互；一致性可维持数分钟；一致性为涌现能力，非显式 3D 表征"
+   },
+   {
+    "label": "可得性",
+    "value": "未开放权重与 API，无第三方榜位"
+   }
+  ],
+  "note": "「一致性数分钟」没有定义测量协议（什么算破坏一致性、如何计时），无法与其他模型横向比。",
+  "links": [
+   {
+    "label": "DeepMind 官网",
+    "url": "https://deepmind.google/"
+   }
+  ],
+  "catalogId": "google-deepmind--genie-3",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  },
+  "arch": [
+   "自回归",
+   "因果生成",
+   "世界模型"
+  ]
+ },
+ {
+  "id": "ltx-2-5",
+  "name": "LTX-2.5",
+  "org": "Lightricks",
+  "teamId": "lightricks",
+  "date": "26-07-23",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生视频第 24–25（Fast 948.7 / Pro 944.1），HF 下载 223 万居视频模型首位",
+  "verdict": "下载量与榜位严重不对称：开源视频模型里生态最热，但 T2V 仅第 24–25，比榜首 Wan 3.0 低约 225 Elo，I2V-Silent 也只到第 47/52。它的价值在「可本地跑 + 有音频 + 许可宽松」，不在能力第一梯队。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频，原生音频；开放权重"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开（同门 LTX-2 为 18.9B）；许可证为 HuggingFace “other”，非 Apache"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA T2V：Fast 948.7 [933,965] 第 24、Pro 944.1 [927,961] 第 25；AA I2V-Silent 第 47 / 52（1214.9 / 1194.3）"
+   }
+  ],
+  "note": "Fast 与 Pro 是同一代的两个档，榜位只差 4.6 Elo，做对比时按评级引用、别合成一个数。许可证非 Apache，商用前需逐条读 “other” 的附加条款。",
+  "links": [
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5"
+   }
+  ],
+  "catalogId": "lightricks--ltx-2-5",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "ltx-2-3",
+  "name": "LTX-2.3",
+  "org": "Lightricks",
+  "teamId": "lightricks",
+  "date": "26-03-04",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生视频第 28–29（Pro 885.9 / Fast 839.1）",
+  "verdict": "上一代开源件，已被同门 2.5 全面覆盖（2.5 比 2.3 高约 58–105 Elo）。除已有 2.3 工作流要复现外没有跟踪理由。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；开放权重"
+   },
+   {
+    "label": "参数或规模",
+    "value": "HF 下载 85.5 万、点赞 1996（26-10-28 读数）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA T2V：Pro 885.9 [869,903] 第 28、Fast 839.1 [821,857] 第 29；AA I2V-Silent 第 59 / 61"
+   }
+  ],
+  "note": "",
+  "links": [
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Lightricks/LTX-2.3"
+   }
+  ],
+  "catalogId": "lightricks--ltx-2-3",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan2-1-t2v-1-3b-diffusers",
+  "name": "Wan2.1 T2V 1.3B",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "date": "25-03-01",
+  "category": "video-gen",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "VBench 总分 83.96%（Sora 84.28%），显存仅 8.19 GB，高于 Kling 1.0 81.85% 与 HunyuanVideo",
+  "verdict": "定位是「单卡能跑的最小 T2V」，但找不到任何第三方或厂商量化指标。同族 Wan 2.1 14B 在 AA I2V-Silent 只排第 78/81，1.3B 只会更弱——能力不用期待，价值在低成本基线。（复核：原无可核实分值 的 verdict 明确写「找不到任何第三方或厂商量化指标」，这是事实性错误：Wan2.1 技术报告 Table 4 有 1.3B 行——Quality 84.92% / Semantic 80.10% / Total 83.96%，同表还有 Sora 84.28%、Kling(2024-07 HP) 81.85%、CogVideoX1.5-5B 82.17%、Wan 14B 86.22%；正文亦称 1.3B 仅需 8.19 GB 显存、性能超过多个更大的开源模型。VBench 是公开基准但分值为自报，属 ②，且与 Sora 仅差 0.32pp，符合 C「并列但无独立优势」。原 note「不要写接近 14B」的告诫仍成立（83.96 vs 86.22）。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "参数 / 分辨率",
+    "value": "1.3B，480p T2V"
+   },
+   {
+    "label": "VBench",
+    "value": "Quality 84.92% / Semantic 80.10% / Total 83.96%"
+   },
+   {
+    "label": "同表对照",
+    "value": "Wan 14B 86.22%、Sora 84.28%、Kling 1.0(2024-07 HP) 81.85%、CogVideoX1.5-5B 82.17%、HunyuanVideo 与 Mochi 更低"
+   },
+   {
+    "label": "显存",
+    "value": "8.19 GB（可跑消费级单卡）"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 厂商自评（VBench 公开基准，分数自报）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。拿它当「基线」引用时不要写「接近 14B」，无任何数据支持；同族 14B 在 AA 已是第 78/81。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers"
+   },
+   {
+    "label": "Wan2.1 技术报告 Table 4（arXiv 2503.20314）",
+    "url": "https://arxiv.org/abs/2503.20314"
+   }
+  ],
+  "catalogId": "alibaba--wan2-1-t2v-1-3b-diffusers",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "ltx-2",
+  "name": "LTX-2",
+  "org": "Lightricks",
+  "teamId": "lightricks",
+  "date": "26-01-03",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 50 / 53（Pro 1200.8 / Fast 1190.7）",
+  "verdict": "LTX 第一代 2.x，T2V 榜已跌出前 30（低于 832），只在 I2V-Silent 留了中游读数。看 LTX 只需看 2.5。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；开放权重"
+   },
+   {
+    "label": "参数或规模",
+    "value": "18.88B（HF safetensors 计数）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent：Pro 第 50（1200.8）、Fast 第 53（1190.7）；AA T2V 未进前 30"
+   }
+  ],
+  "note": "",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Lightricks/LTX-2"
+   }
+  ],
+  "catalogId": "lightricks--ltx-2",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "fasth3-4-step-preview-v1-vsa-datafree",
+  "name": "FastH3 4-step Preview（VSA / Data-Free）",
+  "org": "FastVideo",
+  "teamId": "fastvideo",
+  "date": "26-08-27",
+  "category": "video-gen",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "H3 四步蒸馏：15s 768p 视频 <13s（8×B200），单卡最高 14× 加速，26-08-27",
+  "verdict": "本期工程价值最高的加速件：把 AA 文生视频第 3 的 MiniMax H3 压到 4 步前向 + 90% 稀疏，官方口径 8×B200 上 15s/768p 不到 13 秒。但只有速度、没有任何质量指标——能不能替代 H3 得自己测。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 → 视频 + 同步音频（T2VA），可变分辨率 / 时长 / 宽高比，单 checkpoint"
+   },
+   {
+    "label": "参数或规模",
+    "value": "35.0B（由 33.1B 的 H3 蒸馏）；VSA 稀疏度 90%；data-free DMD2"
+   },
+   {
+    "label": "能力指标",
+    "value": "官方：15s/768p <13s（8×B200）、单卡 Blackwell 最高 14× 加速、4 次 transformer 前向；1k+ B200 训练小时"
+   }
+  ],
+  "note": "速度全是自评，没有一处 VBench / AA 质量读数；「Preview」且训练代码标 coming soon。引用时写「官方称最快」而不是「快 14 倍」。",
+  "links": [
+   {
+    "label": "官方博客（含全部数字）",
+    "url": "https://haoailab.com/blogs/fasth3-preview/"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/FastVideo/FastVideo-FastH3-4-step-Preview-v1-VSA-DataFree"
+   }
+  ],
+  "catalogId": "fastvideo--fasth3-4-step-preview-v1-vsa-datafree",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan2-1-i2v-14b-480p",
+  "name": "Wan2.1 I2V 14B 480P",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "date": "25-02-25",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 78/81（1000.0，被设为 Elo 锚点）",
+  "verdict": "整个开源视频生态的「地基」，但在 AA 上是倒数的——1000.0 正好是榜单锚点分，说明它就是那把尺子而不是竞争者。值得跟是因为几乎所有微调都从它出发。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "图 + 文 → 视频；Apache-2.0"
+   },
+   {
+    "label": "参数或规模",
+    "value": "16.39B（HF safetensors 计数）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 78（1000.0，[1000,1000] 为锚点）；AA 不区分 480P / 720P 仓库"
+   }
+  ],
+  "note": "Elo 1000.0 是榜方设定的基准点，不是测出来的能力值，别当成「刚好中位」。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P"
+   }
+  ],
+  "catalogId": "alibaba--wan2-1-i2v-14b-480p",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "mova-360p",
+  "name": "MOVA-360p",
+  "org": "OpenMOSS-Team",
+  "teamId": "openmoss",
+  "date": "26-01-28",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "音视频联合生成的 360p 开源件，只有 Elo 图、无可引用数字",
+  "verdict": "声称用 Elo 与人评对比了同期开源模型，但结果全部以图片形式呈现，没有任何可读取的数值。作为「双流音视频生成」的路线样本可以记，能力不可引用。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 音频；Apache-2.0"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开（HF 未提供 safetensors 计数）；360p 输出"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：模型卡的 Elo / 胜率均为图片，无文字数值"
+   }
+  ],
+  "note": "360p 是硬上限，与同期 720p/1080p 模型不可直接比；且没有 AA 读数。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OpenMOSS-Team/MOVA-360p"
+   }
+  ],
+  "catalogId": "openmoss--mova-360p",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan2-2-t2v-a14b-diffusers",
+  "name": "Wan2.2-T2V-A14B",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "date": "25-07-28",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 67/81（1106.5）",
+  "verdict": "Wan 2.2 的 MoE 主力开源件，量大管饱但榜位已落到后段。它的意义是「生态最广的微调基座」，不是能力标杆。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 → 视频；Apache-2.0"
+   },
+   {
+    "label": "参数或规模",
+    "value": "14.29B（HF safetensors 计数）；官方口径 27B MoE 总参"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 67（1106.5，[1097,1117]）；AA T2V 前 30 未进"
+   }
+  ],
+  "note": "AA 上「Wan 2.2 A14B」是同族合成名，T2V 与 I2V 两个权重共用一个读数，引用时注明。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B-Diffusers"
+   }
+  ],
+  "catalogId": "alibaba--wan2-2-t2v-a14b-diffusers",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan2-2-ti2v-5b-diffusers",
+  "name": "Wan2.2 TI2V 5B（Diffusers）",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "date": "25-07-28",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 79/81（991.8）；官方称单卡消费级 GPU 9 分钟内出 5s 720p",
+  "verdict": "同代里唯一「单张消费卡能跑 720p」的档，代价是榜位倒数第二。要部署成本就选它，要能力就不该看它。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频，单一模型双任务；Apache-2.0"
+   },
+   {
+    "label": "参数或规模",
+    "value": "5.0B（HF safetensors 计数）；Wan2.2-VAE 压缩 4×16×16，再 patchify 到 4×32×32"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 79（991.8）；官方：5s 720p@24fps 单张消费卡 <9 分钟"
+   }
+  ],
+  "note": "「<9 分钟」是官方声明且未做特定优化，也没说哪张卡；要比速度必须同卡同分辨率重测。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers"
+   }
+  ],
+  "catalogId": "alibaba--wan2-2-ti2v-5b-diffusers",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan2-1-vace",
+  "name": "Wan2.1-VACE",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "date": "25-05-13",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "mid",
+  "headline": "一个模型承载参考 / 重绘 / 局部编辑等全任务，14B，AA 无对应榜位",
+  "verdict": "视频编辑方向最有影响力的开源权重（点赞 522 为 Wan 系最高），但 AA 编辑榜只有 10 个模型且全是闭源商业件，无法给它定位。属于「值得跑，但没数」的一类。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 / 视频 → 视频；参考生成、局部重绘、首尾帧、扩展等复合任务；Apache-2.0"
+   },
+   {
+    "label": "参数或规模",
+    "value": "17.34B（HF safetensors 计数），14B 口径"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：AA 视频编辑榜未收录开源权重，模型卡无第三方读数"
+   }
+  ],
+  "note": "编辑任务的评测口径本身没统一（重绘保真 vs 指令遵循），不同论文的数字不可横比。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-VACE-14B"
+   },
+   {
+    "label": "AA 视频编辑榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/video-editing"
+   }
+  ],
+  "catalogId": "alibaba--wan2-1-vace",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "fastwan2-2-ti2v-5b-fullattn-diffusers",
+  "name": "FastWan2.2 TI2V 5B（FullAttn）",
+  "org": "FastVideo",
+  "teamId": "fastvideo",
+  "date": "25-08-02",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "Wan2.2 5B 的稀疏蒸馏 checkpoint（FullAttn 变体），无速度与质量数字",
+  "verdict": "同门的 FastH3 有「14× / <13s」这样的硬数字，这个 checkpoint 的卡片却一个数都没有。只能当「FastVideo 也在做 Wan 系加速」的线索。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；开放权重"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开 safetensors 计数；基于 Wan2.2 TI2V 5B"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：模型卡无速度 / 质量数字，AA 未收录"
+   }
+  ],
+  "note": "FullAttn 指保留全注意力的消融分支，与稀疏版不是同一取舍，别混为一谈。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers"
+   }
+  ],
+  "catalogId": "fastvideo--fastwan2-2-ti2v-5b-fullattn-diffusers",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "cosmos3-super-image2video",
+  "name": "Cosmos3-Super-Image2Video",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "date": "26-05-21",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 32/81（1252.6）；64.6B 参数，开放权重但非商用友好",
+  "verdict": "英伟达世界模型线的 I2V 件，中游偏上；同代 4 步蒸馏版能到第 20（1274.6），说明瓶颈在采样步数而非底座。合规与算力成本高于能力收益。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "图 → 视频（Video2World 路线）；开放权重"
+   },
+   {
+    "label": "参数或规模",
+    "value": "64.59B（HF safetensors 计数），本批 67 条里最大"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 32（1252.6，[1242,1264]）；4 步版第 20（1274.6）"
+   }
+  ],
+  "note": "许可证为 NVIDIA Open Model License（非 Apache）；64.6B 的推理成本与「中游榜位」不成比例。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/Cosmos3-Super-Image2Video"
+   }
+  ],
+  "catalogId": "nvidia--cosmos3-super-image2video",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan2-2-s2v",
+  "name": "Wan2.2-S2V",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "date": "25-08-25",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "语音驱动视频（S2V）14B，AA 无音频驱动类榜位",
+  "verdict": "垂直任务件：音频 + 人像 → 口型同步视频。AA 的视频榜不覆盖「语音驱动」这一细分，模型卡也没有 WER / 口型同步率的可引用数字。数字人方向只能自建评测。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "音频 + 参考图 → 说话视频；Apache-2.0"
+   },
+   {
+    "label": "参数或规模",
+    "value": "16.30B（HF safetensors 计数）"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：无第三方榜，模型卡无量化对比"
+   }
+  ],
+  "note": "口型同步要用 LSE-C / LSE-D 之类指标，AA 与 VBench 主线都不测，别用通用视频分替代。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-S2V-14B"
+   }
+  ],
+  "catalogId": "alibaba--wan2-2-s2v",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan2-2-vace-fun",
+  "name": "Wan2.2-VACE-Fun",
+  "org": "alibaba-pai",
+  "teamId": "alibaba",
+  "date": "25-09-10",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "社区向 VACE 衍生版（A14B），无榜位、无量化卡",
+  "verdict": "alibaba-pai 的「Fun」系列是把 Wan 改造成更好上手的衍生权重，这条没有独立评测。除非要做 LoRA 生态对比，否则可跳过。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 / 视频 → 视频（VACE 路线衍生）"
+   },
+   {
+    "label": "参数或规模",
+    "value": "14B 档（A14B）"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：AA 未收录，模型卡无量化对比"
+   }
+  ],
+  "note": "",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B"
+   }
+  ],
+  "catalogId": "alibaba--wan2-2-vace-fun",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "stable-virtual-camera",
+  "name": "Stable Virtual Camera",
+  "org": "stabilityai",
+  "teamId": "stability",
+  "date": "25-02-19",
+  "category": "video-gen",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "新视角合成：PSNR 比前 SOTA CAT3D 高 +1.5 dB，支持 1–32 张输入视图与 30 秒闭环漫游",
+  "verdict": "任务定义就不是文生视频：给一张图生成环绕视角。AA 与 VBench 主线都不测这类「几何一致性」，模型卡也没有 PSNR / LPIPS 的可引用数字。当 3D 路线信号看。（复核：原无可核实分值 写「模型卡也没有 PSNR / LPIPS 的可引用数字」。HF 卡本身取不到（仓库 gated，raw README 返回 401），但论文（arXiv 2503.14489）正文明确给出 +1.5 dB PSNR 于 SOTA CAT3D 的提升，并在小视角集上给出完整 PSNR 表（Table 2，Seva 行含 30.30 / 31.53 等逐场景值）。这属于论文自评 ②，任务口径（NVS）本身也不是 AA/VBench 覆盖范围，因此维持「不进 T2V 榜」的事实，但不再是「无量化口径」。封顶 C。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "任务",
+    "value": "单图/多图 → 新视角漫游视频（NVS，几何一致性导向）"
+   },
+   {
+    "label": "PSNR",
+    "value": "较 SOTA CAT3D 在其设定下 +1.5 dB"
+   },
+   {
+    "label": "输入视图",
+    "value": "1–32 张；可生成最长 30 秒、闭环衔接的视频"
+   },
+   {
+    "label": "推理",
+    "value": "单次前向、无需逐场景 3D 蒸馏优化"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 论文自评（HF 卡 gated，未能取到卡正文）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。评测口径应是新视角合成的几何指标，拿视频 FVD 打分会得出无意义结论。",
+  "links": [
+   {
+    "label": "论文（arXiv 2503.14489）",
+    "url": "https://arxiv.org/abs/2503.14489"
+   },
+   {
+    "label": "HF 仓库（gated，正文需授权）",
+    "url": "https://huggingface.co/stabilityai/stable-virtual-camera"
+   }
+  ],
+  "catalogId": "stability--stable-virtual-camera",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "wan2-2-fun-5b-control",
+  "name": "Wan2.2-Fun-5B-Control",
+  "org": "alibaba-pai",
+  "teamId": "alibaba",
+  "date": "25-08-19",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "5B 可控生成衍生版（Control 条件），无独立读数",
+  "verdict": "把 Wan2.2 5B 做成可控条件版本，AA 只认原始 5B 权重（第 79/81）。可控性是否真的提升没有第三方验证。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 + 控制条件 → 视频"
+   },
+   {
+    "label": "参数或规模",
+    "value": "5B 档"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：AA 未单独收录"
+   }
+  ],
+  "note": "",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-Control"
+   }
+  ],
+  "catalogId": "alibaba--wan2-2-fun-5b-control",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "omni-dreams-models",
+  "name": "Omni-Dreams",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "date": "26-04-21",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "英伟达多模态世界模型集合权重，AA 无对应榜位",
+  "verdict": "是「模型集合」而非单一模型，没有可对齐的单一能力口径。当英伟达世界模型路线的素材看，不能当竞品打分。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "多模态（含视频生成 / 预测）；开放权重"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开 safetensors 计数"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：AA 未收录，无量化对比"
+   }
+  ],
+  "note": "仓库是 models 复数，内含多个子模型；引用时必须指明是哪一个子权重。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/omni-dreams-models"
+   }
+  ],
+  "catalogId": "nvidia--omni-dreams-models",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "cosmos-predict2-2b-video2world",
+  "name": "Cosmos-Predict2-2B-Video2World",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "date": "25-04-25",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "2B 的世界模型预测件（视频续写 / 动作条件），不进 T2V 榜",
+  "verdict": "任务是「给定观测预测下一段」，与世界模型叙事对齐但不在 AA 的视频生成榜里。无第三方读数，2B 的规模也说明它是研究与机器人管线用件。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "视频 / 图像 + 条件 → 后续视频（Video2World）"
+   },
+   {
+    "label": "参数或规模",
+    "value": "2B 档"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：AA 未收录；模型卡受限（README 401）"
+   }
+  ],
+  "note": "仓库为受限访问，本轮无法读取模型卡正文，只能确认存在与规模。",
+  "links": [
+   {
+    "label": "HuggingFace（仓库需授权）",
+    "url": "https://huggingface.co/nvidia/Cosmos-Predict2-2B-Video2World"
+   }
+  ],
+  "catalogId": "nvidia--cosmos-predict2-2b-video2world",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "steadydancer",
+  "name": "SteadyDancer",
+  "org": "MCG-NJU",
+  "teamId": "mcg-nju",
+  "date": "25-11-24",
+  "category": "video-gen",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "TikTok 集 FVD 451.3（表内最低）、FID 30.65、SSIM 0.749 / PSNR 17.67 / LPIPS 0.263",
+  "verdict": "解决的是「首帧人物姿态与后续动作漂移」，属垂直问题。有论文（arXiv 2511.19320）但没有进 AA / VBench 的可比读数，只能当人体动画路线样本。（复核：原无可核实分值 写「有论文（arXiv 2511.19320）但没有进 AA / VBench 的可比读数」——AA/VBench 确实没有，但论文 Table 2 本身就有完整数值：与 Moore-AnimateAnyone、MagicAnimate、Champ、Animate-X、HumanVid、RealisDance-DiT 同表，SteadyDancer FVD 451.3 优于 RealisDance-DiT 458.8 为表内最优，FID 30.65 次优（30.39），SSIM/PSNR 居中。作为人体动画专项，主指标（时序 FVD）已并列第一梯队，按 ② 封顶 C。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "任务",
+    "value": "首帧锚定的图生视频（人体动画），主打首帧身份保持"
+   },
+   {
+    "label": "FVD",
+    "value": "451.3（RealisDance-DiT 458.8、HumanVid 691.8、MagicAnimate 876.0）"
+   },
+   {
+    "label": "FID / LPIPS",
+    "value": "30.65 / 0.263（Animate-X 32.77 / 0.280）"
+   },
+   {
+    "label": "SSIM / PSNR",
+    "value": "0.749 / 17.67（表内居中，Champ 0.778 / 18.43 更高）"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 论文自评（TikTok / RealisDance-Val / X-Dance 三集）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/MCG-NJU/SteadyDancer-14B"
+   },
+   {
+    "label": "论文 Table 2（arXiv 2511.19320）",
+    "url": "https://arxiv.org/abs/2511.19320"
+   }
+  ],
+  "catalogId": "mcg-nju--steadydancer",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "wan2-1-fun-v1-1-1-3b-inp",
+  "name": "Wan2.1-Fun-V1.1-1.3B-InP",
+  "org": "alibaba-pai",
+  "teamId": "alibaba",
+  "date": "25-04-24",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "Wan2.1 1.3B 的 InP（首尾帧填充）衍生版，AA 无独立读数",
+  "verdict": "最小尺寸的可控填充件，适合端侧试水；无任何评测读数。 引用时按基座能力折算，不要当作独立模型比较。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图（+ 控制或首尾帧）→ 视频；开放权重"
+   },
+   {
+    "label": "参数或规模",
+    "value": "1.3B"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：AA 未单列衍生版权重"
+   }
+  ],
+  "note": "",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP"
+   }
+  ],
+  "catalogId": "alibaba--wan2-1-fun-v1-1-1-3b-inp",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "ltx-video-0-9-5",
+  "name": "LTX-Video-0.9.5",
+  "org": "Lightricks",
+  "teamId": "lightricks",
+  "date": "25-03-16",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "low",
+  "headline": "AA 收录的是 v0.9.7 13B：I2V-Silent 第 72/81（1030.9）",
+  "verdict": "LTX 的 0.9 世代，AA 只收录了同架构的补丁版 v0.9.7，读数第 72/81。0.9 系列在 2.x 面前已无竞争力，只剩「早期可商用开源 T2V」的历史位置。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；开放权重"
+   },
+   {
+    "label": "参数或规模",
+    "value": "1.92B（HF safetensors 计数）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 72（1030.9，对应 v0.9.7 13B）"
+   }
+  ],
+  "note": "这个数字属于 v0.9.7 13B，不是 0.9.5 本体；只能当方向性参考，不能写成 0.9.5 的实测分。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Lightricks/LTX-Video-0.9.5"
+   }
+  ],
+  "catalogId": "lightricks--ltx-video-0-9-5",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "flux-video-edit",
+  "name": "FLUX Video Edit",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "date": "26-09-11",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "FLUX 3 家族的视频编辑接口，$0.03/s，AA 编辑榜前 10 无它",
+  "verdict": "有可用的商业接口和明确单价，但 AA 编辑榜只排了 10 个模型且没有它——既没进榜也没被排除，属于「有产品、无能力读数」。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "视频 + 指令 → 编辑后视频"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：AA 视频编辑榜前 10 未收录；OpenRouter 有接口，$0.03/s"
+   }
+  ],
+  "note": "「未进前 10」不等于「被评过且落后」，也可能只是样本量不够；不要反过来当成负面结论。",
+  "links": [
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   },
+   {
+    "label": "AA 视频编辑榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/video-editing"
+   }
+  ],
+  "catalogId": "bfl--flux-video-edit",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "flux-video-upscale",
+  "name": "FLUX Video Upscale",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "date": "26-08-20",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "视频超分 / 修复工具件，按百万像素秒计费，无榜位",
+  "verdict": "是流水线工具而不是生成模型：$0.035–0.05 每百万像素秒，分 precise / creative 两档。AA 不测超分，能力只能用 PSNR / 观感自测。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "低清视频 → 高清视频（超分 / 修复）"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：无第三方榜；$0.035（precise）/ $0.05（creative）每百万像素秒"
+   }
+  ],
+  "note": "precise 与 creative 是两种取舍（保真 vs 补细节），报价与效果都要分档说。",
+  "links": [
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "bfl--flux-video-upscale",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "grok-imagine-video",
+  "name": "Grok Imagine Video",
+  "org": "x-ai",
+  "teamId": "xai",
+  "date": "26-05-18",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 9/81（1328.0），T2V 未进前 30",
+  "verdict": "xAI 第一代视频件，I2V 侧意外地强（第 9/81），说明它在「图生运动」上比文生更靠谱。T2V 侧没有读数，整体仍属第二梯队。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；480p–720p，最长 15s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.05/s（480p）、$0.07/s（720p）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 9（1328.0，[1319,1337]）；AA T2V 前 30 未进"
+   }
+  ],
+  "note": "AA 上同时存在小写 \"grok-imagine-video\" 与 \"Grok Imagine Video 1.5\"，前者才是本条；按名字搜容易拿错。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "xai--grok-imagine-video",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "grok-imagine-video-1-5",
+  "name": "Grok Imagine Video 1.5",
+  "org": "x-ai",
+  "teamId": "xai",
+  "date": "26-07-20",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 图生视频第 9（1067.0）、文生第 12（1057.2），I2V-Silent 第 8（1330.8）",
+  "verdict": "xAI 目前最能打的一代：两个榜都在第二梯队中段，I2V 侧接近第一梯队但 CI 不重叠。比 1.0 全面上调，离前六仍有 100+ Elo。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；480p–1080p，最长 15s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.08 / $0.14 / $0.25 每秒（480 / 720 / 1080p）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V 第 9（1067.0）、T2V 第 12（1057.2 [1042,1072]）、I2V-Silent 第 8（1330.8）"
+   }
+  ],
+  "note": "",
+  "links": [
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "xai--grok-imagine-video-1-5",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "grok-imagine-video-1-5-lite",
+  "name": "Grok Imagine Video 1.5 Lite",
+  "org": "x-ai",
+  "teamId": "xai",
+  "date": "26-10-07",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生视频第 19（990.1），1080p 单价只有 1.5 的一半多",
+  "verdict": "降价档：1080p 每秒 $0.14 对 $0.25，代价是 T2V 掉到第 19（比 1.5 低 67 Elo）。做成本敏感对比时它是 xAI 侧的锚点。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；480p–1080p，最长 15s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.02 / $0.03 / $0.14 每秒（480 / 720 / 1080p）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA T2V 第 19（990.1，[976,1004]）；I2V 侧未单独列"
+   }
+  ],
+  "note": "1080p 单价（$0.14）相对 480p（$0.02）跳了 7 倍，跨分辨率比价会得出相反结论。",
+  "links": [
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "xai--grok-imagine-video-1-5-lite",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hailuo-2-3",
+  "name": "Hailuo 2.3",
+  "org": "minimax",
+  "teamId": "minimax",
+  "date": "26-04-21",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 30/81（1255.0），Fast 变体第 28",
+  "verdict": "MiniMax 在 H3 之前的一代，I2V 中游（第 30/81）。Fast 变体榜位反而更高（第 28）、价格只要 $1.00/min，是这条线里性价比最清楚的档。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "图 + 文 → 视频；1080p，最长 10s，无音频"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.0817/s"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 30（1255.0）；Hailuo 2.3 Fast 第 28（1256.5）"
+   }
+  ],
+  "note": "AA 上的 \"Hailuo 02 Pro/Standard/Fast\" 是 2.0 代，与 2.3 不是同一条，别把 02 的分数记到 2.3 上。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "minimax--hailuo-2-3",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "minimax-h3",
+  "name": "H3",
+  "org": "MiniMax",
+  "teamId": "minimax",
+  "date": "26-07",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "AA 图生视频第 1（1139.5）、文生视频第 3（1158.4），最佳开放权重，HF 下载 544 万",
+  "verdict": "本批唯一的 A：唯一同时拿到 I2V 第一和 T2V 前三的模型，也是唯一开放权重的一线件（33B，HF 544 万下载、6412 点赞）；编辑榜同样第 5。闭源阵营没有第二个覆盖面这么全的。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 原生音频；开放权重（H3-Base）"
+   },
+   {
+    "label": "参数或规模",
+    "value": "33.1B（HF safetensors 计数）；下载 544 万、点赞 6412（26-10-28）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V 第 1（1139.5 [1124,1156]）、T2V 第 3（1158.4 [1144,1172]）、I2V-Silent 第 4（1356.2）、视频编辑第 5（1124.5）"
+   }
+  ],
+  "note": "许可证是 HuggingFace “other” 而非 Apache，商用条款需逐条读。T2V 与 Wan 3.0 差 15 Elo，但两者 CI 重叠——准确说法是「统计上并列第一梯队」，别写成「超过 Wan 3.0」。",
+  "links": [
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+   }
+  ],
+  "catalogId": "minimax--h3",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hailuo-h3-max",
+  "name": "H3 Max",
+  "org": "minimax",
+  "teamId": "minimax",
+  "date": "26-09-02",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生视频第 7（1152.4）、图生第 6（1125.1），CI 与榜首重叠",
+  "verdict": "H3 的闭源加强档，两个榜都在第 6–7，CI 与榜首重叠（统计并列）但没有独立优势：T2V 反比开源的 H3 低 6 Elo，I2V 低 14 Elo。「Max」买到的是分辨率与稳定性，不是分数。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 音频；2K，最长 15s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.13/s"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA T2V 第 7（1152.4 [1137,1167]）、I2V 第 6（1125.1 [1108,1142]）、I2V-Silent 第 7（1338.7 档）"
+   }
+  ],
+  "note": "名字带 Max 但榜位低于基础版 H3，是「贵且闭源」而非「更强」；站内排序若按名称会误判。",
+  "links": [
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "minimax--hailuo-h3-max",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "heygen-avatar-iv",
+  "name": "HeyGen Avatar IV",
+  "org": "heygen",
+  "teamId": "heygen",
+  "date": "26-08-25",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "数字人分身第四代，$0.05/s，AA 无数字人类榜位",
+  "verdict": "同厂的 HeyGen Video 1 在 AA 文生视频能排第 4，但 Avatar IV 是「真人形象复刻」产品，评测维度（身份保真、口型、自然度）AA 不测。有价格无能力读数。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "人像 + 音频 → 数字人视频；720p / 1080p"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.05/s"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：无第三方数字人榜；同厂 HeyGen Video 1 的 AA 分数不适用"
+   }
+  ],
+  "note": "别把 HeyGen Video 1 的 AA 第 4 借给它，两者是不同产品线。",
+  "links": [
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "heygen--heygen-avatar-iv",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "kling-video-o1",
+  "name": "Kling Video O1",
+  "org": "kwaivgi",
+  "teamId": "kuaishou",
+  "date": "26-04-21",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 上对应 Kling O1 Pro（December）：I2V-Silent 第 15/81（1280.9）",
+  "verdict": "「O1」是统一多模态那一支，AA 收录的是 O1 Pro（12 月版）第 15/81。比 3.0 系列略高，但差第一梯队 80+ Elo。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 音频；720p，最长 10s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.112/s"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 15（1280.9，[1257,1305]，Kling O1 Pro 12 月版）"
+   }
+  ],
+  "note": "catalog 的 \"Kling Video O1\" 与 AA 的 \"Kling O1 Pro\" 是否同一权重未获官方确认；AA 还另有 January 版，两版分差明显，引用必须带月份。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "kuaishou--kling-video-o1",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "kling-video-v3-0-pro",
+  "name": "Kling Video v3.0 Pro",
+  "org": "kwaivgi",
+  "teamId": "kuaishou",
+  "date": "26-04-30",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 图生视频第 18（1000.0，榜单锚点）、I2V-Silent 第 17（1277.1）",
+  "verdict": "可灵 3.0 主力档，两张榜都在第 17–18，正好是 AA 的 1000 分基准——「标尺级」中游。作为国内第一梯队的对照组仍有价值，但已不是能力前沿。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 音频；720p，最长 15s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.112/s，带音频 $0.168/s"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V 第 18（1000.0 锚点）、I2V-Silent 第 17（1277.1）、T2V 第 18（1000.0）"
+   }
+  ],
+  "note": "AA 的 1000.0 是锚点常数，不是测出来的值；catalog 记 26-04-30，AA 记 2026-02-04，发布日期口径不一致，需回官网确认。",
+  "links": [
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "kuaishou--kling-video-v3-0-pro",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "kling-video-v3-0-standard",
+  "name": "Kling Video v3.0 Standard",
+  "org": "kwaivgi",
+  "teamId": "kuaishou",
+  "date": "26-04-30",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 22/81（1270.0）；$0.084/s 比 Pro 便宜 25%",
+  "verdict": "3.0 的降价档，榜位只掉 5 名（第 22 对第 17），单位价格便宜四分之一。同代里性价比最清楚的一档。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 音频；720p，最长 15s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.084/s，带音频 $0.126/s"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 22（1270.0，[1261,1279]）"
+   }
+  ],
+  "note": "OpenRouter 上 Std 与 Pro 都只开放 720p，但计费表里塞了 480p / 1080p 评级，价目表与实开能力不一致。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "kuaishou--kling-video-v3-0-standard",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "luma-ray-3-2",
+  "name": "Luma Ray 3.2",
+  "org": "Luma AI",
+  "teamId": "luma",
+  "date": "26-06-09",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 上是 Ray 3（第 46/81，1215.2）；3.2 卖点是 16 关键帧 + 16-bit HDR，仍无音频",
+  "verdict": "Ray 3.2 把卖点放在「可导演」而非「更好看」：单段最多 16 个关键帧、原生 16-bit HDR + EXR 导出、Modify Video 最长 20s。但这些都没进 AA——榜上只有 Ray 3 的第 46/81。控制力是真差异，画质位置不是。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 / 视频 → 视频，含 Modify Video、Reframe；无原生音频；闭源仅 API"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；360p–1080p，5 / 10s；16 关键帧；16-bit HDR + EXR（ACES2065-1）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 46（1215.2，Ray 3 读数）；Ray 3.2 无榜位；独立测评 720p/5s 单条 $1.00、耗时 62–98s（26-09-10）"
+   }
+  ],
+  "note": "「20s @1080p」只适用于 Modify Video（24fps 下；30fps 为 15s、60fps 为 7s），文生 / 图生仍是 5 或 10 秒——通稿把两者写在一起，极易误读。且它不出音频，与同期音画同出的模型不在一个能力集合。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "官方发布（26-06-09）",
+    "url": "https://lumalabs.ai/news/introducing-ray-3-2"
+   },
+   {
+    "label": "独立实测",
+    "url": "https://moda.app/resources/models/luma-ray-3-2"
+   }
+  ],
+  "catalogId": "luma--luma-ray-3-2",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "runway-aleph-2-0",
+  "name": "Runway Aleph 2.0",
+  "org": "runway",
+  "teamId": "runway",
+  "date": "26-07-29",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 视频编辑第 9/10（1011.6），$0.28/s 却是全榜最贵档之一",
+  "verdict": "编辑榜上排第 9，比榜首 Wan 3.0 低 186 Elo，单价却是它的两倍多。「贵且不在第一梯队」——Runway 的品牌溢价在数据上很明显。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "视频 + 指令 → 编辑后视频"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.28/s，单次最低 $0.56"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA 视频编辑第 9（1011.6），榜首 Wan 3.0 为 1197.7"
+   }
+  ],
+  "note": "编辑榜只有 10 个模型，第 9 的样本意义有限；且各家对「编辑」定义不同（重绘 / 续写 / 换风格），可比性弱于 T2V 榜。",
+  "links": [
+   {
+    "label": "AA 视频编辑榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/video-editing"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "runway--runway-aleph-2-0",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "runway-gen-4-5",
+  "name": "Runway Gen-4.5",
+  "org": "runway",
+  "teamId": "runway",
+  "date": "26-07-29",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 25/81（1264.9），$0.12/s",
+  "verdict": "Gen 系列最新一版，I2V 第 25——比 Aleph 好、比第一梯队差 100 Elo。Runway 现在的位置是「稳定的商业中游」，不再是定义者。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；720p，最长 10s，无音频"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.12/s"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 25（1264.9，[1255,1275]）"
+   }
+  ],
+  "note": "无原生音频（OpenRouter 标 false），与同期主打音画同出的模型不在一个能力集合里。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "runway--runway-gen-4-5",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "seedance-1-5-pro",
+  "name": "Seedance 1.5 Pro",
+  "org": "bytedance",
+  "teamId": "bytedance",
+  "date": "26-03-23",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 29/81（1255.8）",
+  "verdict": "2.0 之前的过渡代，I2V 第 29。同门 2.0 已经到第 6，1.5 除存量接口外没有跟踪价值。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 音频；480p–1080p，最长 12s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；按 video token 计费（$2.4e-6，无音频减半）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 29（1255.8，[1247,1265]）"
+   }
+  ],
+  "note": "",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "bytedance--seedance-1-5-pro",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "seedance-2-0",
+  "name": "Seedance 2.0",
+  "org": "bytedance",
+  "teamId": "bytedance",
+  "date": "26-04-15",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 图生视频第 7（1121.5，CI 与榜首重叠）、I2V-Silent 第 6（1338.7）、T2V 第 9",
+  "verdict": "统计上黏在第一梯队尾巴上：I2V 第 7 的 CI [1103,1139] 与榜首 [1124,1156] 重叠，但没有任何维度是它第一。4K 输出是规格优势，不是分数优势。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 音频；480p–4K，最长 15s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；video token 计费，1080p 档 $7.7e-6/token"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V #7（1121.5）、I2V-Silent #6（1338.7）、T2V #9（1135.9 [1121,1151]）、编辑 #7（1081.8）"
+   }
+  ],
+  "note": "4K 是少数能开到 4K 的模型之一，但 AA 的打分不在 4K 档；「支持 4K」与「4K 下画质」是两件事。",
+  "links": [
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "bytedance--seedance-2-0",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "sora-sora-2",
+  "name": "Sora（含 Sora 2）",
+  "org": "OpenAI",
+  "teamId": "openai",
+  "date": "24-12",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "AA I2V-Silent 第 80/81（981.4，24-12 版）；Sora 2 无独立读数",
+  "verdict": "最能说明「口碑 ≠ 榜位」的样本：Sora 在 AA 的图生视频榜上倒数第二，落后榜首 387 Elo。Sora 2 至今没有进 AA，也拿不出第三方量化对比。叙事影响力仍是第一，能力位置不是。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频（Sora 2 起带音频）"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 80/81（981.4，[968,994]，对应 24-12 首发版）；Sora 2 未进榜"
+   }
+  ],
+  "note": "981.4 是 2024-12 首发版的分，不能代表 Sora 2；但 Sora 2 同样拿不出可复核读数——这正是它该被降级的理由，此处给 D 只因老版有榜位可查。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   }
+  ],
+  "catalogId": "openai--sora-sora-2",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "veo-3-1",
+  "name": "Veo 3.1",
+  "org": "google",
+  "teamId": "google-deepmind",
+  "date": "26-03-23",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "AA 文生视频第 21（960.6）、图生第 13（1028.3）——比榜首低 213 Elo",
+  "verdict": "本批最大的认知反差：Veo 3.1 在 AA 两个主榜都只在第二梯队末段，T2V 第 21/30。它仍是音画同出与指令遵循的体验标杆，但「Veo 是第一」在榜上不成立。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 原生音频；720p–4K，最长 8s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.40/s（带音频）、$0.20/s（无音频）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA T2V 第 21（960.6 [945,977]）、I2V 第 13（1028.3 [1011,1045]）、I2V-Silent 第 31（1253.0）"
+   }
+  ],
+  "note": "AA 的 T2V 榜是整体偏好投票，Veo 的强项（指令遵循、物理）未被单独加权；引用时要说明这是人偏好而非能力分解。$0.40/s 也是本批最贵档。",
+  "links": [
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "google-deepmind--veo-3-1",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "vidu-q4",
+  "name": "Vidu Q4",
+  "org": "生数科技",
+  "teamId": "shengshu",
+  "date": "26-10-07",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "high",
+  "headline": "15 参考图 / 3 段音频 / 2K–4K / 16s / 0.09 元每秒起——但零能力指标",
+  "verdict": "本期「宣称最强、指标最空」的典型：官方通稿把规格写满（15 图、3 音频、4K、10bit、16s、多镜头），却没有任何一项能力基准或第三方读数；AA 至今只有 Q3。规格能核，强弱不能核。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "参考生视频（1–15 图 + 0–3 段音频）与图生视频；音画同出"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；540P–4K，单次最长 16s，10bit 色深"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：AA 仅收录到 Vidu Q3；官方通稿无任何基准分数"
+   }
+  ],
+  "note": "通稿说 15 张参考图，API schema 实际只给 12 张；通稿「$0.014/秒起」是限时促销价，API 常规价 $0.045/秒起。两个口径都偏低报，引用前必须自己跑一次。",
+  "links": [
+   {
+    "label": "官方模型页",
+    "url": "https://www.vidu.com/zh/vidu-q4"
+   },
+   {
+    "label": "第三方核对（含 API 与通稿差异）",
+    "url": "https://aivideos.eu/blog/vidu-q4-review-2026"
+   }
+  ],
+  "catalogId": "shengshu--vidu-q4",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan-2-6",
+  "name": "Wan 2.6",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "date": "26-03-28",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 45/81（1221.7）；带原生音频，最长 10s",
+  "verdict": "Wan 闭源线里承上启下的一代，I2V 第 45。技术上是「开源 2.2 → 闭源 3.0」的过渡，能力上也确实是过渡水平。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 音频；720p / 1080p，最长 10s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.04–0.15/s 按分辨率与任务分档"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 45（1221.7，[1212,1232]）"
+   }
+  ],
+  "note": "OpenRouter 上 T2V 与 I2V 单价不同（720p：$0.08 vs $0.10），比价要按任务分开。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "alibaba--wan-2-6",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan-2-7",
+  "name": "Wan 2.7",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "date": "26-04-15",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生第 15（1037.0）、视频编辑第 8（1076.5）",
+  "verdict": "Wan 2.x 闭源线的收尾代，T2V 第 15、编辑第 8。首尾帧 + 音频 + 视频编辑三合一是它的实际卖点，比 2.6 全面但不进第一梯队。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 音频；首帧 / 首尾帧；另支持视频编辑"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；统一 $0.10/s"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA T2V 第 15（1037.0 [1022,1052]）、视频编辑第 8（1076.5）"
+   }
+  ],
+  "note": "AA 的 T2V 表里它显示为 \"Wan2.7-260612\"（带日期后缀），按名字检索会漏。",
+  "links": [
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "AA 视频编辑榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/video-editing"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "alibaba--wan-2-7",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan-happyhorse-1-0",
+  "name": "HappyHorse 1.0",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "date": "26-06-24",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生第 16（1032.6）、图生第 12（1042.3）、I2V-Silent 第 12（1294.1）",
+  "verdict": "I2V 侧明显强于 T2V（第 12 对第 16），说明它偏「图生运动」而非「文生创意」。中游偏上的第二梯队，值得当对照但不必追。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；720p / 1080p，最长 15s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.0988/s（720p）、$0.1694/s（1080p）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA T2V 第 16（1032.6）、I2V 第 12（1042.3）、I2V-Silent 第 12（1294.1）、编辑第 6（1090.1）"
+   }
+  ],
+  "note": "catalog 把归属记为 alibaba，AA 的 creator 字段是 HappyHorse——归属口径待确认，引用前别写成「阿里自研」。",
+  "links": [
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "alibaba--wan-happyhorse-1-0",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan-happyhorse-1-1",
+  "name": "HappyHorse 1.1",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "date": "26-06-24",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生第 13（1050.1）、图生第 10（1060.7）、I2V-Silent 第 10（1314.0）",
+  "verdict": "1.0 的小幅升级：三张榜各进 2–3 名，1080p 单价反而降了（$0.1278 对 $0.1694）。同代里「加量降价」的少数派。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；720p / 1080p，最长 15s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；$0.0988/s（720p）、$0.1278/s（1080p）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA T2V 第 13（1050.1）、I2V 第 10（1060.7）、I2V-Silent 第 10（1314.0）"
+   }
+  ],
+  "note": "1.0 与 1.1 在 catalog 里同日记为 26-06-24，两版差异只能靠榜位而非日期区分。",
+  "links": [
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "catalogId": "alibaba--wan-happyhorse-1-1",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "seedance-1-0",
+  "name": "Seedance 1.0",
+  "org": "字节跳动",
+  "teamId": "bytedance",
+  "date": "25-06-10",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 41/81（1234.3）",
+  "verdict": "字节视频线的起点。榜位第 41，Mini 版第 62——两三代之后已被完全覆盖，只剩历史坐标。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；多分辨率"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；AA 列价 $7.32/min"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 41（1234.3 [1225,1243]）；Seedance 1.0 Mini 第 62（1138.3）"
+   }
+  ],
+  "note": "1.0 与 1.0 Mini 是两个不同尺寸，Mini 低 96 Elo，别合并成一个数。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   }
+  ],
+  "catalogId": "bytedance--seedance-1-0",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "veo-3",
+  "name": "Veo 3",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "date": "25-05",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 44/81（1225.0）；3.1 已全面取代",
+  "verdict": "第一代「音画同出」的商业化样板，历史意义大于当前能力：第 44/81，已被 3.1 三档全覆盖。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频 + 原生音频；720p / 1080p，8s"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；AA 列价 $12/min 档"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 44（1225.0 [1215,1235]）"
+   }
+  ],
+  "note": "catalog 只记到年月（25-05）；与 3.1 的差距约 28 Elo，同代内升级收益有限。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   }
+  ],
+  "catalogId": "google-deepmind--veo-3",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "kling-2-5-turbo",
+  "name": "Kling 2.5 Turbo",
+  "org": "快手可灵",
+  "teamId": "kuaishou",
+  "date": "25-09",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent 第 11/81（1298.2），是 3.0 之前可灵的最高位",
+  "verdict": "可灵在 3.0 之前的最强档，I2V 第 11/81、离第一梯队 59 Elo。作为「上一代国产第一梯队」的标尺仍然有用：3.0 Pro 反而比它低 21 Elo。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；1080p"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；AA 列价 $4.2/min"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 11（1298.2 [1289,1307]）"
+   }
+  ],
+  "note": "「Turbo 比后继 3.0 Pro 分数更高」说明代际升级不一定涨分；catalog 只到年月。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   }
+  ],
+  "catalogId": "kuaishou--kling-2-5-turbo",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "vidu-q2",
+  "name": "Vidu Q2",
+  "org": "生数科技",
+  "teamId": "shengshu",
+  "date": "25-09-25",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA I2V-Silent：Q2 Turbo 第 40（1236.3）、Q2 Pro 第 42（1233.3）",
+  "verdict": "生数 Q 系列中段，两档差 3 Elo 基本可忽略。Q3 已到第 13、Q4 未进榜——Q2 的位置说明这家在中游徘徊了两代。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频；Pro / Turbo 两档"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；Turbo $4.0/min、Pro $6.1/min（AA 列价）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent：Turbo 第 40（1236.3）、Pro 第 42（1233.3）"
+   }
+  ],
+  "note": "Turbo 分数高于 Pro 却更便宜，说明「Pro」在这一代不是能力档而是功能档；别按命名排序。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   }
+  ],
+  "catalogId": "shengshu--vidu-q2",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "pika-2-2",
+  "name": "Pika 2.2",
+  "org": "Pika Labs",
+  "teamId": "pika",
+  "date": "25-02-27",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "low",
+  "headline": "AA I2V-Silent 第 75/81（1013.3）",
+  "verdict": "Pika 在榜上的位置已经很清楚：倒数第七。它在消费级玩法（特效、变形）上有自己的用户，但通用质量已掉出可比区间。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "图 → 视频（特效 / 变形玩法为主）"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；AA 列价 $5.4/min"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA I2V-Silent 第 75/81（1013.3 [1001,1025]）；Pika 2.5 第 51（1199.0）"
+   }
+  ],
+  "note": "官网 pika.art 在浏览器与 curl 下均无响应（本仓 blocked.json 已记），规格只能靠榜位反推。",
+  "links": [
+   {
+    "label": "AA 图生视频榜（Silent 分榜）",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video#silent"
+   }
+  ],
+  "catalogId": "pika--2-2",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "wan2-2-animate-14b",
+  "name": "Wan2.2-Animate-14B",
+  "org": "阿里 Wan",
+  "teamId": "alibaba",
+  "date": "25-09-11",
+  "category": "video-gen",
+  "evidence": [
+   "③"
+  ],
+  "sig": "mid",
+  "headline": "角色动画 / 替换（Animate）14B，HF 下载 20.4 万，AA 无榜位",
+  "verdict": "本批最容易被漏掉的一个：HF 下载 20.4 万、点赞 1302，是「给定角色 + 驱动视频 → 动画」这条线最常用的开源权重，但 AA 完全没测这类任务，能力只能自建评测。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "角色图 + 驱动视频 → 动画视频；支持角色替换模式；Apache-2.0"
+   },
+   {
+    "label": "参数或规模",
+    "value": "17.27B（HF safetensors 计数）；下载 203,827（26-10-28）"
+   },
+   {
+    "label": "能力指标",
+    "value": "无可核实指标：AA 无角色动画类榜位，模型卡无第三方读数"
+   }
+  ],
+  "note": "catalog 里 downloads 记为 0，与 HF 实查 203,827 严重不符，站内排序会把它埋掉。评测要用身份保真 + 动作迁移指标，通用视频分不可替代。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-Animate-14B"
+   }
+  ],
+  "catalogId": "alibaba--wan2-2-animate-14b",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "open-sora-v2",
+  "name": "Open-Sora v2",
+  "org": "HPC-AI Tech（潞晨）",
+  "teamId": "hpcai",
+  "date": "25-03-04",
+  "category": "video-gen",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "11B 全开源：官方称与 Sora 的 VBench 差距从 4.52% 缩到 0.69%",
+  "verdict": "最有价值的「非商业路线」样本：11B、训练与推理全开、单卡到多卡都能跑，官方用 VBench 与 Sora 的差距作为主指标（4.52% → 0.69%）。能力不在第一梯队，但它是少数把训练成本摊开讲的团队。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文 / 图 → 视频，单模型双任务；256px / 768px"
+   },
+   {
+    "label": "参数或规模",
+    "value": "11B；Apache-2.0；HF 下载 4,879"
+   },
+   {
+    "label": "能力指标",
+    "value": "官方：VBench 上与 Sora 的差距由 4.52%（1.2）收窄至 0.69%（2.0）；AA 未收录"
+   }
+  ],
+  "note": "「差距 0.69%」是自报的 VBench 相对差，不是绝对分数，也没有第三方复现；768px 上限低于同期商业件。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/hpcai-tech/Open-Sora-v2"
+   }
+  ],
+  "catalogId": "hpcai--open-sora-v2",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "onestreamer",
+  "name": "OneStreamer",
+  "org": "MCG-NJU",
+  "teamId": "mcg-nju",
+  "date": "26-09-28",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "4B：OVOBench 58.8→72.1、StreamingBench 实时项 81.8→86.9，八个流式基准综合最佳（2026-09-28）",
+  "verdict": "流式视频（边看边决定何时回答）这条细分上，把基座 Qwen3-VL-4B 的 OVOBench 从 58.8 拉到 72.1、StreamingBench 实时子项 81.8→86.9，八个基准综合第一。是真·专项 SOTA 的形态：绝对分不算高，但在「在线、要自己判断何时说话」这个约束下领先。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "4B（初始化自 Qwen3-VL-4B-Instruct）"
+   },
+   {
+    "label": "OVOBench",
+    "value": "Overall 58.8（基座）→ 72.1"
+   },
+   {
+    "label": "StreamingBench",
+    "value": "Real-Time 81.8（基座）→ 86.9"
+   },
+   {
+    "label": "机制",
+    "value": "边解读视频流、边记录带时间锚的证据、自行决定何时响应"
+   }
+  ],
+  "note": "八个基准各自用不同 metric，官方只声明「汇总最佳」，不给统一分数，跨模型比较要按单榜看。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/MCG-NJU/OneStreamer-4B"
+   }
+  ],
+  "catalogId": "mcg-nju--onestreamer",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "deepseek",
+  "name": "DeepSeek-V4.1-Flash",
+  "org": "deepseek-ai",
+  "teamId": "deepseek",
+  "date": "26-09-10",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "MMMU-Pro 4-shot 56.5、MMLU-Pro 74.1；KV cache 较上代降约 4 倍（2026-09-10）",
+  "verdict": "本质是文本/agent 主力模型，视觉只到「能读图」的程度：MMMU-Pro 56.5 比同期视觉专模低 20 分上下。真正值得记的是工程机制——每 token 的 KV cache 相对历史代降约 437 倍，这才是它便宜的原因。",
+  "specs": [
+   {
+    "label": "视觉",
+    "value": "MMMU-Pro（EM，4-shot）56.5"
+   },
+   {
+    "label": "文本",
+    "value": "MMLU-Pro 74.1；DROP F1 87.9；BigCodeBench Pass@1 60.6；LongBench-V2 45.2"
+   },
+   {
+    "label": "效率",
+    "value": "每 token 全局 KV cache 相对上代约 -4 倍、相对历史代约 -437 倍"
+   }
+  ],
+  "note": "MMMU-Pro 是 base 模型 4-shot 口径，与 instruct 模型的 0-shot/带工具分数不可直接比，站内不要把它和 Gemma 4 的 76.9 并列。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+   }
+  ],
+  "catalogId": "deepseek--deepseek",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "glm-5-3",
+  "name": "GLM-5.3",
+  "org": "zai-org",
+  "teamId": "zhipu",
+  "date": "26-08-25",
+  "category": "vision",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "第三方真实视觉任务第 44/63（55.8%，2026-10-13）；官方视觉口径只有 MMVU 80.5、MVBench 77.8",
+  "verdict": "320B-A18B 的原生多模态，但视觉是「接进 agent 环」的配套能力，不是竞争力本身：Roboflow 那套五个真实视觉任务的第三方评测里排第 44/63（55.8%），目标检测更是第 55/63（33.1%）。官方发布物料里没有任何一个标准视觉基准（MMMU/DocVQA/OCRBench 全无），只有 MMVU/MVBench 两个偏视频的分数，口径对不上第三方。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "320B 总参 / 18B 激活（MoE），24 层视觉编码器，原生 FP8"
+   },
+   {
+    "label": "上下文",
+    "value": "1,048,576 tokens"
+   },
+   {
+    "label": "第三方视觉",
+    "value": "Roboflow Vision Evals 综合 55.8%，#44/63；目标检测 33.1%，#55/63（2026-10-13）"
+   },
+   {
+    "label": "官方多模态",
+    "value": "MMVU 80.5；MVBench 77.8；Chartography w/ tools 78.0；OfficeQA Pro 62.4"
+   },
+   {
+    "label": "效率",
+    "value": "相对 GLM-5.3 注意力计算 -3.01x、KV cache -4.44x"
+   },
+   {
+    "label": "文本侧",
+    "value": "Artificial Analysis Intelligence Index 57（独立第三方，非视觉）"
+   }
+  ],
+  "note": "典型的「一家一个口径」：官方卡不列标准视觉基准，第三方 Roboflow 却把它排到中下游；另有社区量化版在 8×H100 上报 MMMU val 0.747、OCRBench 888/1000，与官方口径又不一致。三方数字别混用。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+   },
+   {
+    "label": "Roboflow 视觉评测",
+    "url": "https://playground.roboflow.com/models/z-ai/glm-5-3-flash"
+   }
+  ],
+  "catalogId": "zhipu--glm-5-3",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "qwen3-8-flash-next",
+  "name": "Qwen3.8-Flash-Next",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "date": "26-08-24",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "轻量档：AndroidWorld 84.5、LVBench 76.6、RealWorldQA 88.5，反超自家 27B 稠密（2026-08-24）",
+  "verdict": "定位是便宜的 Flash 档，但视觉智能体与长视频两项都压过同表更贵的 Qwen3.8-27B（AndroidWorld 84.5 vs 81.9、LVBench 76.6 已属第一梯队水位）。这是典型的「价格/尺寸档专项领先」，按 B 记；通用感知没有 MMMU 口径，不能按 A 记。",
+  "specs": [
+   {
+    "label": "定位",
+    "value": "Qwen3.8 家族轻量档（Flash-Next），原生图像 + 视频"
+   },
+   {
+    "label": "视觉智能体",
+    "value": "AndroidWorld 84.5；OSWorld 2.0 binary 19.4 / partial 52.3；ERQA 72.3"
+   },
+   {
+    "label": "视频/感知",
+    "value": "LVBench 76.6；RealWorldQA 88.5"
+   },
+   {
+    "label": "视觉推理",
+    "value": "MathVision 90.6（无 CI）/ 95.7（带 CI）；CharXiv(RQ) 84.6 / 90.6"
+   },
+   {
+    "label": "对照",
+    "value": "同表 Qwen3.8-27B、Qwen3.7-Plus、Claude-Opus-4.6(Max)"
+   }
+  ],
+  "note": "OSWorld 2.0 只给了 binary 19.4 / partial 52.3，与别家报的 OSWorld-Verified 不是同一套口径，不能横向比。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+   }
+  ],
+  "catalogId": "alibaba--qwen3-8-flash-next",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "qwen3-8",
+  "name": "Qwen3.8",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "date": "26-08-05",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "27B 稠密：OSWorld-Verified 84.3，同表 Claude Opus 4.6 Max 仅 72.7（2026-08-05）",
+  "verdict": "通用视觉推理的绝对分数不低（MathVision 90.0/带 CI 94.6、CharXiv 83.7/90.2、OmniDocBench 91.1），但真正的独立优势在屏幕操作：OSWorld 84.3、AndroidWorld 81.9，把同表的 Opus 4.6 Max（72.7 / 62.0）甩开一档。缺 MMMU 这类通用榜成绩，也没进任何第三方视觉榜，所以只给专项 B 而不是 A。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "27B 稠密，原生视觉语言（图像 + 视频，小时级长视频）"
+   },
+   {
+    "label": "屏幕/电脑操作",
+    "value": "OSWorld-Verified 84.3；AndroidWorld 81.9；WebArena-Verified 64.8；RecreationBench 47.1"
+   },
+   {
+    "label": "视觉推理",
+    "value": "MathVision 90.0（无 CI）/ 94.6（带 CI）；CharXiv(RQ) 83.7 / 90.2；RealWorldQA 85.9；ERQA 65.5"
+   },
+   {
+    "label": "文档",
+    "value": "OmniDocBench 1.5 91.1"
+   },
+   {
+    "label": "对照",
+    "value": "同表 Qwen3.6-27B 63.9（OSWorld）、Qwen3.7-Plus 73.3、Muse Glimmer-30B 65.9"
+   }
+  ],
+  "note": "官方表刻意不报 MMMU；且 MathVision/CharXiv 标了「修正标注 + 固定 prompt」的口径（脚注 1/2），与别家表的同名字段不完全可比。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+   }
+  ],
+  "catalogId": "alibaba--qwen3-8",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "joyai-vl-interaction",
+  "name": "JoyAI-VL-Interaction",
+  "org": "jdopensource",
+  "teamId": "jd",
+  "date": "26-07-21",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "26 个视频基准平均 57.53，高于 Qwen3-VL-8B-Instruct 的 54.16（+3.37）（2026-07-21）",
+  "verdict": "8B 的「视觉驱动实时交互」模型：看直播流，每秒自己决定说话/沉默/转交，这是它宣称的第一个开源形态。26 个视频基准平均 57.53 比 Qwen3-VL-8B 高 3.37 分，机制与指标都站得住，按专项 B 记。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "8B 档，vision-first 实时交互"
+   },
+   {
+    "label": "视频基准",
+    "value": "26 个标准视频理解基准平均 57.53（Qwen3-VL-8B-Instruct 54.16，+3.37）"
+   },
+   {
+    "label": "机制",
+    "value": "逐秒决策三选一：发言 / 保持沉默 / 转交；在线流式而非离线批处理"
+   }
+  ],
+  "note": "平均分是把 26 个不同 metric 的基准直接平均，权重视厂商而定；分项表要回论文（arXiv 2606.14777）看。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/jdopensource/JoyAI-VL-Interaction"
+   }
+  ],
+  "catalogId": "jd--joyai-vl-interaction",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "moss-vl-realtime",
+  "name": "MOSS-VL-Realtime",
+  "org": "OpenMOSS-Team",
+  "teamId": "openmoss",
+  "date": "26-07-14",
+  "category": "vision",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "卡片无 benchmark，结果只有图（2026-07-14）",
+  "verdict": "MOSS-VL 的实时版，卡上给的是推理参数（默认 1 FPS、最多 256 帧、视频最大像素 201M）而不是成绩。架构与实时定位清楚，但没有任何可比的量化结果。",
+  "specs": [
+   {
+    "label": "输入",
+    "value": "默认 1.0 FPS，最多 256 帧，video_max_pixels 201,326,592"
+   },
+   {
+    "label": "定位",
+    "value": "实时视频理解（流式）"
+   }
+  ],
+  "note": "卡片无 benchmark 段落，视觉结果以图片形式给出、无可机读数字。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VL-Realtime"
+   }
+  ],
+  "catalogId": "openmoss--moss-vl-realtime",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "inkling",
+  "name": "Inkling",
+  "org": "thinkingmachines",
+  "teamId": "thinkingmachines",
+  "date": "26-07-14",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "MMMU-Pro（Standard 10）73.5%，effort=0.99（2026-07-14）",
+  "verdict": "唯一公开的视觉数字是 MMMU-Pro 73.5%，比 Gemma 4 31B 在第三方榜的 76.9 低 3.4 分，落在第一梯队下沿；不进 A。它的问题是只报了这一个视觉基准，其余全是代码/agent 榜（对比对象含 Gemini 3.1 Pro、GPT 5.6 Sol），所以只能判「比肩」而看不出独立优势。",
+  "specs": [
+   {
+    "label": "MMMU-Pro",
+    "value": "73.5%（Standard 10 口径，effort=0.99）"
+   },
+   {
+    "label": "对照",
+    "value": "同表 Nemotron 3 Ultra / Kimi K2.5 / Kimi K2.6 / GLM 5.2 / DeepSeek V4 Pro（开源）与 Gemini 3.1 Pro / Claude Fable 5 / GPT 5.6 Sol（闭源）"
+   },
+   {
+    "label": "定位",
+    "value": "原生多模态 + agentic，视觉与工具调用同环"
+   }
+  ],
+  "note": "视觉只有这一个数，且对比分数由厂商在 2026-07-14 自行生成、未复核；把 73.5 当「通用视觉 SOTA」引用会失真。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/thinkingmachines/Inkling"
+   }
+  ],
+  "catalogId": "thinkingmachines--inkling",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hy-embodied-vlm-1-0",
+  "name": "Hy-Embodied-VLM-1.0",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "date": "26-07-14",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "38 个具身基准里 19 项第一、11 项第二，均值超 Qwen3.6-A3B 4.4 个点（2026-07-14）",
+  "verdict": "具身智能这个细分上成绩最硬的一条：38 个具身相关基准 19 项第一、11 项第二，R2R-CE 视觉语言导航 SOTA，对 Qwen3.6-A3B 平均 +4.4%、并压过 Cosmos 3-8B 与 Embodied-R1.5-8B。A3B 的激活量级还能上机器人本体，属专项 B。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "A3B 档（BF16 权重约 86GB，单台 8×80GB 节点可跑）"
+   },
+   {
+    "label": "具身基准",
+    "value": "38 项中 19 项第一、11 项第二；均值超 Qwen3.6-A3B 4.4%"
+   },
+   {
+    "label": "导航",
+    "value": "R2R-CE 视觉语言导航 SOTA"
+   },
+   {
+    "label": "对照",
+    "value": "Cosmos 3-8B、Embodied-R1.5-8B"
+   }
+  ],
+  "note": "「19/38 第一」是自家挑选的 38 项具身基准集合，集合构成由厂商定义；公开通用榜（MMMU 等）上没有它的位置。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/tencent/Hy-Embodied-VLM-1.0"
+   }
+  ],
+  "catalogId": "tencent-hunyuan--hy-embodied-vlm-1-0",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "sensenova-vision",
+  "name": "SenseNova-Vision",
+  "org": "商汤",
+  "teamId": "sensetime",
+  "date": "26-07-13",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "7B MoT 统一视觉模型：COCO-Com 56.6 / LVIS 54.8 / Dense200 66.8 / ICDAR15 49.5 / COCO-Kpt 34.6，多项高于 Qwen3-VL-8B 与 LocateAnything",
+  "verdict": "7B 的 MoT（Mixture-of-Transformers）统一视觉模型：检测、指代、OCR、关键点、深度/法线/点图、分割、多视角几何全塞进一个模型，用自然语言指令切换任务。方向很值得记（结构化理解 + 稠密几何统一），但官方基准全部以图片形式给出，团队自己也没有把它包装成通用榜选手。（复核：原无可核实分值 的唯一依据是 note 写的「benchmark 段落全是图片，站内无法给数字」。实查该卡正文的 Benchmark Results 是 7 张 HTML <table>（非图片），带完整数值与对照行（Grounding DINO-Swin-T / Bagel / Qwen3-VL-8B / Qwen3.5-9B / LocateAnything / Rex-Omni）。结构化理解主表上 SenseNova-Vision 在 COCO-Com 56.6、RefCOCOg 80.2/79.6/80.5、LVIS 54.8、Dense200 66.8、VisDrone point 62.9、HierText 31.2、ICDAR15 49.5、COCO-Kpt 34.6 上均为表内最优，ScreenSpot-V2 85.9 为次优——属于「与第一梯队并列/局部领先」，按硬规则厂商自评封顶 C。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "7B，Mixture-of-Transformers（MoT）统一架构"
+   },
+   {
+    "label": "COCO-Com bbox",
+    "value": "56.6（Grounding DINO-Swin-T 56.6、LocateAnything 54.7）"
+   },
+   {
+    "label": "RefCOCOg V/T",
+    "value": "80.2 / 79.6 / 80.5（LocateAnything 78.7 / 76.7 / 77.6）"
+   },
+   {
+    "label": "LVIS bbox",
+    "value": "54.8（次优 LocateAnything 50.7）"
+   },
+   {
+    "label": "Dense200 bbox",
+    "value": "66.8（次优 LocateAnything 58.7）"
+   },
+   {
+    "label": "OCR",
+    "value": "HierText 31.2、ICDAR15 49.5（次优 Rex-Omni 28.0 / 28.1）"
+   },
+   {
+    "label": "GUI / 关键点",
+    "value": "ScreenSpot-V2 85.9（Qwen3.5-9B 92.2 最高）、COCO-Kpt point 34.6（Rex-Omni 32.6）"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 厂商自评（对照行为各方法在同一自建/公开集上的复跑值，非第三方榜）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。catalog 里的仓库曾写作 OpenSenseNova/SenseNova-Vision（取不到，401），已改为 sensenova/SenseNova-Vision-7B-MoT。早先记「benchmark 段落全是图片、无法给数字」是错的——官方是 7 张表格，数字已补进规格。",
+  "links": [
+   {
+    "label": "HF 模型卡（Benchmark Results，HTML 表格）",
+    "url": "https://huggingface.co/sensenova/SenseNova-Vision-7B-MoT"
+   }
+  ],
+  "catalogId": "sensetime--sensenova-vision",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "moss-vl-instruct-0708",
+  "name": "MOSS-VL Instruct",
+  "org": "OpenMOSS-Team",
+  "teamId": "openmoss",
+  "date": "26-07-13",
+  "category": "vision",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "官方明说「基准表稍后补」（2026-07-13）",
+  "verdict": "跨注意力架构（视觉编码与语言推理解耦），卡片正文明确写着「0708 版的详细基准表将在论文中维护」——也就是发布时没有数字。这条最典型：机制有、口径无。",
+  "specs": [
+   {
+    "label": "架构",
+    "value": "cross-attention 视觉-语言解耦，图/视频/文本统一管线"
+   },
+   {
+    "label": "输入",
+    "value": "默认 1.0 FPS，最多 256 帧"
+   },
+   {
+    "label": "状态",
+    "value": "官方称详细基准表待论文发布"
+   }
+  ],
+  "note": "卡片原文：benchmark tables for the 0708 release will be maintained in the paper——典型「先发权重后补数字」。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VL-Instruct-0708"
+   }
+  ],
+  "catalogId": "openmoss--moss-vl-instruct-0708",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "timelens2",
+  "name": "TimeLens2",
+  "org": "MCG-NJU",
+  "teamId": "mcg-nju",
+  "date": "26-07-12",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "4B：七个时序定位基准平均 mIoU 47.7，同尺寸 SOTA（2026-07-12）",
+  "verdict": "时序定位（给视频 + 一句话，回归出时间区间）这个细分上，4B 的模型做出 47.7 平均 mIoU，官方称超过明显更大的开源与闭源基线。入门基座是 Qwen3-VL-4B-Instruct，属于「小尺寸 + 单点很强」，标 B。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "4B（基于 Qwen3-VL-4B-Instruct）"
+   },
+   {
+    "label": "核心指标",
+    "value": "七个时序定位基准平均 mIoU 47.7"
+   },
+   {
+    "label": "任务形态",
+    "value": "输入视频 + 文本 query → 输出时间区间；不做通用 VQA"
+   }
+  ],
+  "note": "官方只给平均 mIoU 一个数，逐榜明细在论文（arXiv 2607.17423）与仓库 SVG 里，卡片正文没有分项表。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/MCG-NJU/TimeLens2-4B"
+   }
+  ],
+  "catalogId": "mcg-nju--timelens2",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "videochat3",
+  "name": "VideoChat3",
+  "org": "MCG-NJU",
+  "teamId": "mcg-nju",
+  "date": "26-07-05",
+  "category": "vision",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "论文只给架构与效率结论，卡片无量化（2026-07-05）",
+  "verdict": "I3D-ViT + 自适应帧分辨率的全开放视频 MLLM，主打「训练代码/策略/数据全开」与效率；但模型卡与 arXiv 摘要都没有可比的分数，无法判断评级。对内部复现来说价值在「全开放」而不是「最强」。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "4B（同族更大尺寸）"
+   },
+   {
+    "label": "机制",
+    "value": "Inflated 3D ViT + 自适应帧分辨率的流式视频感知"
+   },
+   {
+    "label": "开放性",
+    "value": "权重、训练代码、策略、数据管线全开"
+   }
+  ],
+  "note": "卡片正文只有用法示例，benchmark 在论文（arXiv 2607.14935）正文图里，摘要不含数字。",
+  "links": [
+   {
+    "label": "arXiv 2607.14935",
+    "url": "https://arxiv.org/abs/2607.14935"
+   },
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/MCG-NJU/VideoChat3-4B"
+   }
+  ],
+  "catalogId": "mcg-nju--videochat3",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "unlimited-ocr",
+  "name": "Unlimited-OCR",
+  "org": "baidu",
+  "teamId": "baidu",
+  "date": "26-06-19",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "OmniDocBench v1.5 93.23 / v1.6 93.92；40+ 页一次前向，编辑距离 <0.11（2026-06-19）",
+  "verdict": "冲着 DeepSeek-OCR 的「越写越慢」去的：把解码器注意力全换成 R-SWA，KV cache 变常数，于是 32K 上下文内一次前向读完 40+ 页，吞吐 5580 TPS（比 DeepSeek-OCR 快 12.7%）。单页精度也是当前开源第一档（v1.5 93.23、v1.6 93.92）。长文档这个细分它是领先的，只是数字都出自自家技术报告。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "3B 总参 / 0.5B 激活（MoE），基于 DeepSeek-OCR 检查点续训 4000 步"
+   },
+   {
+    "label": "机制",
+    "value": "R-SWA：解码侧只看最近 128 个生成 token + 全量参考 token，KV cache 恒定，O(1) 注意力"
+   },
+   {
+    "label": "OmniDocBench",
+    "value": "v1.5 综合 93.23（DeepSeek-OCR 87.01、DeepSeek-OCR 2 89.17）；v1.6 93.92"
+   },
+   {
+    "label": "分项",
+    "value": "文本编辑距离 0.038；公式 CDM 92.61；表格 TEDS 90.93；阅读顺序编辑距离 0.045"
+   },
+   {
+    "label": "长文档",
+    "value": "20 页一次前向编辑距离 0.0572；40+ 页 0.1069；吞吐 5580 TPS（+12.7%）"
+   }
+  ],
+  "note": "官方 README 与 arXiv 摘要都不列数字，上面这些是技术报告里、被多家媒体一致转述的结果，引用时注明「转述自技术报告」比直接标官方更稳。另：2026-10-27 已发 Unlimited OCR 2（SR-SWA + MarathonDocBench），本条是 1.0。",
+  "links": [
+   {
+    "label": "arXiv 2606.23050",
+    "url": "https://arxiv.org/abs/2606.23050"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/baidu/Unlimited-OCR"
+   }
+  ],
+  "catalogId": "baidu--unlimited-ocr",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "surya-ocr-2",
+  "name": "Surya OCR 2",
+  "org": "datalab-to",
+  "teamId": "datalab",
+  "date": "26-05-14",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "650M 参数：olmOCR-bench 83.3，3B 以下最强（Chandra OCR 2 5.3B 也才 85.9）（2026-05-14）",
+  "verdict": "把 83.3 的 olmOCR 分数装进 650M，是「尺寸小但专项很强」的标准答案：同表 1B 的 LightOnOCR 2 是 83.2、3.0B 的 dots.mocr 83.9、5.3B 的 Chandra 2 85.9，它一个数量级更小却没掉队。适合端侧/单卡大并发文档流水线。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "650M（Qwen3.5 式架构，单模型统一做版面分析 + OCR + 表格识别）"
+   },
+   {
+    "label": "olmOCR-bench",
+    "value": "83.3（Chandra 2 5.3B 85.9；dots.mocr 3.0B 83.9；LightOnOCR 2-1B 83.2；GOT OCR 0.6B 48.3）"
+   },
+   {
+    "label": "多语种",
+    "value": "91 语平均通过率 87.2%（38 语 ≥90%，76 语 ≥80%）"
+   },
+   {
+    "label": "输出成本",
+    "value": "整页 OCR 约 2400 输出 token/页（96 DPI 输入）"
+   }
+  ],
+  "note": "官方明确说「3B 以下最强」，跨尺寸比时要看同表；且分数由自家 harness 产出，LightOnOCR 一行官方自己也标注了方法论不同、不可直接比。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/datalab-to/surya-ocr-2"
+   }
+  ],
+  "catalogId": "datalab--surya-ocr-2",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "nemotron-labs-diffusion-vlm",
+  "name": "Nemotron-Labs-Diffusion-VLM",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "date": "26-05-08",
+  "category": "vision",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "卡片无任何量化指标（2026-05-08）",
+  "verdict": "扩散式 VLM（用扩散而不是自回归解码出文本），机制上是这条线里少见的路线，但卡片只有加载与推理示例，没有任何基准分。适合当「机制值得记但无法评测」的样本。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "8B"
+   },
+   {
+    "label": "机制",
+    "value": "扩散式视觉语言解码（非自回归）"
+   }
+  ],
+  "note": "无 benchmark；扩散式 VLM 本身也还没有公认的对比口径。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Diffusion-VLM-8B"
+   }
+  ],
+  "catalogId": "nvidia--nemotron-labs-diffusion-vlm",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "qwen3-6",
+  "name": "Qwen3.6",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "date": "26-04-15",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "35B-A3B：MMMU 81.7、MMMU-Pro 75.3、Video-MME 86.6、RefCOCO 92.0（2026-04-15）",
+  "verdict": "各项都贴着第一梯队：MMMU-Pro 75.3 与 Gemma 4 31B 的第三方 76.9 只差 1.6 分，长视频 86.6 是同表最高。但没有独立优势项，也没有任何第三方榜复核，按定义只能是「比肩」而非「SOTA」。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "35B 总参 / 3B 激活（MoE）"
+   },
+   {
+    "label": "通用",
+    "value": "MMMU 81.7；MMMU-Pro 75.3；MMBench EN 92.8；RealWorldQA 85.3；HallusionBench 69.8"
+   },
+   {
+    "label": "视觉推理",
+    "value": "MathVista(mini) 86.4；CharXiv(RQ) 78.0；AI2D 92.7"
+   },
+   {
+    "label": "视频",
+    "value": "Video-MME 86.6（带字幕）/ 82.5；VideoMMMU 83.7；LVBench 71.4；MVBench 74.6"
+   },
+   {
+    "label": "定位/文档",
+    "value": "RefCOCO(avg) 92.0；OmniDocBench 1.5 89.9；CC-OCR 81.9"
+   }
+  ],
+  "note": "同表把 Gemma4-31B、Gemma4-26B-A4B、Claude-Sonnet-4.5 作为对照列，但对照分数由厂商自行复跑，未标注复跑脚本与版本。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
+   }
+  ],
+  "catalogId": "alibaba--qwen3-6",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "nemotron-labs-audio-visual-flamingo",
+  "name": "Nemotron Audio-Visual Flamingo",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "date": "26-04-15",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "公开基准自评：Video-MME 70.7/71.2、MVHBench 71.7、MMAU 73.49、WorldSense 50.3、ASR LibriSpeech WER 1.64",
+  "verdict": "音视频联合理解（长视频 + 音频同进），卡上给的是能力边界而不是成绩：长上下文阶段按 15 分钟视频 / 32K 上下文训练，默认 128 帧。机制值得记（音视频同步进同一上下文），但没有可比的分数。（复核：原无可核实分值 写「卡片无量化指标，仅给能力边界」，与现状不符：该卡有一张 16 行基准表（AVF-Instruct / AVF-Think 两列），给出 WorldSense 50.3/51.6、DailyOmni 72.4/73.9、OmniBench 48.5/50.6、MMOU 56.9/60.2、CMM Hallucination 86.7、MMAR 60.1、MMAU 73.49、Video-MME 70.7/71.2、LongVideoBench 60.1、MVHBench 71.7、LibriSpeech WER 1.64/3.5 等。但表内没有竞品对照列（正文只定性说「优于 OmniVinci」），因此「比肩第一梯队」不成立，只能定 D：可测、有公开基准读数、但无同表竞品可判其梯队位置。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "视频 + 音频同上下文（长视频，默认 128 帧，训练时 15 分钟 / 32K）"
+   },
+   {
+    "label": "Video-MME",
+    "value": "无字幕 70.7 / 有字幕 71.2"
+   },
+   {
+    "label": "MVHBench / LongVideoBench",
+    "value": "71.7 / 60.1"
+   },
+   {
+    "label": "音频侧",
+    "value": "MMAU avg 73.49、MMAR 60.1、MMSU 61.5、CMM 幻觉 86.7"
+   },
+   {
+    "label": "ASR",
+    "value": "LibriSpeech test-clean/other WER 1.64 / 3.5、SPGISpeech 2.8"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 厂商自评（表内无竞品列，故判 D 不判 C）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。官方自己提示「极长且信息密集的视频仍有挑战」，但没有给量化衰减曲线。",
+  "links": [
+   {
+    "label": "HF 模型卡（基准表）",
+    "url": "https://huggingface.co/nvidia/nemotron-labs-audio-visual-flamingo-hf"
+   }
+  ],
+  "catalogId": "nvidia--nemotron-labs-audio-visual-flamingo",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "molmopoint-vid",
+  "name": "MolmoPoint-Vid",
+  "org": "allenai",
+  "teamId": "allenai",
+  "date": "26-03-17",
+  "category": "vision",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "卡片无量化指标（2026-03-17）",
+  "verdict": "MolmoPoint 的视频指向特化版，卡上明确说「只针对视频 pointing 训练，通用请用 MolmoPoint-8B」，但没有给 pointing 的任何指标（无 mIoU/Acc）。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "4B"
+   },
+   {
+    "label": "定位",
+    "value": "仅视频指向（video pointing），不做通用 VQA"
+   }
+  ],
+  "note": "指向类任务缺统一第三方榜；卡上也无自评数字。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/allenai/MolmoPoint-Vid-4B"
+   }
+  ],
+  "catalogId": "allenai--molmopoint-vid",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "chandra-ocr-2",
+  "name": "Chandra OCR 2",
+  "org": "datalab-to",
+  "teamId": "datalab",
+  "date": "26-03-16",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "olmOCR-bench 85.8±0.8（自称 SOTA），43 语平均 80.4%（2026-03-16）",
+  "verdict": "5.3B 的文档 OCR 专模，在 olmOCR-bench 上 85.8 排在自家榜单第一（dots.ocr 1.5 83.9、olmOCR 2 82.4、DeepSeek-OCR 75.4），43 语平均 80.4%（表内），官方另称多语种较上一代提升 12%。属于「文档 OCR 细分领先」的典型 B。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "5.3B"
+   },
+   {
+    "label": "olmOCR-bench",
+    "value": "85.8 ±0.8（Chandra 1 83.1、dots.ocr 1.5 83.9、olmOCR 2 82.4、DeepSeek-OCR 75.4、GPT-4o 69.9）"
+   },
+   {
+    "label": "多语种",
+    "value": "43 语平均 80.4%（Chandra 1 77.8%）；宣称支持 90+ 语"
+   },
+   {
+    "label": "输出",
+    "value": "markdown / HTML / JSON，保留版面结构（表、公式、多栏）"
+   },
+   {
+    "label": "吞吐",
+    "value": "单张 H100 80GB、vLLM 96 并发下 1.44 页/秒"
+   }
+  ],
+  "note": "表里最后一列标的是「Own benchmarks」——即 Datalab 自己的评测脚本，DeepSeek-OCR 的 75.4 也由他们复跑得出，与 DeepSeek 自报口径不可直接并列。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/datalab-to/chandra-ocr-2"
+   }
+  ],
+  "catalogId": "datalab--chandra-ocr-2",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "gemma-4",
+  "name": "gemma-4",
+  "org": "google",
+  "teamId": "google-deepmind",
+  "date": "26-03-11",
+  "category": "vision",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "sig": "high",
+  "headline": "31B 稠密：MMMU-Pro 76.9%（MMMU 官方榜 2026-04-02），超过 Claude Opus 4.5 的 73.9",
+  "verdict": "这是本轮唯一有第三方通用榜支撑的第一梯队开源模型：MMMU 官方榜上它排在全场第 14、开源第 1，身前只剩 GPT-5.4/Gemini 3.x 等闭源旗舰。同规模里把 Claude Opus 4.5（73.9）、Claude Sonnet 4.6 无工具（74.5）压在下面，且是 31B 稠密、能本地部署。",
+  "specs": [
+   {
+    "label": "尺寸族",
+    "value": "E2B / E4B / 12B Unified / 26B-A4B / 31B Dense 五档"
+   },
+   {
+    "label": "MMMU-Pro",
+    "value": "31B 76.9%；26B-A4B 73.8%；12B 69.1%；E4B 52.6%（第三方榜，2026-04-02）"
+   },
+   {
+    "label": "厂商自评",
+    "value": "MATH-Vision 85.6%；OmniDocBench 1.5 平均编辑距离 0.131（越低越好）"
+   },
+   {
+    "label": "模态",
+    "value": "文本 + 图像（全尺寸）+ 视频；音频仅 E2B/E4B/12B 原生"
+   },
+   {
+    "label": "上下文",
+    "value": "E2B/E4B 128K；12B / 26B-A4B / 31B 256K"
+   }
+  ],
+  "note": "许可口径有坑：HF cardData 写 apache-2.0，但同一 cardData 的 license_link 指向 Gemma 自定义许可（ai.google.dev/gemma/docs/gemma_4_license），站内引用别只写 Apache-2.0。",
+  "links": [
+   {
+    "label": "MMMU 官方榜",
+    "url": "https://mmmu-benchmark.github.io/"
+   },
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/google/gemma-4-31B-it"
+   }
+  ],
+  "catalogId": "google-deepmind--gemma-4",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  },
+  "arch": [
+   "VLM",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "qwen3-5",
+  "name": "Qwen3.5",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "date": "26-02-27",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "4B 参数：MMMU 77.6、OCRBench 85.0、Video-MME(w/ sub) 83.5、CountBench 96.3（2026-02-27）",
+  "verdict": "这是本轮最值得单独标 B 的一条：4B 的体量打出 9B/30该级别的分数，MMMU 77.6 已经越过 Gemma 4 31B 在第三方榜上的 76.9（口径不同，不能直接等同），OCRBench 85.0、RefCOCO 88.1、计数 96.3 说明感知链路没有短板。端侧/单卡部署场景基本没有对手，唯一没拿到的是第三方榜复核。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "4B（同族 9B），统一视觉语言基座（Gated DeltaNet + 稀疏 MoE 混合架构）"
+   },
+   {
+    "label": "通用",
+    "value": "MMMU 77.6；MMMU-Pro 66.3；MMStar 78.3；MMBench EN 89.4；RealWorldQA 79.5"
+   },
+   {
+    "label": "OCR/文档",
+    "value": "OCRBench 85.0；CC-OCR 76.7；OmniDocBench 1.5 86.2；AI2D 89.6"
+   },
+   {
+    "label": "定位/计数",
+    "value": "RefCOCO(avg) 88.1；CountBench 96.3；EmbSpatial 81.3；RefSpatial 54.6"
+   },
+   {
+    "label": "视频",
+    "value": "Video-MME 83.5（带字幕）/ 76.9（无字幕）；LVBench 66.4；MVBench 71.2"
+   },
+   {
+    "label": "对照",
+    "value": "同表 Qwen3-VL-30B-A3B：MMMU 75.8、OCRBench 82.5、Video-MME 71.7"
+   }
+  ],
+  "note": "官方表的对照列是自家上一代（Qwen3-VL-30B-A3B）与 GPT-5-Nano/Gemini-2.5-Flash-Lite，属于厂商选择的对手，不能当通用排名读。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+   }
+  ],
+  "catalogId": "alibaba--qwen3-5",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "ocr-2",
+  "name": "DeepSeek-OCR-2",
+  "org": "DeepSeek",
+  "teamId": "deepseek",
+  "date": "26-01-27",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "OmniDocBench v1.5 综合 91.09、元素级编辑距离 0.100，优于 Gemini-3 Pro 的 0.115（2026-01-27）",
+  "verdict": "把编码器换成 Qwen2-0.5B 式的因果流编码器，在视觉 token 上限还降了一点（1156→1120）的前提下把综合分从 87.36 拉到 91.09，阅读顺序编辑距离 0.085→0.057。文档解析这个细分上它现在是第一梯队，而且给的是可复现的公开基准。",
+  "specs": [
+   {
+    "label": "结构",
+    "value": "DeepEncoder V2（SAM 80M 视觉 tokenizer + Qwen2-0.5B 式因果流查询）+ DeepSeek-MoE 解码器"
+   },
+   {
+    "label": "OmniDocBench v1.5",
+    "value": "综合 91.09（前代 87.36，+3.73）；元素级编辑距离 0.100（前代 0.129，Gemini-3 Pro 0.115）"
+   },
+   {
+    "label": "分项",
+    "value": "阅读顺序编辑距离 0.057（前代 0.085）；文本编辑距离 0.048（前代 0.073）"
+   },
+   {
+    "label": "视觉 token",
+    "value": "全局 1024×1024 出 256 个 + 每张 768×768 局部裁片 144 个，合 256–1120 个/页"
+   },
+   {
+    "label": "产线指标",
+    "value": "线上用户日志图像重复率 6.25%→4.17%；PDF 数据生产 3.69%→2.88%"
+   }
+  ],
+  "note": "论文没有做「只保留因果流」的消融，且改了 OCR 采样与部分版面标签合并，所以 R-order 的提升不能全归给因果查询；报纸类反而变差（文本编辑距离 0.139 vs 前代 0.131）。",
+  "links": [
+   {
+    "label": "arXiv 2601.20552",
+    "url": "https://arxiv.org/abs/2601.20552"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/deepseek-ai/DeepSeek-OCR-2"
+   }
+  ],
+  "catalogId": "deepseek--ocr-2",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "step3-vl-10b",
+  "name": "Step3-VL-10B",
+  "org": "阶跃星辰",
+  "teamId": "stepfun",
+  "date": "26-01-13",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "10B：MMMU 80.11、OCRBench 89.00、MMBench 92.38（PaCoRe 并行协同推理，2026-01-13）",
+  "verdict": "10该级别确实立住了：MMMU 80.11 已经越过同表 Qwen3-VL-235B-A22B 的 78.70 和 GLM-4.6V(106B-A12B) 的 75.20，OCRBench 89.00 也高于 235B 的 87.30。自评「同档最强开源」在表内成立，但缺第三方复核，所以给专项 B。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "10B"
+   },
+   {
+    "label": "两种推理模式",
+    "value": "SeRe 串行推理 / PaCoRe 并行协同推理（后者分数更高）"
+   },
+   {
+    "label": "通用",
+    "value": "MMMU 78.11 (SeRe) / 80.11 (PaCoRe)；MMBench EN 92.05 / 92.38"
+   },
+   {
+    "label": "OCR",
+    "value": "OCRBench 86.75 / 89.00"
+   },
+   {
+    "label": "代码",
+    "value": "LiveCodeBench 75.77 / 76.43"
+   },
+   {
+    "label": "对照",
+    "value": "Qwen3-VL-235B-A22B：MMMU 78.70、OCRBench 87.30；Gemini-2.5-Pro：MMMU 83.89"
+   }
+  ],
+  "note": "官方卡里带一条自我更正声明：此前大规模评测因 max_tokens 误设 32k 导致 Qwen3VL-8B 的 AIME/HMMT/LCB 对比分数偏高，已修正。引用其对比表要先确认是修正前还是修正后。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/stepfun-ai/Step3-VL-10B"
+   }
+  ],
+  "catalogId": "stepfun--step3-vl-10b",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "molmo2-videopoint",
+  "name": "Molmo2-VideoPoint",
+  "org": "allenai",
+  "teamId": "allenai",
+  "date": "25-12-16",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "Molmo2-VideoCountEval：准确率 36.8 / 近邻准确率 56.5，对标 Gemini 3 Pro 的 37.1 / 53.1、GPT-5 35.8",
+  "verdict": "Molmo2 家族的视频指向+计数特化 checkpoint（Qwen3-4B + SigLIP 2），卡上明确「只用于 video pointing 与计数」，但没有任何数字。Molmo2 通用版有论文成绩，这个特化档没有。（复核：原无可核实分值 写「卡上明确只用于 video pointing，但没有任何数字」，与现状不符：卡末有 Evaluations 表，把本模型与 GPT-5、GPT-5 mini、Gemini 3 Pro、Gemini 2.5 Pro、Claude Sonnet 4.5、Qwen3-VL-4B/8B、Molmo2-4B/8B/7B 同表对比。Molmo2-VideoPoint-4B 准确率 36.8（仅次于 Gemini 3 Pro 37.1，高于 GPT-5 35.8），近邻准确率 56.5（与 Gemini 2.5 Pro 并列表内最高）。属 ② 自评、且基准是自家 VideoCountEval，因此只能 C，不能上 B。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "基座",
+    "value": "Qwen3-4B-Instruct + SigLIP-so400m（4B）"
+   },
+   {
+    "label": "本模型",
+    "value": "Accuracy 36.8 / Close Acc. 56.5"
+   },
+   {
+    "label": "Gemini 3 Pro",
+    "value": "37.1 / 53.1"
+   },
+   {
+    "label": "GPT-5",
+    "value": "35.8 / 50.3"
+   },
+   {
+    "label": "Claude Sonnet 4.5",
+    "value": "27.2 / 45.1"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 厂商自评（benchmark 为 Ai2 自建 VideoCountEval）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。不要拿 Molmo2 通用版的分数套到这条特化 checkpoint 上。",
+  "links": [
+   {
+    "label": "HF 模型卡（Evaluations 表）",
+    "url": "https://huggingface.co/allenai/Molmo2-VideoPoint-4B"
+   }
+  ],
+  "catalogId": "allenai--molmo2-videopoint",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "sage-mm-molmo2",
+  "name": "SAGE-MM-Molmo2",
+  "org": "allenai",
+  "teamId": "allenai",
+  "date": "25-11-26",
+  "category": "vision",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "卡片仅 1.9KB，无量化（2025-11-26）",
+  "verdict": "同上的 Molmo2-8B 底座版本，同样只有权重没有指标。三个 SAGE-MM 变体一起看才有意义：它们是同一方法在三个底座上的对照产物。",
+  "specs": [
+   {
+    "label": "底座",
+    "value": "Molmo2-8B"
+   },
+   {
+    "label": "定位",
+    "value": "SAGE-MM 方法的下游微调产物"
+   }
+  ],
+  "note": "卡上无 benchmark；与另两个 SAGE-MM 变体需成组引用。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/allenai/SAGE-MM-Molmo2-8B-SFT"
+   }
+  ],
+  "catalogId": "allenai--sage-mm-molmo2",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "sage-mm-qwen3-vl",
+  "name": "SAGE-MM-Qwen3-VL",
+  "org": "allenai",
+  "teamId": "allenai",
+  "date": "25-11-23",
+  "category": "vision",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "卡片仅 2.0KB，无量化（2025-11-23）",
+  "verdict": "Qwen3-VL-4B 底座 + SFT_RL 版本，同样无指标。三条 SAGE-MM 放在一起是「同一数据方法跨底座」的实验组，单看任何一条都不构成能力判断。",
+  "specs": [
+   {
+    "label": "底座",
+    "value": "Qwen3-VL-4B（SFT + RL）"
+   },
+   {
+    "label": "定位",
+    "value": "SAGE-MM 方法的下游微调产物"
+   }
+  ],
+  "note": "无 benchmark；命名里的 SFT_RL 是训练阶段，不代表分数。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/allenai/SAGE-MM-Qwen3-VL-4B-SFT_RL"
+   }
+  ],
+  "catalogId": "allenai--sage-mm-qwen3-vl",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "sage-mm-qwen2-5-vl",
+  "name": "SAGE-MM-Qwen2.5-VL",
+  "org": "allenai",
+  "teamId": "allenai",
+  "date": "25-11-23",
+  "category": "vision",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "卡片仅 1.9KB，无量化（2025-11-23）",
+  "verdict": "SAGE-MM 是基于 Qwen2.5-VL-7B 的自改进/数据合成产物，卡片几乎没有内容（无 benchmark、无方法描述）。三个 SAGE-MM 变体都是这个状态。",
+  "specs": [
+   {
+    "label": "底座",
+    "value": "Qwen2.5-VL-7B"
+   },
+   {
+    "label": "定位",
+    "value": "SAGE-MM 数据/自改进方法的下游微调产物"
+   }
+  ],
+  "note": "仓库基本只有权重与 license，方法在对应论文/项目页，卡上零信息。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/allenai/SAGE-MM-Qwen2.5-VL-7B-SFT"
+   }
+  ],
+  "catalogId": "allenai--sage-mm-qwen2-5-vl",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "deepseek-ocr",
+  "name": "DeepSeek-OCR",
+  "org": "deepseek-ai",
+  "teamId": "deepseek",
+  "date": "25-10-17",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "压缩比 <10x 时 OCR 精度 97%；OmniDocBench 用 100 个视觉 token 超过 GOT-OCR2.0（2025-10-17）",
+  "verdict": "把 OCR 做成「视觉当压缩算法」的范式模型，专项上确实领先：100 vision token 打掉 256 token 的 GOT-OCR2.0，<800 token 打掉 6000+ token 的 MinerU2.0，单张 A100-40G 日产 20 万页。这条线后来被 DeepSeek-OCR 2 和百度的 Unlimited-OCR 接着推，是这个细分的事实起点。",
+  "specs": [
+   {
+    "label": "结构",
+    "value": "DeepEncoder（SAM-base 80M + 16x 卷积压缩 + CLIP-large 300M）+ DeepSeek3B-MoE-A570M 解码器"
+   },
+   {
+    "label": "压缩-精度",
+    "value": "<10x 压缩 → OCR 精度 97%；20x → 约 60%（Fox 基准英文文档段，100 页/600–1300 token）"
+   },
+   {
+    "label": "文档基准",
+    "value": "OmniDocBench：100 vision token 超 GOT-OCR2.0（256 token/页）；<800 token 超 MinerU2.0（6000+/页）"
+   },
+   {
+    "label": "产能",
+    "value": "单卡 A100-40G 20 万+ 页/天；20 节点（160 卡）3300 万页/天"
+   },
+   {
+    "label": "分辨率档",
+    "value": "Tiny 64 / Small 100 / Base 256 / Large 400 / Gundam ~1800 vision token"
+   }
+  ],
+  "note": "97% 那条压缩曲线的测试集论文没写清；有第三方在 15 页真实 OmniDocBench 文档上复现，平均解码准确率只有 53.6%（压缩比均值 9.83x），并出现重复输出。引用 97% 必须带「论文自述 + 未公开测试集」。",
+  "links": [
+   {
+    "label": "arXiv 2510.18234",
+    "url": "https://arxiv.org/abs/2510.18234"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/deepseek-ai/DeepSeek-OCR"
+   }
+  ],
+  "catalogId": "deepseek--ocr",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "videochat-r1-5",
+  "name": "VideoChat-R1.5",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "date": "25-09-24",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "7B：Video-MME 67.1、MVBench 70.6、LongVideoBench 62.6、VideoMMMU 51.4、LVBench 48.4，普遍高于 Qwen2.5-VL-7B",
+  "verdict": "VideoChat-R1 的 1.5 版，卡片只讲用法与时序推理的标签格式（要求答案同时给出依据片段的时间区间），没有任何基准分。机制（先定位证据片段再回答）可记，能力不可测。（复核：原无可核实分值 写「卡片无 benchmark，分数在各自论文里，未在此卡呈现」。卡上确实没有表，但卡首行直接给了 Tech Report 链接（arXiv 2509.21100），该文 Table 1 就是完整横向表：VideoChat-R1.5-7B（三次迭代感知）在 MVBench 70.6、PerceptionTest 72.3、LongVideoBench 62.6、VideoMMMU 51.4、MLVU 70.9、Video-MME 67.1、LVBench 48.4，同表 Qwen2.5-VL-7B 为 68.4 / 70.5 / 56.0 / 46.7 / 70.2 / 64.4 / 45.3，InternVL2.5-7B 为 72.0 / 51.5 / 60.0 / — / 68.9 / 64.2 / 38.4。7B 开源档内并列第一梯队、但仍低于 GPT-4o 与 Gemini-1.5-Pro（Video-MME 71.9 / 75.0），故 C 而非 B。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "7B（基座 Qwen2.5-VL-7B），另有 3B 版"
+   },
+   {
+    "label": "Video-MME",
+    "value": "67.1（Qwen2.5-VL-7B 64.4、InternVL2.5-7B 64.2、GPT-4o 71.9、Gemini-1.5-Pro 75.0）"
+   },
+   {
+    "label": "MVBench / LongVideoBench",
+    "value": "70.6 / 62.6（Qwen2.5-VL-7B 68.4 / 56.0）"
+   },
+   {
+    "label": "VideoMMMU / LVBench",
+    "value": "51.4 / 48.4"
+   },
+   {
+    "label": "机制",
+    "value": "Visual Test-Time Scaling：三次迭代感知（-m），相对单步（-s）平均 +1.5 至 +6.6"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 论文自评（公开基准，非第三方榜）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。HF 卡片无 benchmark 段落；R1 系列的分数在各自论文里，未在此卡呈现。",
+  "links": [
+   {
+    "label": "HF 模型卡（Tech Report 链接）",
+    "url": "https://huggingface.co/OpenGVLab/VideoChat-R1_5-7B"
+   },
+   {
+    "label": "论文 Table 1（arXiv 2509.21100）",
+    "url": "https://arxiv.org/abs/2509.21100"
+   }
+  ],
+  "catalogId": "opengvlab--videochat-r1-5",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "qianfan-vl-70b",
+  "name": "Qianfan-VL 70B",
+  "org": "百度",
+  "teamId": "baidu",
+  "date": "25-09-16",
+  "category": "vision",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "70B：MMMU val 58.3（第三方榜，2025-09-16），明显落后同代 InternVL3-78B 的 72.2",
+  "verdict": "文档/OCR 导向的 3B–70B 系列，官方自评在 A-Bench 78.1、CCBench 80.98 上与 InternVL3-8B/Qwen2.5-VL-7B 打平或小胜，但通用多学科推理是短板：第三方 MMMU 只有 58.3，比同参数量的 InternVL3-78B 低 14 分。价值在 3B/8B 的端侧 OCR 档，不在 70B。",
+  "specs": [
+   {
+    "label": "尺寸族",
+    "value": "3B / 8B / 70B（端侧实时 OCR → 服务端长文档）"
+   },
+   {
+    "label": "MMMU(val)",
+    "value": "70B 58.3；8B 47.1；3B 46.4（第三方榜）"
+   },
+   {
+    "label": "官方自评",
+    "value": "A-Bench_VAL 78.1；CCBench 80.98；SEEDBench_IMG 79.13"
+   },
+   {
+    "label": "同表对照",
+    "value": "InternVL-3-8B 75.86 / 77.84 / 77.0；Qwen2.5-VL-72B A-Bench 79.22"
+   }
+  ],
+  "note": "官方表只报 A-Bench/CCBench/SEED 三项，恰好避开了它最弱的 MMMU 系；反过来第三方榜只有 MMMU。两边都看才看得出真实位置。",
+  "links": [
+   {
+    "label": "MMMU 官方榜",
+    "url": "https://mmmu-benchmark.github.io/"
+   },
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/baidu/Qianfan-VL-70B"
+   }
+  ],
+  "catalogId": "baidu--qianfan-vl-70b",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "moondream-3",
+  "name": "Moondream 3",
+  "org": "Moondream",
+  "teamId": "moondream",
+  "date": "25-09-11",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "9B-A2B：RefCOCO 91.1、CountBenchQA 93.2、DocVQA 88.3、ChartQA 86.6（2025-09-11）",
+  "verdict": "端侧取向的稀疏 MoE 视觉模型（9B 总参 / 2B 激活，32K 上下文），强项是检测/指向/计数这类结构化输出，而不是聊天式问答——RefCOCO 91.1、计数 93.2 在 2B 激活量级上很能打。属于「小尺寸 + 专项强」值得单列 B 的对象。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "9B 总参 / 2B 激活（MoE），32K 上下文，可选推理模式"
+   },
+   {
+    "label": "定位/计数",
+    "value": "RefCOCO 91.1；CountBenchQA 93.2；POPE 89.0"
+   },
+   {
+    "label": "文档/图表",
+    "value": "DocVQA 88.3；ChartQA 86.6"
+   },
+   {
+    "label": "许可",
+    "value": "preview 版为 Business Source License 1.1 + 附加使用授权（3.1 起改为 Moondream Model License 1.0）"
+   }
+  ],
+  "note": "厂商自己在发布页说明：preview 有若干数字是 100 题随机抽样算的，不是全量基准；且该 checkpoint 已被 2026-07-07 的 moondream3.1-9B-A2B 取代，找第三方评测基本找不到。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/moondream/moondream3-preview"
+   },
+   {
+    "label": "官方 3.1 对比页",
+    "url": "https://moondream.ai/models/moondream_3-1_9B_A2B"
+   }
+  ],
+  "catalogId": "moondream--3",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "internvl3-5",
+  "name": "InternVL3.5",
+  "org": "上海 AI Lab OpenGVLab",
+  "teamId": "opengvlab",
+  "date": "25-08-25",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "8B：MMMU 73.4、OCRBench 83.2、DocVQA 92.3、ChartQA 86.7（2025-08-25）",
+  "verdict": "2025-08 的开源标杆（旗舰 241B-A28B 当时在开源 MMMU/MathVista 上第一），到 8B 这档现在只算「差一口气」：MMMU 73.4 比 Gemma 4 31B 的第三方 76.9 低 3.5 分，还没有独立优势项。机制值得记：Cascade RL 两段式强化学习 + ViR 视觉分辨率路由 + DvD 视觉语言解耦部署（推理提速 4.05x）。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "8.5B 总参（InternViT-300M + Qwen3-8B）"
+   },
+   {
+    "label": "通用",
+    "value": "MMMU 73.4；MMBench 79.5；MME 85.0"
+   },
+   {
+    "label": "文档/OCR",
+    "value": "OCRBench 83.2；DocVQA 92.3；ChartQA 86.7；InfoVQA 76.2"
+   },
+   {
+    "label": "机制",
+    "value": "Cascade RL（离线 RL → 在线 RL）；ViR 动态分辨率；DvD 解耦部署，推理提速 4.05x"
+   }
+  ],
+  "note": "同一份 8B 在第三方比对站上又出现 MMMU 71.7、OCRBench 83.7 等不同读数（复跑 harness 不同），引用时务必写清来源，别把两个数混成一个。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/OpenGVLab/InternVL3_5-8B"
+   }
+  ],
+  "catalogId": "opengvlab--internvl3-5",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "videochat-r1-7b-caption",
+  "name": "VideoChat-R1（7B，Caption）",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "date": "25-04-22",
+  "category": "vision",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "卡片无量化指标（2025-04-22）",
+  "verdict": "R1 的 caption 特化版（专做视频描述），只放推理脚本与标签格式，没有任何 caption 质量指标（无 CIDEr/BLEU/人工评测）。属于典型「只有权重、没有口径」。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "7B"
+   },
+   {
+    "label": "定位",
+    "value": "视频 caption 特化，非通用 VQA"
+   }
+  ],
+  "note": "caption 类任务本身也缺公认第三方榜，引用时只能引权重与用法。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/OpenGVLab/VideoChat-R1_7B_caption"
+   }
+  ],
+  "catalogId": "opengvlab--videochat-r1-7b-caption",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "skycaptioner",
+  "name": "SkyCaptioner",
+  "org": "Skywork",
+  "teamId": "kunlun",
+  "date": "25-04-18",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "low",
+  "headline": "结构化 caption 平均准确率 76.3%，高于 Qwen2.5-VL-72B 的 58.7%；镜头位置 83.1% vs 32.7%",
+  "verdict": "结构化视频 caption 模型：把 MLLM 的通用描述 + 分镜专家（景别/机位/运镜）+ 人工标注拼成结构化 caption。对做训练数据（caption 标注）的人很有参考价值，但卡片只讲结构，没有一个质量指标。（复核：原无可核实分值 的 verdict 写「卡片只讲结构，没有一个质量指标」，note 还写「官方也未披露 CIDEr/BLEU 或人工偏好分数」——与现状不符。该卡有完整的 HTML 指标表（4 列：Qwen2.5-VL-7B / 72B / Tarsier2-recap-7B / SkyCaptioner-V1），覆盖 Avg accuracy、shot type/angle/position、camera motion、expression 等维度，SkyCaptioner-V1 全列最优：Avg 76.3%（72B 58.7%）、shot type 93.7%、shot angle 89.8%、shot position 83.1%（72B 32.7%，+50.4pp）、camera motion 85.3%、expression 68.8%。属 ② 自评，封顶 C。26-10-28 复核。）",
+  "specs": [
+   {
+    "label": "任务",
+    "value": "结构化视频 caption（景别 / 机位 / 运镜 / 表情），面向训练数据标注"
+   },
+   {
+    "label": "Avg accuracy",
+    "value": "76.3%（Qwen2.5-VL-72B 58.7%、7B 51.4%、Tarsier2-recap-7B 49.4%）"
+   },
+   {
+    "label": "shot type / angle",
+    "value": "93.7% / 89.8%"
+   },
+   {
+    "label": "shot position",
+    "value": "83.1%（Qwen2.5-VL-72B 32.7%）"
+   },
+   {
+    "label": "camera motion / expression",
+    "value": "85.3% / 68.8%"
+   },
+   {
+    "label": "证据等级",
+    "value": "② 厂商自评（自家标注集上的准确率，无第三方榜）"
+   }
+  ],
+  "note": "复核时补到厂商自评数据（证据②），复核时补到厂商数据。caption 类没有公认第三方榜，官方也未披露 CIDEr/BLEU 或人工偏好分数。",
+  "links": [
+   {
+    "label": "HF 模型卡（📊 Benchmark Results 表）",
+    "url": "https://huggingface.co/Skywork/SkyCaptioner-V1"
+   }
+  ],
+  "catalogId": "kunlun--skycaptioner",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28",
+   "note": "厂商自评或论文表格"
+  }
+ },
+ {
+  "id": "gemma-3",
+  "name": "gemma-3",
+  "org": "google",
+  "teamId": "google-deepmind",
+  "date": "25-02-20",
+  "category": "vision",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "4B：MMMU val 48.8（MMMU 官方榜，2025-03-12），低于当前 4该级别最好成绩 77.6",
+  "verdict": "当年 4该级别的标杆，现在被同尺寸甩开近 29 分（对照 Qwen3.5-4B 厂商自评的 77.6，非同榜对比），只剩「小模型也能吃长上下文」的历史意义。能判这一档靠的就是 MMMU 官方榜这一条第三方数据——它的 HF 卡片本身是 gated，拿不到官方自评表。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "4B（同族 12B/27B）"
+   },
+   {
+    "label": "MMMU(val)",
+    "value": "4B 48.8；12B 59.6；27B 64.9（第三方榜）"
+   },
+   {
+    "label": "同代对照",
+    "value": "Gemma 3 27B（no think）在 Gemma 4 卡上被列为 MMMU-Pro 49.7 的参照"
+   },
+   {
+    "label": "对照口径",
+    "value": "77.6 取自 Qwen3.5-4B 厂商卡（见该条），与 48.8 不是同一套 harness，仅作量级参照"
+   }
+  ],
+  "note": "HF 仓库需要接受许可才能读卡（API/raw 均 401），站内若引用其自评数字必须另找 Google 官方博文；本条只用第三方榜。",
+  "links": [
+   {
+    "label": "MMMU 官方榜",
+    "url": "https://mmmu-benchmark.github.io/"
+   },
+   {
+    "label": "HF 模型页",
+    "url": "https://huggingface.co/google/gemma-3-4b-it"
+   }
+  ],
+  "catalogId": "google-deepmind--gemma-3",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "smolvlm2-500m-video",
+  "name": "SmolVLM2-500M-Video",
+  "org": "HuggingFaceTB",
+  "teamId": "huggingface",
+  "date": "25-02-11",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "500M：Video-MME 42.2 / MLVU 47.3 / MVBench 39.73，视频推理仅需 1.8GB 显存（2025-02-11）",
+  "verdict": "视频理解里最小可用的一档：500M 做到 Video-MME 42.2，同族 2.2B 是 52.1。绝对分数不高，但「1.8GB 显存就能跑视频」这件事在端侧/浏览器侧没有替代品，按尺寸专项记 B。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "500M（同族 256M / 2.2B）"
+   },
+   {
+    "label": "视频基准",
+    "value": "500M：Video-MME 42.2、MLVU 47.3、MVBench 39.73；2.2B：52.1 / 55.2 / 46.27；256M：33.7 / 40.6 / 32.7"
+   },
+   {
+    "label": "资源",
+    "value": "视频推理约 1.8GB 显存"
+   },
+   {
+    "label": "模态",
+    "value": "文本 / 图 / 多图 / 视频，任意交错输入"
+   }
+  ],
+  "note": "官方明确说这是「能跑」而不是「能打」，站内别拿它和 7B+ 的 Video-MME 分数并列排序。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct"
+   }
+  ],
+  "catalogId": "huggingface--smolvlm2-500m-video",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "qwen2-5-vl",
+  "name": "Qwen2.5-VL",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "date": "25-01-26",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "high",
+  "headline": "7B：MMMU val 58.6、DocVQA 95.7、ChartQA 87.3（2025-01-26，已被同级甩开约 19 分）",
+  "verdict": "2025 年初的开源标杆，DocVQA 95.7 放到今天仍不寒碜，但 MMMU 58.6 已被 2026 年的 4B 模型（Qwen3.5-4B 77.6）拉开近 19 分。机制值得记：动态分辨率 + 绝对坐标框/点输出 + 视频时序 grounding 这一套是后续 Qwen-VL 全系的骨架。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "7B（同族 3B/72B）"
+   },
+   {
+    "label": "文档/OCR",
+    "value": "DocVQA 95.7；InfoVQA 82.6；ChartQA 87.3；TextVQA 84.9"
+   },
+   {
+    "label": "通用",
+    "value": "MMMU val 58.6；MMMU-Pro val 41.0"
+   },
+   {
+    "label": "机制",
+    "value": "原生动态分辨率、绝对坐标的框/点定位、小时级视频理解与时序定位"
+   }
+  ],
+  "note": "官方卡的对标列是 InternVL2.5-8B / MiniCPM-o 2.6 / GPT-4o-mini / Qwen2-VL-7B，属 2025 年初的口径，别当现在的排名读。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct"
+   }
+  ],
+  "catalogId": "alibaba--qwen2-5-vl",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "internvideo2-5",
+  "name": "InternVideo2.5",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "date": "25-01-22",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "MVBench 75.7 / LongVideoBench 60.6 / Video-MME(无字幕) 65.1（2025-01-22）",
+  "verdict": "8B 视频专模，MVBench 75.7 在今天仍算能打，但长视频只到 LongVideoBench 60.6、Video-MME 65.1，已低于 2025 下半年起的通用 VL 模型。它的位置是「视频专用训练管线的代表作」，现在更多被当数据/特征来源用。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "8B（Chat 版）"
+   },
+   {
+    "label": "视频基准",
+    "value": "MVBench 75.7；LongVideoBench 60.6；Video-MME（无字幕）65.1"
+   },
+   {
+    "label": "定位",
+    "value": "视频专用预训练 + 指令微调，非通用图文模型"
+   }
+  ],
+  "note": "卡上只有三项视频基准，没有图像侧成绩，不能推它的通用视觉能力。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/OpenGVLab/InternVideo2_5_Chat_8B"
+   }
+  ],
+  "catalogId": "opengvlab--internvideo2-5",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "videochat-flash-qwen2-5-2b-res448",
+  "name": "VideoChat-Flash（Qwen2.5-2B）",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "date": "25-01-11",
+  "category": "vision",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "2B@448：MVBench 70.0 / LongVideoBench 58.3 / Video-MME(无字幕) 57.0（2025-01-11）",
+  "verdict": "把 16 token/帧的极省 token 路线压到 2B，万帧输入还能跑，工程上很省；但绝对分数全面落后（Video-MME 57.0 比 7B 兄弟低 8 分，也比第三方榜上的 Qwen2-VL-72B 低 14 分）。面向的是「长且便宜」而不是「准」。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "2B（Qwen2.5-2B 底座）+ UMT-L 视觉塔，@448 分辨率"
+   },
+   {
+    "label": "视频基准",
+    "value": "MVBench 70.0；LongVideoBench 58.3；Video-MME（无字幕）57.0"
+   },
+   {
+    "label": "输入长度",
+    "value": "最长 10000 帧"
+   }
+  ],
+  "note": "官方三项分数在自己卡上给出，未见第三方榜收录这个 2B 变体。",
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/OpenGVLab/VideoChat-Flash-Qwen2_5-2B_res448"
+   }
+  ],
+  "catalogId": "opengvlab--videochat-flash-qwen2-5-2b-res448",
+  "verified": {
+   "level": "vendor",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "videochat-flash-qwen2-7b-res448",
+  "name": "VideoChat-Flash（Qwen2-7B）",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "date": "25-01-11",
+  "category": "vision",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "Video-MME 65.3（第三方榜，2025-02-06），当前榜首 79.7",
+  "verdict": "2025 年初靠「16 token/帧 + YaRN 128K」把长视频塞进上下文，一度是长视频 SOTA；在官方 Video-MME 榜上现在只有 65.3 总分、长视频 63.8，被 video-SALMONN 2+（79.7/83.0）拉开约 14 分。机制（极低 token 密度换长度）值得记，能力上已落到中游。",
+  "specs": [
+   {
+    "label": "结构",
+    "value": "UMT-L 300M 视觉塔 + Qwen2-7B，16 token/帧"
+   },
+   {
+    "label": "上下文",
+    "value": "YaRN 扩展到 128K（Qwen2 原生 32K），最长万帧输入"
+   },
+   {
+    "label": "Video-MME（第三方）",
+    "value": "Overall 65.3；Long 63.8（榜单 2025-02-06 录入）"
+   },
+   {
+    "label": "同族",
+    "value": "2B@448：MVBench 70.0 / LongVideoBench 58.3 / Video-MME 57.0"
+   }
+  ],
+  "note": "Video-MME 官方榜是静态更新、只到 2025-09 左右，拿它和 2026 年的模型比要说明「榜单未更新」，否则会低估新模型。",
+  "links": [
+   {
+    "label": "Video-MME 官方榜",
+    "url": "https://video-mme.github.io/home_page.html"
+   },
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/OpenGVLab/VideoChat-Flash-Qwen2-7B_res448"
+   }
+  ],
+  "catalogId": "opengvlab--videochat-flash-qwen2-7b-res448",
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "utopai-x",
+  "catalogId": "utopai--x",
+  "name": "Utopai X",
+  "org": "Utopai Studios",
+  "teamId": "utopai",
+  "date": "26-09",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "mid",
+  "headline": "AA 文生视频第 2（1167 Elo），但无公开 API",
+  "verdict": "榜位在第一梯队，却没有可获取的入口——这类模型只能当参照，不能当选项。它的价值在于说明「榜单第二」不必然等于「能用到」。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 文生视频 Elo 1167（第 2，26-10 读数）"
+   },
+   {
+    "label": "获取",
+    "value": "无公开 API、无开放权重"
+   }
+  ],
+  "note": "引用榜位时须注明「不可获取」，否则读者会以为可以直接调。",
+  "links": [
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/text-to-video/arena"
+   }
+  ],
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "gemini-omni-flash-1-1",
+  "catalogId": "google-deepmind--gemini-omni-flash-1-1",
+  "name": "Gemini Omni Flash 1.1",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "date": "26-08",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "high",
+  "headline": "AA 文生视频第 10（1130），唯一把「多轮编辑」做成 API 形态的",
+  "verdict": "榜位中游，但产品形态是独一档：有状态的 Interactions API 让上一轮输出成为下一轮输入，可连续对话改片。代价是 10 秒上限、1080p/4K 靠上采样。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 文生视频 Elo 1130（第 10）、图生视频第 4（1132）"
+   },
+   {
+    "label": "规格",
+    "value": "3–10 秒（可 10 秒步进延到 40 秒）、24fps、原生音频"
+   },
+   {
+    "label": "价格",
+    "value": "约 $0.10/秒"
+   }
+  ],
+  "note": "Veo 3.1 的 Gemini 应用入口已被 Omni 取代，但 Veo API 仍在线——两者不是替代关系。",
+  "links": [
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/text-to-video/arena"
+   }
+  ],
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "pixverse-v6",
+  "catalogId": "aishi--pixverse-v6",
+  "name": "PixVerse V6",
+  "org": "爱诗科技 AIXE",
+  "teamId": "aishi",
+  "date": "26-10",
+  "category": "video-gen",
+  "evidence": [
+   "①"
+  ],
+  "sig": "low",
+  "headline": "AA 文生视频第 20（989 Elo）",
+  "verdict": "榜位中后段。爱诗的重点已经转向实时交互（PixVerse R2），这一代更像常规迭代。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 文生视频 Elo 989（第 20）"
+   }
+  ],
+  "links": [
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/text-to-video/arena"
+   }
+  ],
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "magi-2-preview",
+  "catalogId": "sandai--magi-2-preview",
+  "name": "MAGI-2 Preview",
+  "org": "Sand.ai",
+  "teamId": "sandai",
+  "date": "26-09",
+  "category": "video-gen",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "114B MoE（激活 6B），VBench 86.54% 超 Sora 2 与 Kling 2.0，Apache-2.0 全开源",
+  "verdict": "千亿级视频模型里第一个把权重和推理代码全开的（Apache-2.0，约 307GB，需 8 张 Hopper）。它的意义不在画质登顶，而在验证「MoE 能把视频主干堆到 100B 同时把单次激活压到 6B」——10 秒 1080P 的推理成本约 0.5 元，是主流稠密模型的十分之一。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "114B 总参，每 token 激活约 6B（超细粒度 MoE，12 头 × 256 专家选 6）"
+   },
+   {
+    "label": "能力指标",
+    "value": "VBench 86.54%（厂商自评，报称超 Sora 2 的 84.37 与 Kling 2.0 的 84.20）；AA 图生视频第 6"
+   },
+   {
+    "label": "硬约束",
+    "value": "仅支持 10 秒、仅首帧图生视频；生成 270p/540p 后 refiner 上采样到 1080p"
+   },
+   {
+    "label": "硬件",
+    "value": "约 307GB 权重，官方推理需 8× NVIDIA Hopper"
+   }
+  ],
+  "note": "VBench 86.54 是厂商在自家博客报的，未经第三方复测；10 秒是硬约束不是默认值。",
+  "links": [
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/text-to-video/arena"
+   }
+  ],
+  "verified": {
+   "level": "third-party",
+   "at": "26-10-28"
+  },
+  "arch": [
+   "Diffusion",
+   "MoE",
+   "蒸馏",
+   "两阶段生成"
+  ]
+ },
+ {
+  "id": "midi-3d",
+  "catalogId": "vast-ai--midi-3d",
+  "name": "MIDI-3D",
+  "org": "VAST-AI",
+  "teamId": "vast-ai",
+  "date": "25-03-09",
+  "category": "three-d",
+  "evidence": [
+   "②"
+  ],
+  "sig": "mid",
+  "headline": "单图生成带空间关系的 3D 场景，Apache-2.0 开源（arXiv:2412.03558）",
+  "verdict": "和「单物体生成」不同，它做的是一张图里多个物体各自成 3D 并保持相对位置——这条路目前只有少数团队在做，指标不成体系。",
+  "specs": [
+   {
+    "label": "输入输出",
+    "value": "单张图像 → 多个带实例的 3D 物体 + 合理空间布局"
+   },
+   {
+    "label": "开放度",
+    "value": "权重 Apache-2.0，可商用"
+   }
+  ],
+  "note": "没有第三方基准，空间关系正确性只能靠人工看；别把它和 TRELLIS 那类单资产模型放同一个榜上比。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/VAST-AI/MIDI-3D"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "26-10-28"
+  }
+ },
+ {
+  "id": "hunyuanworld-mirror",
+  "catalogId": "tencent-hunyuan--hunyuanworld-mirror",
+  "name": "HunyuanWorld-Mirror",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "date": "25-10-16",
+  "category": "realtime",
+  "evidence": [
+   "③"
+  ],
+  "sig": "low",
+  "headline": "世界生成线的一员，权重开放但无第三方读数（arXiv:2510.10726）",
+  "verdict": "腾讯在世界模型方向的一支，权重放出来了，但没有可复核的量化结果——这类条目只能当「存在过」记着，不能用来做能力判断。",
+  "specs": [
+   {
+    "label": "开放度",
+    "value": "权重开放（许可为 other，需读条款）"
+   },
+   {
+    "label": "能力指标",
+    "value": "无第三方榜、无厂商量化表"
+   }
+  ],
+  "note": "世界生成这条线普遍缺统一评测，同类条目大多也只能无可核实分值。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HunyuanWorld-Mirror"
+   }
+  ],
+  "verified": {
+   "level": "official",
+   "at": "26-10-28"
+  }
+ }
+]

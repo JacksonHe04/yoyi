@@ -1,0 +1,119 @@
+[
+ {
+  "id": "arxiv-world-models-survey",
+  "url": "https://arxiv.org/abs/2606.00133",
+  "title": "World Models: A Comprehensive Survey of Architectures, Methodologies, Reasoning Paradigms, and Applications",
+  "kind": "论文",
+  "author": "Zidan 等（Augusta University / University of Georgia 等）",
+  "published": "26-05-28",
+  "status": "read",
+  "readAt": "2026-10-28",
+  "extracted": [
+   "四轴分类法：架构 / 方法论家族 / 推理策略 / 应用域",
+   "评测四类指标：感知质量（FID、FVD）、帧级（SSIM、PSNR、LPIPS）、任务表现（HNS、IQM）、物理一致性",
+   "FVD 的两个已知缺陷：content bias（偏重单帧质量）、对样本量敏感",
+   "梳理的基准：Atari 100k、DeepMind Control Suite、Crafter、Memory Maze、D4RL/D5RL、nuScenes、CARLA、WorldScore、VBench / VBench 2.0、WorldBench",
+   "指出领域核心问题之一是「评测碎片化」（fragmented evaluation）"
+  ]
+ },
+ {
+  "id": "zhihu-world-model-review",
+  "url": "https://zhuanlan.zhihu.com/p/2065955081925702569",
+  "title": "世界模型研究进展综述（截至 2026 年中）",
+  "kind": "专栏文章",
+  "author": "Javong",
+  "published": "26（资料截止 26-07）",
+  "status": "read",
+  "readAt": "2026-10-28",
+  "note": "全文已读（登录态下逐段滚动到第 8 节）。",
+  "extracted": [
+   "作者明确区分三类信息：可复现论文结果 / 厂商官方声明 / 第三方独立评测，后两类明确标注",
+   "2026-06 李飞飞与 World Labs 的功能三分法：Renderer（渲染器，输出观测，如 Sora、Genie 3）/ Simulator（模拟器，输出几何与物理忠实状态，如 Marble）/ Planner（规划器，输出动作，如 V-JEPA 2-AC、Dreamer、VLA）",
+   "学术界反驳（arXiv:2607.06401，2026-07）：三分法分类的是表示的解码方式而非表示本身；提出「功能轴 × 架构轴」二维分类，主张「压缩而非生成」才是核心信息论目标",
+   "另列三份综述框架：清华丁璟韬/李勇等《Understanding World or Predicting Future?》（ACM CSUR 接收）、Zheng Zhu 等《Is Sora a World Simulator?》、《A Survey of World Models for Autonomous Driving》",
+   "架构四路线：观测级生成（像素空间）、潜空间、3D 与对象中心、planner 类",
+   "四条架构路线：A 观测级生成（像素）、B 潜空间预测（JEPA）、C 基于 RL 的想象训练、D 显式 3D 表示；2025–2026 趋势是四者合流",
+   "可灵 1.0 官方宣称 2 分钟/1080p/30fps，但第三方实测版本只有 5 秒/720p——宣称与可交付的差距不是新问题",
+   "Seedance 1.0 论文自我定位为「视频基座生成模型」，明确不以世界模型自居；业界已分化出「内容生成」与「可交互推演」两种叙事",
+   "Genie 1 11B，核心创新是从无动作标注视频里无监督学出 8 个离散潜在动作（LAM）；Genie 3 官方口径 24fps/720p、一致性数分钟、且强调一致性是涌现能力而非显式 3D 表征",
+   "Cosmos 是四大系统里开放程度最高的：双路线（Diffusion 7B/14B、Autoregressive 4B/12B），权重以 NVIDIA Open Model License 发布，数据管线 Cosmos-Curate 开源",
+   "新提到的物理/质量基准：VideoPhy、PhyGenBench、RIGIDBENCH、T2VEval、DA-2K",
+   "评测分三层：①「像不像」分布质量（FVD，缺陷是只测分层面视觉质量、跨论文数字不可比）②「对不对」物理一致性 ③「有没有用」决策导向",
+   "VideoPhy（UCLA, ICLR 2025）：语义+物理联合通过当时最佳仅 39.6%；VideoPhy-2 困难子集最佳仅 22%，模型尤其不擅长守恒律",
+   "Physics-IQ 出自 DeepMind，Sora 是被测方之一——引用分数时须注明评测方",
+   "§6 指出纯「文生视频内容产品」商业模式未跑通（Sora 消费产品 26-04 关停），产业重心转向机器人/自动驾驶训练基础设施",
+   "WorldGym 等工作验证「世界模型内部评测能否保持策略相对排序」，该层仍在定义期"
+  ]
+ },
+ {
+  "id": "wechat-datawhale-world-model",
+  "url": "https://mp.weixin.qq.com/s/oPyYUf7bu5D1zUIOwKHKUw",
+  "title": "这是一篇把「世界模型」讲明白的科普级综述！",
+  "kind": "公众号",
+  "author": "赵志民（Datawhale）",
+  "published": "26-05-31",
+  "status": "read",
+  "readAt": "2026-10-28",
+  "extracted": [
+   "世界模型的狭义定义必须动作条件化：给定观测与动作预测下一时刻观测分布，这是它与纯视频生成的分界",
+   "发展史四阶段：1943 预测编码与 1960s 内模原理 → 2018 World Models（V/M/C 三件套，CarRacing 906±21）→ 2019–2022 RSSM 潜空间路线（Dreamer V1）→ 2024 起视频生成即世界模拟器之争",
+   "reward hacking 是这套范式的原罪：控制器会利用世界模型的漏洞在「梦境」里刷分（VizDoom 温度实验：τ=0.1 时梦境满分而真实环境仅 193±58）",
+   "关键数据：Dreamer V3 在 Atari 100k 超人类；MuZero 不被告知规则也能学出内部动态模型；GAIA-1 用生成变体把安全关键场景覆盖率做到纯路测无法企及"
+  ]
+ },
+ {
+  "id": "wechat-zangai-world-model",
+  "url": "https://mp.weixin.qq.com/s/LFRKxbBLNQi8Shu2ttDWQA",
+  "title": "世界模型是上不了桌的另开一桌",
+  "kind": "公众号（观点）",
+  "author": "葬AI",
+  "published": "26-09-21",
+  "status": "read",
+  "readAt": "2026-10-28",
+  "note": "观点/批评文，非数据来源。仅作行业线索记录，未据此改写任何模型事实。",
+  "extracted": [
+   "主张多数「世界模型」公司实为后训练开源视频模型（此前为 Wan / LTX，近月转向 MiniMax H3）",
+   "点名若干自称世界模型的团队：Loopit、生数（Vidu）、爱诗科技（PixVerse）、Tripo、影眸、Meshy、Vivix",
+   "提到 MiniMax H3 是当时唯一开源且能与 Seedance 2.0 相比的视频底座",
+   "核心指控：赛道叙事与实际能力脱节，多数产品是同质的实时数字人与 WASD 游戏画面"
+  ]
+ },
+ {
+  "id": "wechat-world-action-models",
+  "url": "https://mp.weixin.qq.com/s/Ny54gWtujYGz8AgbQxMhvw",
+  "title": "给大一新生的三万字 World Models 和 World-Action Models 入学指南",
+  "kind": "公众号",
+  "status": "read",
+  "note": "本轮未读取，下一轮补。",
+  "author": "Inkyu Sa",
+  "published": "26-08-30",
+  "readAt": "2026-10-28",
+  "extracted": [
+   "提出 World-Action Model（WAM）作为一级分类：不仅想象未来，还输出抵达该未来所需的动作",
+   "六种建模方法：latent-recurrent state-space、value-equivalent planning、autoregressive-token Transformer、diffusion/generative-frame、JEPA、大规模 video-generation foundation model",
+   "六个应用域：RL 与控制、机器人、自动驾驶、游戏与交互环境、通用仿真、语言-代码与 agentic 环境",
+   "覆盖 220+ 成果、135+ 系统、20+ 基准；明确批评现有评测「只测画质、不测动作条件」",
+   "点名 2025–2026 新系统：Genie 3、Cosmos、Runway GWM-1、微软 WHAM/Muse（Nature，同时建模游戏世界与人类动作）",
+   "DreamerV3 于 2025 年发表于 Nature：零人类演示在 Minecraft 挖到钻石，是潜空间路线目前最强的公开证据"
+  ]
+ },
+ {
+  "id": "wechat-streameval",
+  "url": "https://mp.weixin.qq.com/s/P3jeBdB24Z1UgxhxeyRUuQ",
+  "title": "清华、英伟达等开了个新榜，38 个 AI 实时视频模型露短板",
+  "kind": "公众号（机器之心）",
+  "status": "read",
+  "note": "本轮未读取，下一轮补。",
+  "author": "机器之心",
+  "published": "26-10-27",
+  "readAt": "2026-10-28",
+  "extracted": [
+   "StreamEval：全球首个流式交互视频生成评测榜，清华 + NVIDIA + CMU + Berkeley + Princeton + NUS 联合发起",
+   "300 用例 / 38 模型 / 49 配置；五类任务（数字人对话、虚拟人表演、世界生成、指令编辑、参考编辑），时长 15–300 秒",
+   "四维十指标（0–100）：任务执行、状态一致性、视觉保真、声画协调；四类任务分别排名不合并",
+   "核心结论：画质、身份保持、实时控制是三种独立能力；能稳定出片 ≠ 能执行连续变化的指令",
+   "实测：Vidu S2-Avatar 数字人 93.98、虚拟人 81.71（指令跟随仅 36.90）；世界生成 MemFlow 33.36 最高，HappyOyster 1.0 画质 58.34 但指令跟随 5.56",
+   "竞争格局：阿里 HappyOyster、昆仑万维 Matrix-Game 4.0/3.5、爱诗 PixVerse R2、生数 Vidu S1/S2、Krea Realtime"
+  ]
+ }
+]

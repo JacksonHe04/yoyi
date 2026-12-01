@@ -1,0 +1,772 @@
+[
+ {
+  "id": "vbench",
+  "name": "VBench",
+  "modality": "video",
+  "maintainer": "上海 AI Lab · Vchitect + NTU S-Lab",
+  "size": "16 个维度",
+  "metrics": [
+   "主体一致性",
+   "运动平滑度",
+   "动态程度",
+   "画面美学",
+   "成像质量"
+  ],
+  "purpose": "视频生成的综合质量基准，回答「像不像、稳不稳」，是国产与国际模型的公共分母",
+  "metric": "16 维分项 + 官方 Total（加权总分）",
+  "baseline": "各维分项 + Total 加权分；权重口径固定，跨版本不可混用",
+  "updated": "24 起持续更新",
+  "doc": {
+   "label": "官方项目页",
+   "url": "https://vchitect.github.io/VBench-project/"
+  },
+  "note": "偏感知质量，不测物理正确性；厂商常只报自己领先的维度，比较时要看同一组维度。注意：VBench 1.x 已被 VBench 2.0 取代，两版分数不可混用。",
+  "checkedAt": "26-10-28",
+  "teamId": "ntu-slab"
+ },
+ {
+  "id": "physics-iq",
+  "name": "Physics-IQ",
+  "modality": "video",
+  "maintainer": "Google DeepMind + INSAIT（Sofia University）",
+  "size": "5 类物理实验",
+  "metrics": [
+   "流体力学",
+   "光学",
+   "固体力学",
+   "磁学",
+   "热力学"
+  ],
+  "purpose": "测「预测得对不对」而不是「长得像不像」：让模型续写真实物理实验并与实际结果比对",
+  "metric": "Physics-IQ score（spatial / spatiotemporal / weighted IoU，MSE）",
+  "baseline": "论文/官网口径；与 Physics-IQ Verified 修正榜是两套口径，不可混用",
+  "updated": "26（ICCV 25 / WACV 2026 口径）",
+  "doc": {
+   "label": "官方项目页",
+   "url": "https://physics-iq.github.io/"
+  },
+  "note": "原榜出自 DeepMind，Sora 是被测方之一——引用分数时必须注明评测方。实务上该原始榜已被 Anates Labs 的 Physics-IQ Verified 修正榜取代，两套口径不可混用。",
+  "checkedAt": "26-10-28",
+  "teamId": "insait"
+ },
+ {
+  "id": "physics-iq-verified",
+  "name": "Physics-IQ Verified",
+  "modality": "video",
+  "maintainer": "Anates Labs + Google DeepMind",
+  "size": "16 家 / 49 个模型",
+  "metrics": [
+   "物理先验得分",
+   "分赛道（v2v / i2v）",
+   "单视频生成成本"
+  ],
+  "purpose": "对原始 Physics-IQ 做口径修正后的榜，是目前引用物理能力最该看的一张",
+  "metric": "修正分 + 相对赛道平均的净提升",
+  "baseline": "主榜＝对赛道均值的净提升 pp（榜首 FLUX 3 [large] +10.86pp）；分项榜首 SP 64.36 / WS 53.25 / ST 44.70（2026-10-28 读取）",
+  "updated": "26-10",
+  "doc": {
+   "label": "榜单",
+   "url": "https://physics-iq-verified.anates.ai/"
+  },
+  "note": "明确禁止用 best-of-8 报纪录；引用厂商「最高分」时先确认是几次采样。它是派生榜，不要与 DeepMind 原始 Physics-IQ 混为一谈。",
+  "checkedAt": "26-10-28",
+  "teamId": "anates-labs"
+ },
+ {
+  "id": "aa-video-arena",
+  "name": "Artificial Analysis 视频榜",
+  "modality": "video",
+  "maintainer": "Artificial Analysis",
+  "size": "T2V 39 行 + I2V 40 行 + 编辑 12 行（T2V v2.1 / I2V v1.1 / Editing v1.1）",
+  "metrics": [
+   "文生视频 Elo",
+   "图生视频 Elo",
+   "物理能力",
+   "广告/实拍等用例分项"
+  ],
+  "purpose": "盲评人偏好投票折算 Elo，是目前引用最多、更新最勤的视频横评",
+  "metric": "Elo（锚点 Kling 3.0 1080p (Pro) = 1000）",
+  "baseline": "分榜+版本+日期记录：26-11-28 T2V 榜首 1175（Wan 3.0）；I2V 榜首 1163（MAGI-2）；编辑榜首 1197（Wan 3.0）",
+  "updated": "持续更新（分数每日变，引用须标日期与版本）",
+  "doc": {
+   "label": "视频榜",
+   "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+  },
+  "note": "相邻名次的置信区间大量重叠，「第 2」和「第 5」经常统计上不可分；读数必须带日期。榜单按版本换代（T2V v2.1 / I2V v1.1），被取代或达不到标准的模型会被移出榜，旧分不可比。另注意两点：①榜上的 1000.0 是锚点常数（Kling 3.0 Pro、Wan 2.1 14B 被钉在 1000），不是实测值；②AA 只收录到「上一版」，新版常无读数（如 Vidu 只到 Q4 Preview、LTX 只到 2.5），引用必须标版本，不能把旧版分数张冠李戴给新版。",
+  "checkedAt": "26-11-28",
+  "teamId": "artificial-analysis"
+ },
+ {
+  "id": "aa-image-arena",
+  "name": "Artificial Analysis 图像榜",
+  "modality": "image",
+  "maintainer": "Artificial Analysis",
+  "size": "T2I 118 行 + 编辑 87 行（AA-Image-T2I v2.1 / AA-Image-Editing v2.1，26-11-28）",
+  "metrics": [
+   "文生图 Elo",
+   "图像编辑 Elo",
+   "Physics",
+   "17 个细分能力"
+  ],
+  "purpose": "图像侧同样用盲评 Elo，编辑榜对「改一张已有的图」更有参考价值",
+  "metric": "Elo（锚点 FLUX.2 [dev] = 1000）",
+  "baseline": "编辑榜首 MAI Image 2.7（1,218，领先 Sunburst 7 分）；文生图榜首为 GPT Image 2.6 Sunburst（1,266）；FLUX.2 [dev] 为 1000 锚点",
+  "updated": "持续更新",
+  "doc": {
+   "label": "文生图榜",
+   "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+  },
+  "note": "优先纳入有可调用 API 的模型，纯研究模型可能不在榜上。榜单版本为 Image v2.1 / Editing v2.1，2026-09 重新锚定后旧分一律不可比。1000.0 是锚点常数（FLUX.2 [dev]），不是实测值。编辑榜 https://artificialanalysis.ai/image/leaderboard/editing",
+  "checkedAt": "26-11-28",
+  "teamId": "artificial-analysis"
+ },
+ {
+  "id": "geneval",
+  "name": "GenEval",
+  "modality": "image",
+  "maintainer": "学术 · Dhruba Ghosh 等（UW / Allen AI）",
+  "size": "6 类结构测试",
+  "metrics": [
+   "单物体",
+   "双物体",
+   "计数",
+   "颜色",
+   "位置",
+   "属性绑定"
+  ],
+  "purpose": "测提示词的结构化遵循能力：几个物体、什么颜色、在哪、有几个",
+  "metric": "单层准确率（overall 0–1）",
+  "baseline": "unverified（官方 README 榜最高 IF-XL 0.61；0.87–0.90 需引后续 SOTA 出处）",
+  "updated": "23-11（发布；测试集固定，2025-03 后未更新）",
+  "doc": {
+   "label": "代码与数据",
+   "url": "https://github.com/djghosh13/geneval"
+  },
+  "note": "结构简单不含创作性；分数接近上限后区分度下降。仓库 2025-03 后未更新；分数接近上限后区分度下降。",
+  "checkedAt": "26-10-28",
+  "teamId": "uw"
+ },
+ {
+  "id": "dpg-bench",
+  "name": "DPG-Bench",
+  "modality": "image",
+  "maintainer": "腾讯 · Tencent QQ GY Lab（ELLA 项目）",
+  "size": "密集长 prompt",
+  "metrics": [
+   "实体",
+   "属性",
+   "关系",
+   "其他"
+  ],
+  "purpose": "测长 prompt 的信息密度遵循，和 GenEval 互补（一个测结构、一个测细节）",
+  "metric": "DPG 总分（含 Global / Entity / Attribute / Relation 分项）",
+  "baseline": "unverified（官方仓库未给统一分数榜）",
+  "updated": "24（随 ELLA 发布，2024-07 后未更新）",
+  "doc": {
+   "label": "代码与数据（ELLA 仓库内）",
+   "url": "https://github.com/TencentQQGYLab/ELLA"
+  },
+  "note": "总分高不代表 Global 项好，看分项才知道弱在哪。仓库 2024-07 后未更新，标「持续更新」与实际不符；引用时以论文口径为准。",
+  "checkedAt": "26-10-28",
+  "teamId": "tencent-qqgy"
+ },
+ {
+  "id": "oneig-bench",
+  "name": "OneIG-Bench",
+  "modality": "image",
+  "maintainer": "上海交大 + 阶跃星辰（StepFun）· NeurIPS 2025",
+  "size": "中英双语",
+  "metrics": [
+   "对齐",
+   "文字渲染",
+   "推理",
+   "风格",
+   "多样性"
+  ],
+  "purpose": "少有的中英双语图像基准，中文 prompt 场景比英文榜更有参考价值",
+  "metric": "综合分（0–1）",
+  "baseline": "unverified（官方页未给统一区间）",
+  "updated": "25-09（最近一次评测更新）",
+  "doc": {
+   "label": "官方项目页",
+   "url": "https://oneig-bench.github.io/"
+  },
+  "note": "同一模型 EN 与 ZH 分差可能很大，报分要标语言。",
+  "checkedAt": "26-10-28",
+  "teamId": "sjtu"
+ },
+ {
+  "id": "qwen-image-bench",
+  "name": "Qwen-Image-Bench",
+  "modality": "image",
+  "maintainer": "阿里通义千问（QwenLM）",
+  "size": "1000 条 prompt / 5 L1 维 · 23 L2 子能力 · 56 L3 细面",
+  "metrics": [
+   "创作生成",
+   "真实世界保真",
+   "对齐",
+   "跨语言文字",
+   "世界知识"
+  ],
+  "purpose": "比传统基准更看「创作能力」，含视觉叙事与世界知识这类高阶项",
+  "metric": "5 维加权综合分（Q-Judger 打分）",
+  "baseline": "unverified（官方未公开榜首数值）",
+  "updated": "26-05（arXiv:2605.28091）",
+  "doc": {
+   "label": "代码与数据",
+   "url": "https://github.com/QwenLM/Qwen-Image-Bench"
+  },
+  "note": "同一批模型在创作维度上差值可达 30 分，是当前拉开差距的主战场。",
+  "checkedAt": "26-10-28",
+  "teamId": "alibaba"
+ },
+ {
+  "id": "worldscore",
+  "name": "WorldScore",
+  "modality": "interactive",
+  "maintainer": "Stanford（Haoyi Duan, Jiajun Wu 等）· ICCV 2025",
+  "size": "19+ 模型 / 3 维度",
+  "metrics": [
+   "可控性（controllability）",
+   "生成质量（quality）",
+   "动态性（dynamics）"
+  ],
+  "purpose": "第一个统一的世界生成基准：把「世界模型」拆成按相机轨迹生成下一场景，再分别评可控、质量与动态",
+  "metric": "三维度分项评分",
+  "baseline": "论文口径，未折算单一总分",
+  "updated": "25（ICCV）",
+  "doc": {
+   "label": "官方项目页",
+   "url": "https://haoyi-duan.github.io/WorldScore/"
+  },
+  "note": "把「能生成下一场景」当作世界模型的最小可测代理；引用时注意它不测动作条件下的规划能力。",
+  "checkedAt": "26-10-28",
+  "teamId": "stanford"
+ },
+ {
+  "id": "vbench-2-0",
+  "name": "VBench 2.0",
+  "modality": "video",
+  "maintainer": "上海 AI Lab · Vchitect",
+  "size": "在 VBench 16 维之上扩展",
+  "metrics": [
+   "物理合理性",
+   "常识推理",
+   "人体解剖一致性",
+   "内在忠实度"
+  ],
+  "purpose": "VBench 的升级版，从「画面像不像」转向「内在忠实度」：物理对不对、常识通不通、人体结构合不合理",
+  "metric": "分维度评分（含内在忠实度三维）",
+  "baseline": "与 VBench 1.x 不直接可比",
+  "updated": "25–26",
+  "doc": {
+   "label": "官方项目页",
+   "url": "https://vchitect.github.io/VBench-2.0-project/"
+  },
+  "note": "与 1.x 分数不可混用；分维度多、厂商常只报领先项。",
+  "checkedAt": "26-10-28",
+  "teamId": "ntu-slab"
+ },
+ {
+  "id": "worldbench",
+  "name": "WorldBench",
+  "modality": "video",
+  "maintainer": "学术 · R. Upadhyay 等（arXiv:2601.21282）",
+  "size": "概念级物理评测",
+  "metrics": [
+   "前景 mIoU（对物理仿真真值）"
+  ],
+  "purpose": "用分割前景 mIoU 对 Kubric / PyBullet 生成的物理仿真真值打分，专测物理推理而非画质",
+  "metric": "前景 mIoU（对物理仿真真值）",
+  "baseline": "当前 SOTA 视频世界模型仅约 45% mIoU",
+  "updated": "26（arXiv 2601）",
+  "doc": {
+   "label": "论文 arXiv:2601.21282",
+   "url": "https://arxiv.org/abs/2601.21282"
+  },
+  "note": "这个数字很能说明问题：画质再高，物理推理仍有一半以上是错的。",
+  "checkedAt": "26-10-28",
+  "teamId": "uw"
+ },
+ {
+  "id": "atari100k",
+  "name": "Atari 100k（ALE）",
+  "modality": "interactive",
+  "maintainer": "学术（Atari100k 协议）· 环境由 Arcade Learning Environment 提供",
+  "size": "26 个游戏 / 仅 10 万步交互",
+  "metrics": [
+   "人类归一化得分（HNS）",
+   "IQM 聚合"
+  ],
+  "purpose": "数据效率的经典试炼场：只给 10 万步真实交互（约 2 小时游戏），逼模型把样本用在刀刃上",
+  "metric": "HNS（均值/中位数/IQM）",
+  "baseline": "unverified（EfficientZero 194% HNS、DIAMOND 1.46 均值 HNS 需引各自论文，ALE 文档无此数据）",
+  "updated": "持续更新（ALE 环境）",
+  "doc": {
+   "label": "ALE 官网",
+   "url": "https://ale.farama.org/"
+  },
+  "note": "「在世界模型内部训练」的代表成绩是 DIAMOND；与视频生成基准不可比。",
+  "checkedAt": "26-10-28",
+  "teamId": "arcade"
+ },
+ {
+  "id": "carla",
+  "name": "CARLA",
+  "modality": "interactive",
+  "maintainer": "CARLA 团队",
+  "size": "闭环驾驶仿真器",
+  "metrics": [
+   "闭环驾驶表现",
+   "碰撞率",
+   "路线完成度"
+  ],
+  "purpose": "自动驾驶世界模型的闭环评测环境：能真正执行动作、看后果，而不是开环比轨迹误差",
+  "metric": "闭环指标",
+  "baseline": "—",
+  "updated": "持续更新",
+  "doc": {
+   "label": "官网",
+   "url": "https://carla.org/"
+  },
+  "note": "与开环 L2 误差的结论经常不一致，闭环才是驾驶场景的有效判据。",
+  "teamId": "carla-team"
+ },
+ {
+  "id": "nuscenes",
+  "name": "nuScenes",
+  "modality": "interactive",
+  "maintainer": "Motional / nuScenes",
+  "size": "1000 段场景 / 5.5 小时 / 360° 传感器",
+  "metrics": [
+   "开环 L2 轨迹误差",
+   "感知指标"
+  ],
+  "purpose": "驾驶世界模型最常用的数据与评测集，但它是为感知设计、不是为规划设计的",
+  "metric": "开环 L2 / 感知 mAP",
+  "baseline": "—（不设统一基线）",
+  "updated": "数据集固定（19 发布，榜单持续接收提交）",
+  "doc": {
+   "label": "官网",
+   "url": "https://www.nuscenes.org/"
+  },
+  "note": "共识是开环 L2 与闭环驾驶表现相关性很差，不要用 L2 排名替代真实驾驶能力。共识是开环 L2 与闭环驾驶表现相关性很差；规划能力评测实务上已转向 nuPlan 等闭环基准。",
+  "checkedAt": "26-10-28",
+  "teamId": "motional"
+ },
+ {
+  "id": "streameval",
+  "name": "StreamEval",
+  "modality": "interactive",
+  "maintainer": "清华 + NVIDIA + CMU + UC Berkeley + Princeton + NUS + Reactor",
+  "size": "300 用例 / 38 模型（论文）/ 54 个 system 配置（2026-10 榜单）",
+  "metrics": [
+   "任务执行（对话表现 / 指令跟随 / 完整编辑）",
+   "状态一致性（画面稳定 / 时间连续 / 非目标内容保留）",
+   "视觉保真（画质 / 人物身份 / 参考图匹配）",
+   "声画协调（音画同步）"
+  ],
+  "purpose": "全球首个流式交互视频生成榜单：指令分批到达、场景持续演化，测的是「边生成边改」而不是「出片好不好看」",
+  "metric": "0–100 分，四维十指标；五类任务分别排名不合并",
+  "baseline": "数字人对话 Vidu S2 Avatar 88.98（overall 标 undetermined）；虚拟人表演榜首 Vidu S2 Avatar (text-driven) 76.71，following 36.90；世界生成 MemFlow 33.36（2026-10-28 读取）",
+  "updated": "26-10（月度更新）",
+  "doc": {
+   "label": "StreamEval 榜单",
+   "url": "https://streameval.ai"
+  },
+  "note": "核心事实：画质、身份保持、实时控制是三种独立能力。可否稳定出片 ≠ 能否执行不断变化的指令——世界生成任务里画质与稳定性都拿最高的模型，指令跟随只有 5.56。代码、数据集、评分规则全开源。注意榜单持续更新，引用前须回源确认当日数字。",
+  "checkedAt": "26-10-28",
+  "teamId": "tsinghua"
+ },
+ {
+  "id": "phygenbench",
+  "name": "PhyGenBench",
+  "modality": "video",
+  "maintainer": "上海 AI Lab · OpenGVLab（+ 上海交大 / 港大 / 港中文）· ICML 2025",
+  "size": "160 prompts / 27 物理定律 / 4 域",
+  "metrics": [
+   "物理常识",
+   "因果一致性",
+   "现象合理性"
+  ],
+  "purpose": "专门测「生成结果是否符合物理常识与因果」，与 VBench 那类画质基准互补",
+  "metric": "PhyGenEval PCA（0–1）+ 语义对齐 SA",
+  "baseline": "无统一基线分；官方结论为无模型超过 0.51（arXiv 版）/ 0.55（ICML 版）",
+  "updated": "25（ICML 2025）",
+  "doc": {
+   "label": "官方项目页",
+   "url": "https://phygenbench123.github.io/"
+  },
+  "note": "这类基准的共同发现：视觉质量高的模型未必物理正确，Sora 在第三方物理基准上同样暴露玻璃破碎、刚性形变等问题。",
+  "checkedAt": "26-10-28",
+  "teamId": "opengvlab"
+ },
+ {
+  "id": "videophy",
+  "name": "VideoPhy",
+  "modality": "video",
+  "maintainer": "UCLA（ICLR 2025）",
+  "size": "真实世界活动的物理常识评测",
+  "metrics": [
+   "语义一致性",
+   "物理常识一致性",
+   "联合通过率"
+  ],
+  "purpose": "测「生成的动作在物理上是否可能」，同时要求语义对、物理也对",
+  "metric": "语义+物理联合满足率",
+  "baseline": "当时最佳 CogVideoX-5B 仅 39.6%",
+  "updated": "25（ICLR 2025）",
+  "doc": {
+   "label": "论文 arXiv:2406.03520",
+   "url": "https://arxiv.org/abs/2406.03520"
+  },
+  "note": "这个 39.6% 很说明问题：榜单上画质最好的模型，能同时满足语义与物理约束的不到四成。",
+  "teamId": "ucla"
+ },
+ {
+  "id": "videophy-2",
+  "name": "VideoPhy-2",
+  "modality": "video",
+  "maintainer": "UCLA",
+  "size": "动作中心设计，含困难子集",
+  "metrics": [
+   "动作可行性",
+   "守恒律遵循",
+   "困难子集通过率"
+  ],
+  "purpose": "VideoPhy 的升级版，专门收难例：模型尤其不擅长守恒律（质量、动量）",
+  "metric": "联合通过率",
+  "baseline": "困难子集最佳模型仅 22%",
+  "updated": "25",
+  "doc": {
+   "label": "论文 arXiv:2503.06800",
+   "url": "https://arxiv.org/abs/2503.06800"
+  },
+  "note": "22% 意味着在难例上物理正确性是少数情况而不是多数情况——引用前别把它当「接近可用」。",
+  "teamId": "ucla"
+ },
+ {
+  "id": "worldgym",
+  "name": "WorldGym",
+  "modality": "interactive",
+  "maintainer": "Stanford / NYU / Google DeepMind（Quevedo, Percy Liang, Sherry Yang 等）· ICLR 2026",
+  "size": "决策导向评测（Bridge 17 个任务）",
+  "metrics": [
+   "策略相对排序保持",
+   "模型内评测与真实环境一致性"
+  ],
+  "purpose": "第三层「有没有用」：验证在世界模型内部做的评测，能否保持策略之间的相对排序",
+  "metric": "排序一致性（模型内 vs 真实策略成功率的 Pearson r）",
+  "baseline": "r=0.78（p<0.001）；OpenVLA 模型内 67.4% / 真实 70.6%，Octo 23.82% / 20.0%，RT-1-X 15.5% / 18.5%",
+  "updated": "26（ICLR 2026）",
+  "doc": {
+   "label": "论文 arXiv:2506.00613",
+   "url": "https://arxiv.org/abs/2506.00613"
+  },
+  "note": "第三层「有没有用」的代表工作。若世界模型内的评测不能保持策略相对排序，用它替代真实环境就不可靠。",
+  "checkedAt": "26-10-28",
+  "teamId": "stanford"
+ },
+ {
+  "id": "designarena",
+  "name": "DesignArena",
+  "modality": "image",
+  "teamId": "designarena",
+  "maintainer": "DesignArena（众包设计评测）",
+  "size": "众包两两投票，按设计场景分多个子类",
+  "metrics": [
+   "Elo",
+   "人物与肖像",
+   "自然风景",
+   "抽象与图案",
+   "产品"
+  ],
+  "metric": "子类名次与 Elo",
+  "baseline": "分项独立排名，各子类参评模型数不同（如人物肖像 87 个、自然风景 85 个）；引用必须带日期与子类",
+  "purpose": "图像生成在设计类任务上的众包偏好榜：版式、排版、图内文字这些「通稿不测」的维度在这里能拉开差距",
+  "doc": {
+   "label": "DesignArena",
+   "url": "https://designarena.ai/"
+  },
+  "updated": "26-10",
+  "note": "它是众包投票，不是自动指标：Elo 会随新模型进场快速变动（Craft 首日 1340，次日 1330），跨日期比大小没有意义。"
+ },
+ {
+  "id": "mpdocbench",
+  "name": "MPDocBench",
+  "modality": "vision",
+  "teamId": "baidu",
+  "maintainer": "多页文档解析基准（几十页量级）",
+  "size": "多页文档解析评测",
+  "metrics": [
+   "文本抽取",
+   "表格",
+   "公式",
+   "阅读顺序"
+  ],
+  "metric": "端到端综合得分",
+  "baseline": "百度自报 Unlimited-OCR-2 得 84.6，领先 Qwen 3.8-Max / Gemini-3.8-Flash / GLM-5.3-Flash / DeepSeek-4.1-Flash（厂商口径）",
+  "purpose": "测「连续几十页」的文档解析，专门针对切块拼接会丢跨页结构的问题",
+  "doc": {
+   "label": "出处（百度发布材料）",
+   "url": "https://huggingface.co/baidu/Unlimited-OCR-2"
+  },
+  "updated": "26-10-27",
+  "note": "目前公开读数主要来自厂商自己报的榜，独立复现少；跨模型比较对分辨率、prompt、解码设置都敏感。"
+ },
+ {
+  "id": "marathondocbench",
+  "name": "MarathonDocBench",
+  "modality": "vision",
+  "teamId": "baidu",
+  "maintainer": "百度（随 Unlimited-OCR-2 同日发布）",
+  "size": "百页级超长文档解析",
+  "metrics": [
+   "文本抽取",
+   "跨页表格",
+   "跨页引用",
+   "阅读顺序"
+  ],
+  "metric": "端到端综合得分",
+  "baseline": "百度自报榜首 77.1（Unlimited-OCR-2）——出题方与榜首是同一家",
+  "purpose": "把「百页以上」单独拉出来测，暴露切块方案在超长文档上的失败模式",
+  "doc": {
+   "label": "数据集",
+   "url": "https://huggingface.co/datasets/baidu/MarathonDocBench"
+  },
+  "updated": "26-10-27",
+  "note": "要点：这个基准与它报的榜首由同一家发布。引用时必须写明「厂商自建基准 + 厂商自报成绩」，否则会被读成独立第三方结论。"
+ },
+ {
+  "id": "omnidocbench",
+  "name": "OmniDocBench",
+  "modality": "vision",
+  "teamId": "opendatalab",
+  "maintainer": "OpenDataLab（上海人工智能实验室）",
+  "size": "近千页真实文档，覆盖 9 类来源 / 4 类版式",
+  "metrics": [
+   "文本编辑距离",
+   "表格 TEDS",
+   "公式 CDM",
+   "阅读顺序",
+   "端到端综合"
+  ],
+  "metric": "综合得分与编辑距离",
+  "baseline": "分项独立计分，不折算单一总分；引用须写明版本（v1.0 / v1.5 / v1.6）与指标",
+  "purpose": "文档解析最主流的公开基准：把「PDF 转 Markdown」拆成文本、表格、公式、阅读顺序四项分别打分",
+  "doc": {
+   "label": "GitHub",
+   "url": "https://github.com/opendatalab/OmniDocBench"
+  },
+  "updated": "持续更新（v1.6 于 26 年）",
+  "note": "版本间分数不可混比（v1.5 与 v1.6 口径有调整）；且基准与 MinerU 同属 OpenDataLab，评估该校系模型时要注意利益相关。"
+ },
+ {
+  "id": "ocrbench",
+  "name": "OCRBench",
+  "modality": "vision",
+  "teamId": "monash-ocr",
+  "maintainer": "Yuliang Liu 等（Monash / 华中科大）",
+  "size": "29 项 OCR 任务的 1000 道人工校验题",
+  "metrics": [
+   "文字识别",
+   "文档理解",
+   "关键信息抽取",
+   "手写",
+   "数学公式"
+  ],
+  "metric": "总分（1000 分制）汇总",
+  "baseline": "总分口径统一，可跨模型比较；但 v1 与 v2 任务集不同，不可混比",
+  "purpose": "把 OCR 从「识别率」扩展成「OCR 相关理解能力」的综合性基准，v2 增加了更难的文档与场景题",
+  "doc": {
+   "label": "GitHub",
+   "url": "https://github.com/Yuliang-Liu/MultimodalOCR"
+  },
+  "updated": "v2 持续更新",
+  "note": "v1 与 v2 分数不可混用；厂商常只报对自己有利的那一版，引用时须标明版本。"
+ },
+ {
+  "id": "aa-mmmu-pro",
+  "name": "MMMU-Pro（Artificial Analysis 独立评测）",
+  "modality": "vision",
+  "maintainer": "Artificial Analysis",
+  "size": "当期 27 个模型（AA 只测前沿闭源与少量开源）",
+  "metrics": [
+   "准确率 %"
+  ],
+  "purpose": "用一个独立复跑的专家级多学科视觉基准，替代厂商自报的 MMMU-Pro 数字",
+  "metric": "准确率 %（越高越好）",
+  "baseline": "Gemini 4 Carbon 89%（第 1/27）",
+  "updated": "持续更新",
+  "doc": {
+   "label": "MMMU-Pro",
+   "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+  },
+  "note": "页面是图表，没有表格；数据从图表 <title> 与分数标签按 x 位置配对读出。27 名的分母只是这 27 个被 AA 实测的模型，不是它跟踪的 302 个。",
+  "checkedAt": "26-11-08",
+  "teamId": "artificial-analysis"
+ },
+ {
+  "id": "lmarena-vision",
+  "name": "LMArena 视觉榜",
+  "modality": "vision",
+  "maintainer": "LMArena（镜像：aitntnews）",
+  "size": "当期 167 个模型（2026-10-19 快照）",
+  "metrics": [
+   "Arena Elo",
+   "投票数",
+   "95% 区间"
+  ],
+  "purpose": "盲测偏好的视觉 Elo，与 MMMU-Pro 的客观准确率互为补充",
+  "metric": "Arena Elo（越高越好）",
+  "baseline": "当期第 1：Claude Fable 5 (High) 1309",
+  "updated": "官方持续更新；镜像按日快照",
+  "doc": {
+   "label": "镜像视觉榜",
+   "url": "https://aitntnews.com/arena/vision/"
+  },
+  "note": "官方 arena.ai 被 Cloudflare 按 IP 拦截，条目读数取自 aitntnews 镜像（2026-10-19）。同一模型的高低档在榜上分行，条目只记最好的一档并在 note 标明；分母 167 是镜像当期行数。",
+  "checkedAt": "26-11-06",
+  "teamId": "designarena"
+ },
+ {
+  "id": "worldarena-2-0",
+  "name": "WorldArena 2.0",
+  "modality": "interactive",
+  "maintainer": "清华、北大、港大、普林斯顿、中科院等联合",
+  "teamId": null,
+  "purpose": "评测具身/交互世界模型：视频质量、物理遵循、轨迹、深度、真机 WAM 六个维度 16 项指标（EWMScore）。",
+  "size": "6 维 16 指标",
+  "metrics": [
+   "视频质量",
+   "物理遵循",
+   "轨迹",
+   "深度",
+   "真机 WAM",
+   "EWMScore"
+  ],
+  "metric": "EWMScore（6 维加权）",
+  "baseline": "2026-08-27 首榜；IROS 2026 设挑战赛",
+  "updated": "26-08",
+  "doc": {
+   "label": "榜单",
+   "url": "http://v2.world-arena.ai"
+  },
+  "note": "官网证书异常（v2.world-arena.ai），读数入口待核；已有智元、小米、影溯等厂商公开引用。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "wbench",
+  "name": "WBench",
+  "modality": "interactive",
+  "maintainer": "复旦大学 + 美团 LongCat",
+  "teamId": "meituan-longcat",
+  "purpose": "多轮闭环的交互式视频世界模型评测：导航、主体动作、事件编辑、视角切换。",
+  "size": "289 case / 1058 轮交互",
+  "metrics": [
+   "导航",
+   "主体动作",
+   "事件编辑",
+   "视角切换"
+  ],
+  "metric": "多轮闭环打分",
+  "baseline": "官方榜 + HF 数据集",
+  "updated": "26-05",
+  "doc": {
+   "label": "官网",
+   "url": "https://meituan-longcat.github.io/WBench/"
+  },
+  "note": "arXiv 2605.25874；官方提供免费代评入口。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "worldmodelbench",
+  "name": "WorldModelBench",
+  "modality": "video",
+  "maintainer": "UC Berkeley、UCSD、NVIDIA、MIT",
+  "teamId": null,
+  "purpose": "把视频生成模型当世界模型测：指令遵循、物理、常识三项。",
+  "size": "6.7 万人标注",
+  "metrics": [
+   "指令遵循",
+   "物理",
+   "常识"
+  ],
+  "metric": "三维度人工评分",
+  "baseline": "NeurIPS 2025；官方榜",
+  "updated": "25-02 起",
+  "doc": {
+   "label": "官网",
+   "url": "https://worldmodelbench-team.github.io/"
+  },
+  "note": "与库内 WorldBench（2506.09987）不是同一个项目，勿混。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "video-mme-v2",
+  "name": "Video-MME v2",
+  "modality": "vision",
+  "maintainer": "南京大学傅朝友团队 + Google Gemini 评测团队",
+  "teamId": null,
+  "purpose": "视频理解：检索聚合、时序、复杂推理，用组级非线性计分解决旧版饱和。",
+  "size": "组级计分，规模待核",
+  "metrics": [
+   "检索聚合",
+   "时序",
+   "复杂推理"
+  ],
+  "metric": "组级加权准确率",
+  "baseline": "官方成绩表",
+  "updated": "26-04",
+  "doc": {
+   "label": "arXiv",
+   "url": "https://arxiv.org/abs/2604.05015"
+  },
+  "note": "前作被 GPT/Gemini 等引用 1100+；官网入口待补。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "image-edit-arena",
+  "name": "Image Edit Arena",
+  "modality": "image",
+  "maintainer": "LMArena",
+  "teamId": "lmarena",
+  "purpose": "图像编辑方向的人类盲测偏好榜，补 T2I/编辑两榜之外的「编辑指令」维度。",
+  "size": "持续更新",
+  "metrics": [
+   "盲测 Elo"
+  ],
+  "metric": "盲测 Elo",
+  "baseline": "LMArena 当期榜",
+  "updated": "26 持续",
+  "doc": {
+   "label": "官网",
+   "url": "https://lmarena.ai/leaderboard/image-edit"
+  },
+  "note": "入口路径待核；厂商通稿常引用。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "spacecast-bench",
+  "name": "SpaceCast-Bench",
+  "modality": "3d",
+  "maintainer": "学术联合团队",
+  "teamId": null,
+  "purpose": "测视觉语言模型的预测性空间推理：观察—变换—推断。",
+  "size": "3862 题",
+  "metrics": [
+   "观察",
+   "变换",
+   "推断"
+  ],
+  "metric": "准确率",
+  "baseline": "论文协议，无公开榜",
+  "updated": "26-10",
+  "doc": {
+   "label": "arXiv",
+   "url": "https://arxiv.org/abs/2610.12402"
+  },
+  "note": "3D/空间智能方向目前唯一的候选评测集，先入档占位。",
+  "checkedAt": "26-11-18"
+ }
+]

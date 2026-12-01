@@ -1,0 +1,341 @@
+[
+ {
+  "id": "zyz-saining",
+  "kind": "播客",
+  "title": "对谢赛宁的 7 小时马拉松访谈：世界模型、逃出硅谷、AMI Labs",
+  "people": [
+   "谢赛宁",
+   "张小珺"
+  ],
+  "show": "张小珺Jùn｜商业访谈录 #133",
+  "lang": "中文",
+  "minutes": 405,
+  "url": "https://www.xiaoyuzhoufm.com/episode/69b77577f8b8079bfa8eb837",
+  "why": "中文世界目前关于世界模型最完整的一次口述。他讲清了 JEPA 与生成式为什么是两种世界观，也讲了 DiT 的来历、为什么视觉这条线二十年没被主流待见。做视觉模型的至少要听世界模型那一段（04:11 起）。"
+ },
+ {
+  "id": "zyz-yaoshunyu",
+  "kind": "播客",
+  "title": "对姚顺宇的 4 小时访谈：在 Anthropic 和 Gemini 训模型、技术预测、英雄主义已过去",
+  "people": [
+   "姚顺宇",
+   "张小珺"
+  ],
+  "show": "张小珺Jùn｜商业访谈录 #140",
+  "lang": "中文",
+  "minutes": 240,
+  "url": "https://www.xiaoyuzhoufm.com/episode/6a00aa051b7bd50295dfe41d",
+  "why": "一线训练者视角，讲的是「怎么把一个模型真的训出来」而不是「模型能干什么」。对做评测的人尤其有用：他会告诉你哪些能力差异其实是训练配方造成的。"
+ },
+ {
+  "id": "zyz-zhangxiangyu",
+  "kind": "播客",
+  "title": "和张祥雨聊，多模态研究的挣扎史和未来两年的 2 个「GPT-4 时刻」",
+  "people": [
+   "张祥雨",
+   "张小珺"
+  ],
+  "show": "张小珺Jùn｜商业访谈录 #102",
+  "lang": "中文",
+  "minutes": 150,
+  "url": "https://www.xiaoyuzhoufm.com/episode/683d2ceb38dcc57c641a7d0f",
+  "why": "多模态这条线为什么走得比语言慢，他给的解释比任何综述都具体：数据、对齐、评测三件事各自的困难在哪。听完再看站里那些 VLM 条目，会知道分数背后缺什么。"
+ },
+ {
+  "id": "zyz-liumingyu",
+  "kind": "播客",
+  "title": "对英伟达研究副总裁刘洺堉的 4 小时访谈：Cosmos 3、开源世界模型、黄仁勋",
+  "people": [
+   "刘洺堉",
+   "张小珺"
+  ],
+  "show": "张小珺Jùn｜商业访谈录 #150",
+  "lang": "中文",
+  "minutes": 240,
+  "url": "https://www.xiaoyuzhoufm.com/episode/6a7cbeb017676351c5710266",
+  "why": "Cosmos 是站里收录最完整的一条开放世界模型线，这期由它的负责人亲自讲架构选择、为什么走开放权重、以及 Physical AI 的数据从哪来。"
+ },
+ {
+  "id": "zyz-tanjie",
+  "kind": "播客",
+  "title": "对 DeepMind 谭捷的访谈：机器人、跨本体、世界模型、Gemini Robotics 1.5",
+  "people": [
+   "谭捷",
+   "张小珺"
+  ],
+  "show": "张小珺Jùn｜商业访谈录 #121",
+  "lang": "中文",
+  "url": "https://www.xiaoyuzhoufm.com/episode/692965c0ba2292550f3551f7",
+  "why": "世界模型往下游走一步就是机器人。「跨本体」这个约束会改变模型设计的取舍，这期讲得比论文清楚。"
+ },
+ {
+  "id": "lsk-meshy",
+  "kind": "播客",
+  "title": "对谈 Meshy 胡渊鸣：AI 走进三维世界，最需要的是什么？",
+  "people": [
+   "胡渊鸣",
+   "Koji"
+  ],
+  "show": "开始连接 LinkStart Vol.71",
+  "lang": "中文",
+  "url": "https://www.xiaoyuzhoufm.com/episode/68d8fd21522b40626ca7b171",
+  "why": "胡渊鸣是 Taichi 作者，现在做 3D 生成。这期讲的是三维这条线真正的瓶颈——不是生成质量，而是产出能不能进生产管线、能不能被编辑。站里「显式三维」那些条目为什么在用资产榜而非画质榜，听完就明白了。"
+ },
+ {
+  "id": "lsk-rsi",
+  "kind": "播客",
+  "title": "和汪华、胡渊鸣聊 RSI：Scaling Law 没结束，AI 已经在自己迭代自己",
+  "people": [
+   "胡渊鸣",
+   "汪华",
+   "Koji"
+  ],
+  "show": "开始连接 LinkStart Vol.116",
+  "lang": "中文",
+  "url": "https://www.xiaoyuzhoufm.com/episode/69fda951e1eb34a939fb0d88",
+  "why": "从 3D 生成往外扩到「AI 改进 AI」，讲的是研究流程本身会被怎么改写。这不是视觉话题，但决定了视觉模型未来两年怎么迭代。"
+ },
+ {
+  "id": "ldl-caoyue",
+  "kind": "播客",
+  "title": "ICCV 最佳论文、光年之外、Sand.ai：曹越十年 AI 之旅，从研究者到 CEO",
+  "people": [
+   "曹越"
+  ],
+  "show": "晚点聊 LateTalk #139",
+  "lang": "中文",
+  "url": "https://podcast.latepost.com/139",
+  "why": "从做研究到做视频基座公司，他讲清了「论文指标」和「产品可用」之间那道鸿沟。站里 Sand.ai 的 MAGI 系列走的是自回归路线，这期解释了为什么敢选这条少有人走的路。"
+ },
+ {
+  "id": "lsk-sora2",
+  "kind": "播客",
+  "title": "和 Lovart 陈冕、Sand.ai 曹越一起聊：Sora 2 之后，视频生成的新机会在哪里？",
+  "people": [
+   "陈冕",
+   "曹越",
+   "Koji"
+  ],
+  "show": "开始连接 LinkStart Vol.72",
+  "lang": "中文",
+  "url": "https://www.xiaoyuzhoufm.com/episode/68e8af79525f51df38970b8a",
+  "why": "两个真正在做出海视频产品的人对谈，讲的是「模型能力已经够用之后，产品差异在哪」。对判断视频生成这条赛道的商业化最直接。"
+ },
+ {
+  "id": "ldl-chenmian",
+  "kind": "播客",
+  "title": "Sora 新世界 & Lovart 4 个月复盘｜与陈冕聊怎么做垂类 Agent",
+  "people": [
+   "陈冕"
+  ],
+  "show": "晚点聊 LateTalk #136",
+  "lang": "中文",
+  "url": "https://podcast.latepost.com/136",
+  "why": "设计类 Agent 怎么把生成模型包成可用产品，四个月复盘的颗粒度很细——包括哪些能力是模型给的、哪些是产品补的。"
+ },
+ {
+  "id": "ldl-manycore",
+  "kind": "播客",
+  "title": "群核 IPO 后与黄晓煌聊这 15 年：被嫌弃的 GPU、酷家乐、空间智能、六小龙",
+  "people": [
+   "黄晓煌"
+  ],
+  "show": "晚点聊 LateTalk #160",
+  "lang": "中文",
+  "url": "https://podcast.latepost.com/160",
+  "why": "「空间智能」不是新词炒出来的概念，而是从家装设计软件里长出来的。这期补上了国内 3D/空间这条线的产业背景，站里群核那两条模型的来路就在其中。"
+ },
+ {
+  "id": "slk-vast",
+  "kind": "播客",
+  "title": "「语言模型撞墙了，3D 大模型刚开始」｜和 VAST 创始人宋亚宸聊 3D 大模型创业",
+  "people": [
+   "宋亚宸"
+  ],
+  "show": "十字路口 Crossing",
+  "lang": "中文",
+  "url": "https://www.xiaoyuzhoufm.com/episode/68c6ceb1a56ca3e0c45da0bb",
+  "why": "VAST 是站里收录 3D 条目最多的一家（TRELLIS 之外的自研线）。这期讲 3D 生成的技术路线分歧：先做资产还是先做可编辑表示。"
+ },
+ {
+  "id": "slk-luma",
+  "kind": "播客",
+  "title": "20 个问题，解读 AI 视频元年｜对谈 Luma AI 产品经理 Barkley",
+  "people": [
+   "Barkley"
+  ],
+  "show": "十字路口 Crossing",
+  "lang": "中文",
+  "url": "https://www.xiaoyuzhoufm.com/episode/67bbc5b105a90dfd0d62ff9f",
+  "why": "从 Sora 亮相到群雄逐鹿的第一年，视频生成产品形态是怎么一步步试出来的。看今天的模型榜之前，先知道当初在赌什么。"
+ },
+ {
+  "id": "ldl-boliefeng",
+  "kind": "播客",
+  "title": "与阿里通义薄列峰聊多模态共识中的变量是什么",
+  "people": [
+   "薄列峰"
+  ],
+  "show": "晚点聊 LateTalk #64",
+  "lang": "中文",
+  "url": "https://podcast.latepost.com/64",
+  "why": "国内大厂做多模态的早期一手视角。虽然是 2024 年的，但「共识里的变量」这个问法至今没过时，对照站里 Qwen 各代看更有意思。"
+ },
+ {
+  "id": "lecun-world-models",
+  "kind": "视频",
+  "title": "Yann LeCun on world models",
+  "people": [
+   "Yann LeCun"
+  ],
+  "show": "YouTube",
+  "lang": "英文",
+  "url": "https://www.youtube.com/watch?v=8sS9UJzb_t4",
+  "why": "他把「世界模型」定义为「预测自己行为后果的能力」，并解释为什么认定自回归语言模型不是通向智能的路。听完再看站里标着 JEPA 的条目，会明白它们争的是什么。"
+ },
+ {
+  "id": "lefeifei-world-models",
+  "kind": "视频",
+  "title": "Fei-Fei Li on large world models",
+  "people": [
+   "李飞飞"
+  ],
+  "show": "YouTube",
+  "lang": "英文",
+  "url": "https://www.youtube.com/watch?v=pNYVckbCFuk",
+  "why": "「渲染器 / 模拟器 / 规划器」三分法出自这类演讲。她代表显式三维那条路（Marble），和 LeCun 的潜空间路线正好是两个答案。"
+ },
+ {
+  "id": "hassabis-world-models",
+  "kind": "视频",
+  "title": "Demis Hassabis on world models",
+  "people": [
+   "Demis Hassabis"
+  ],
+  "show": "YouTube",
+  "lang": "英文",
+  "url": "https://www.youtube.com/watch?v=sZaM6MadDZU",
+  "why": "第三条路：Genie 那套「逐帧生成、一致性作为涌现能力」。三家对同一个词的理解并不一样，这一组听完就不会再把「世界模型」当统一的东西。"
+ },
+ {
+  "id": "the-circuit-lefeifei",
+  "kind": "播客",
+  "title": "The Circuit 对话李飞飞：世界模型如何走出语言（中文改编版）",
+  "people": [
+   "李飞飞",
+   "Emily Chang"
+  ],
+  "show": "小宇宙 · Bloomberg Originals 中文改编",
+  "lang": "中文",
+  "minutes": 40,
+  "url": "https://www.xiaoyuzhoufm.com/episode/6a9b4e22a0210c197dcdaf4c",
+  "why": "不想听英文的话从这条入门：四十分钟讲清空间智能、Marble 的定位、以及为什么绕不开三维表示。"
+ },
+ {
+  "id": "genie-4-nweon",
+  "kind": "文章",
+  "title": "Genie 4：研究预览，首次音视频同步、可模拟约 2 分钟",
+  "people": [
+   "Google DeepMind"
+  ],
+  "show": "官方博客",
+  "lang": "英文",
+  "url": "https://deepmind.google/discover/blog/genie-4/",
+  "why": "世界模型从「能看」到「能走进去」的关键一代：音视频同步、时长拉到分钟级，Gemini 参与导演。对照库里的 Genie 3/4 条目一起读。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "apollo-world",
+  "kind": "文章",
+  "title": "Apollo World：智能体驱动的全模态驾驶世界模型",
+  "people": [
+   "百度"
+  ],
+  "show": "官方发布",
+  "lang": "中文",
+  "url": "https://www.fromgeek.com/%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B_1.html",
+  "why": "国内少有的「世界模型 + 真实车队测试」闭环，已接萝卜快跑；做视频生成/世界模型的值得看它的数据闭环口径。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "echo-3-spaital",
+  "kind": "文章",
+  "title": "Echo-3：用 iPhone 拍一圈，建出实尺 3D 空间",
+  "people": [
+   "SpAItial"
+  ],
+  "show": "产品发布",
+  "lang": "中文",
+  "url": "https://www.sohu.com/a/1099331953_122066679",
+  "why": "重建与生成合一，直接对标 Polycam/KIRI。判断 3D 这条线会不会被手机端吃掉，这是最新样本。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "corl-2026-world-model-talk",
+  "kind": "视频",
+  "title": "CoRL 2026：可控世界模型作为机器人可扩展数据源",
+  "people": [
+   "李云竹"
+  ],
+  "show": "CoRL 2026",
+  "lang": "中文",
+  "url": "https://m.huxiu.com/article/4905721.html",
+  "why": "讲清 Real-to-Sim 的评估方法论：重建与生成如何统一、什么才算「可用」的世界模型数据。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "zhangxiaojun-156-liangqiwei",
+  "kind": "播客",
+  "title": "对梁其伟的 6 小时访谈：3A 内容生产管线",
+  "people": [
+   "梁其伟",
+   "张小珺"
+  ],
+  "show": "张小珺Jùn｜商业访谈录 #156",
+  "lang": "中文",
+  "minutes": 360,
+  "url": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
+  "why": "生成式视频最终要落到内容生产管线里；这期讲的是真在产线上的人怎么评估「能不能用」。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "world-model-funding-2026",
+  "kind": "文章",
+  "title": "世界模型赛道大额融资盘点：Manifold、星动纪元等",
+  "people": [
+   "新浪财经"
+  ],
+  "show": "行业盘点",
+  "lang": "中文",
+  "url": "http://t.cj.sina.cn/articles/view/8377927982/1f35d092e07201d9la",
+  "why": "补团队背景用：谁在拿钱、拿多少、方向是实时交互还是具身，比单个模型新闻更能看出格局。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "pwc-open-source-restart",
+  "kind": "文章",
+  "title": "Papers with Code 重建版正式开源",
+  "people": [
+   "Hugging Face"
+  ],
+  "show": "社区新闻",
+  "lang": "英文",
+  "url": "https://www.codesota.com/papers-with-code",
+  "why": "SOTA 榜恢复之后，评测集的抓取方案可以重新接上 API；这是信息源机制化里最实用的一条。",
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "shengshu-ipo-doubt",
+  "kind": "文章",
+  "title": "生数科技冲刺上市：世界模型撑不起估值？",
+  "people": [
+   "虎嗅",
+   "36氪"
+  ],
+  "show": "行业分析",
+  "lang": "中文",
+  "url": "https://www.huxiu.com/article/4904201.html",
+  "why": "少见的冷静视角：把世界模型的技术叙事和商业收入分开算账，适合对冲一下行业口径。",
+  "checkedAt": "26-11-18"
+ }
+]

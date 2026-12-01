@@ -1,0 +1,5340 @@
+[
+ {
+  "id": "google-deepmind--gemma-4",
+  "name": "gemma-4",
+  "org": "google",
+  "teamId": "google-deepmind",
+  "category": "vision",
+  "released": "26-03-11",
+  "downloads": 8466559,
+  "likes": 4221,
+  "license": "apache-2.0",
+  "repo": "google/gemma-4-31B-it",
+  "tags": [],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/google/gemma-4-31B-it"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://ai.google.dev/gemma/docs/gemma_4_license",
+  "assessedId": "gemma-4",
+  "assessedIds": [
+   "gemma-4"
+  ],
+  "arch": [
+   "VLM",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "alibaba--qwen3-8",
+  "name": "Qwen3.8",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "vision",
+  "released": "26-08-05",
+  "downloads": 7515620,
+  "likes": 18574,
+  "license": "apache-2.0",
+  "repo": "Qwen/Qwen3.8-27B",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "qwen3-8",
+  "assessedIds": [
+   "qwen3-8"
+  ]
+ },
+ {
+  "id": "alibaba--qwen3-5",
+  "name": "Qwen3.5",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "vision",
+  "released": "26-02-27",
+  "downloads": 7403701,
+  "likes": 1150,
+  "license": "apache-2.0",
+  "repo": "Qwen/Qwen3.5-4B",
+  "tags": [],
+  "variants": 8,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://huggingface.co/Qwen/Qwen3.5-4B/blob/main/LICENSE",
+  "assessedId": "qwen3-5",
+  "assessedIds": [
+   "qwen3-5"
+  ]
+ },
+ {
+  "id": "alibaba--qwen3-vl",
+  "name": "Qwen3-VL",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "vision",
+  "released": "25-10-11",
+  "downloads": 6569954,
+  "likes": 1230,
+  "license": "apache-2.0",
+  "repo": "Qwen/Qwen3-VL-8B-Instruct",
+  "tags": [],
+  "variants": 3,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "qwen3-vl",
+  "licenseSource": "huggingface",
+  "assessedIds": [
+   "qwen3-vl"
+  ]
+ },
+ {
+  "id": "zhipu--glm-5-3",
+  "name": "GLM-5.3",
+  "org": "zai-org",
+  "teamId": "zhipu",
+  "category": "vision",
+  "released": "26-08-25",
+  "downloads": 6417099,
+  "likes": 2972,
+  "license": "mit",
+  "repo": "zai-org/GLM-5.3-Flash",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "glm-5-3",
+  "assessedIds": [
+   "glm-5-3"
+  ]
+ },
+ {
+  "id": "alibaba--qwen2-5-vl",
+  "name": "Qwen2.5-VL",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "vision",
+  "released": "25-01-26",
+  "downloads": 5508872,
+  "likes": 1756,
+  "license": "apache-2.0",
+  "repo": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "tags": [],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "qwen2-5-vl",
+  "assessedIds": [
+   "qwen2-5-vl"
+  ]
+ },
+ {
+  "id": "alibaba--qwen3-6",
+  "name": "Qwen3.6",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "vision",
+  "released": "26-04-15",
+  "downloads": 4415423,
+  "likes": 3045,
+  "license": "apache-2.0",
+  "repo": "Qwen/Qwen3.6-35B-A3B",
+  "tags": [],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/main/LICENSE",
+  "assessedId": "qwen3-6",
+  "assessedIds": [
+   "qwen3-6"
+  ]
+ },
+ {
+  "id": "alibaba--qwen3-8-flash-next",
+  "name": "Qwen3.8-Flash-Next",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "vision",
+  "released": "26-08-24",
+  "downloads": 3637182,
+  "likes": 6617,
+  "license": "other",
+  "repo": "Qwen/Qwen3.8-Flash-Next",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "LICENSE",
+  "assessedId": "qwen3-8-flash-next",
+  "assessedIds": [
+   "qwen3-8-flash-next"
+  ]
+ },
+ {
+  "id": "baidu--unlimited-ocr",
+  "name": "Unlimited-OCR",
+  "org": "baidu",
+  "teamId": "baidu",
+  "category": "vision",
+  "released": "26-06-19",
+  "downloads": 3305535,
+  "likes": 4924,
+  "license": "mit",
+  "repo": "baidu/Unlimited-OCR",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/baidu/Unlimited-OCR"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "unlimited-ocr",
+  "assessedIds": [
+   "unlimited-ocr"
+  ]
+ },
+ {
+  "id": "microsoft--trellis-2",
+  "name": "TRELLIS.2",
+  "org": "microsoft",
+  "teamId": "microsoft",
+  "category": "three-d",
+  "released": "25-12-01",
+  "downloads": 2638184,
+  "likes": 1415,
+  "license": "mit",
+  "repo": "microsoft/TRELLIS.2-4B",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/microsoft/TRELLIS.2-4B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "trellis-2",
+  "assessedIds": [
+   "trellis-2"
+  ],
+  "arch": [
+   "Diffusion",
+   "VAE / 潜空间",
+   "Flow Matching"
+  ]
+ },
+ {
+  "id": "lightricks--ltx-2-5",
+  "name": "LTX-2.5",
+  "org": "Lightricks",
+  "teamId": "lightricks",
+  "category": "video-gen",
+  "released": "26-07-23",
+  "downloads": 2234788,
+  "likes": 9633,
+  "license": "other",
+  "repo": "Lightricks/LTX-2.5",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x",
+  "assessedId": "ltx-2-5",
+  "assessedIds": [
+   "ltx-2-5"
+  ]
+ },
+ {
+  "id": "deepseek--ocr",
+  "name": "DeepSeek-OCR",
+  "org": "deepseek-ai",
+  "teamId": "deepseek",
+  "category": "vision",
+  "released": "25-10-17",
+  "downloads": 2113756,
+  "likes": 3460,
+  "license": "mit",
+  "repo": "deepseek-ai/DeepSeek-OCR",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "deepseek-ocr",
+  "assessedIds": [
+   "deepseek-ocr"
+  ]
+ },
+ {
+  "id": "thinkingmachines--inkling",
+  "name": "Inkling",
+  "org": "thinkingmachines",
+  "teamId": "thinkingmachines",
+  "category": "vision",
+  "released": "26-07-14",
+  "downloads": 1905701,
+  "likes": 1830,
+  "license": "apache-2.0",
+  "repo": "thinkingmachines/Inkling",
+  "tags": [
+   "含 Inkling-Small（Apache-2.0）"
+  ],
+  "variants": 3,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/thinkingmachines/Inkling"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://www.apache.org/licenses/LICENSE-2.0",
+  "assessedId": "inkling",
+  "assessedIds": [
+   "inkling"
+  ]
+ },
+ {
+  "id": "deepseek--deepseek",
+  "name": "DeepSeek-V4.1-Flash",
+  "org": "deepseek-ai",
+  "teamId": "deepseek",
+  "category": "vision",
+  "released": "26-09-10",
+  "downloads": 1851983,
+  "likes": 4770,
+  "license": "mit",
+  "repo": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "deepseek",
+  "assessedIds": [
+   "deepseek"
+  ]
+ },
+ {
+  "id": "huggingface--smolvlm2-500m-video",
+  "name": "SmolVLM2-500M-Video",
+  "org": "HuggingFaceTB",
+  "teamId": "huggingface",
+  "category": "vision",
+  "released": "25-02-11",
+  "downloads": 1567311,
+  "likes": 200,
+  "license": "apache-2.0",
+  "repo": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "smolvlm2-500m-video",
+  "assessedIds": [
+   "smolvlm2-500m-video"
+  ]
+ },
+ {
+  "id": "datalab--chandra-ocr-2",
+  "name": "Chandra OCR 2",
+  "org": "datalab-to",
+  "teamId": "datalab",
+  "category": "vision",
+  "released": "26-03-16",
+  "downloads": 1405106,
+  "likes": 587,
+  "license": "openrail",
+  "repo": "datalab-to/chandra-ocr-2",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/datalab-to/chandra-ocr-2"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "LICENSE",
+  "assessedId": "chandra-ocr-2",
+  "assessedIds": [
+   "chandra-ocr-2"
+  ]
+ },
+ {
+  "id": "datalab--surya-ocr-2",
+  "name": "Surya OCR 2",
+  "org": "datalab-to",
+  "teamId": "datalab",
+  "category": "vision",
+  "released": "26-05-14",
+  "downloads": 1313172,
+  "likes": 142,
+  "license": "openrail",
+  "repo": "datalab-to/surya-ocr-2",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/datalab-to/surya-ocr-2"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "LICENSE",
+  "assessedId": "surya-ocr-2",
+  "assessedIds": [
+   "surya-ocr-2"
+  ]
+ },
+ {
+  "id": "google-deepmind--gemma-3",
+  "name": "gemma-3",
+  "org": "google",
+  "teamId": "google-deepmind",
+  "category": "vision",
+  "released": "25-02-20",
+  "downloads": 968123,
+  "likes": 1601,
+  "license": "gemma",
+  "repo": "google/gemma-3-4b-it",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/google/gemma-3-4b-it"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "gemma-3",
+  "assessedIds": [
+   "gemma-3"
+  ]
+ },
+ {
+  "id": "lightricks--ltx-2-3",
+  "name": "LTX-2.3",
+  "org": "Lightricks",
+  "teamId": "lightricks",
+  "category": "video-gen",
+  "released": "26-03-04",
+  "downloads": 854892,
+  "likes": 1996,
+  "license": "other",
+  "repo": "Lightricks/LTX-2.3",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Lightricks/LTX-2.3"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2",
+  "assessedId": "ltx-2-3",
+  "assessedIds": [
+   "ltx-2-3"
+  ]
+ },
+ {
+  "id": "bfl--flux-3-image-klein-comfy",
+  "name": "FLUX.3-klein",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "category": "image-gen",
+  "released": "26-10-13",
+  "downloads": 798943,
+  "likes": 1899,
+  "license": "other",
+  "repo": "black-forest-labs/flux-3-image-klein",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 3,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "LICENSE.md",
+  "assessedId": "flux-3-image-klein-comfy",
+  "assessedIds": [
+   "flux-3-image-klein-comfy"
+  ]
+ },
+ {
+  "id": "cagliostrolab--animagine-xl-4-0",
+  "name": "Animagine XL 4.0",
+  "org": "cagliostrolab",
+  "teamId": "cagliostrolab",
+  "category": "image-gen",
+  "released": "26-08-05",
+  "downloads": 0,
+  "likes": 122,
+  "license": "apache-2.0",
+  "repo": "sand-ai/MAGI-2-preview",
+  "tags": [
+   "114B MoE（每 token 激活 6B）",
+   "Apache-2.0 权重+代码",
+   "单流音视频同生",
+   "VBench 86.54%",
+   "10 秒硬约束"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/SandAI-org/MAGI-2-preview"
+   },
+   {
+    "label": "技术报告",
+    "url": "https://sand.ai/blog/magi-2-preview"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "animagine-xl-4-0",
+  "assessedIds": [
+   "animagine-xl-4-0"
+  ]
+ },
+ {
+  "id": "alibaba--z-image",
+  "name": "Z-Image",
+  "org": "Tongyi-MAI",
+  "teamId": "alibaba",
+  "category": "image-gen",
+  "released": "25-11-25",
+  "downloads": 741235,
+  "likes": 5522,
+  "license": "apache-2.0",
+  "repo": "Tongyi-MAI/Z-Image-Turbo",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "z-image",
+  "assessedIds": [
+   "z-image"
+  ]
+ },
+ {
+  "id": "bfl--flux-2-klein",
+  "name": "FLUX.2-klein",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "category": "image-gen",
+  "released": "26-01-14",
+  "downloads": 618538,
+  "likes": 187,
+  "license": "apache-2.0",
+  "repo": "black-forest-labs/FLUX.2-klein-base-4B",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 4,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "flux-2-klein",
+  "assessedIds": [
+   "flux-2-klein"
+  ]
+ },
+ {
+  "id": "meta-fair--vggt",
+  "name": "VGGT",
+  "org": "facebook",
+  "teamId": "meta-fair",
+  "category": "three-d",
+  "released": "25-03-11",
+  "downloads": 515230,
+  "likes": 151,
+  "license": "cc-by-nc-4.0",
+  "repo": "facebook/VGGT-1B",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/facebook/VGGT-1B"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/facebook/VGGT-1B-Commercial"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "vggt",
+  "assessedIds": [
+   "vggt"
+  ],
+  "arch": [
+   "前馈重建",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "alibaba--qwen-image-edit-2509",
+  "name": "Qwen-Image-Edit-2509",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "image-gen",
+  "released": "25-09-22",
+  "downloads": 504789,
+  "likes": 1264,
+  "license": "apache-2.0",
+  "repo": "Qwen/Qwen-Image-Edit-2509",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen-Image-Edit-2509"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedIds": [
+   "qwen-image-edit-2509"
+  ],
+  "assessedId": "qwen-image-edit-2509"
+ },
+ {
+  "id": "bfl--flux-2-dev",
+  "name": "FLUX.2-dev",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "category": "image-gen",
+  "released": "25-11-22",
+  "downloads": 337986,
+  "likes": 2462,
+  "license": "other",
+  "repo": "black-forest-labs/FLUX.2-dev",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.2-dev"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "flux-2-dev",
+  "assessedIds": [
+   "flux-2-dev"
+  ]
+ },
+ {
+  "id": "bfl--flux-1-kontext-dev",
+  "name": "FLUX.1-Kontext-dev",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "category": "image-gen",
+  "released": "25-05-28",
+  "downloads": 334417,
+  "likes": 2922,
+  "license": "other",
+  "repo": "black-forest-labs/FLUX.1-Kontext-dev",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "LICENSE.md",
+  "assessedId": "flux-1-kontext-dev",
+  "assessedIds": [
+   "flux-1-kontext-dev"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-1-t2v-1-3b-diffusers",
+  "name": "Wan 2.1 T2V",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-03-01",
+  "downloads": 326915,
+  "likes": 165,
+  "license": "apache-2.0",
+  "repo": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+  "tags": [
+   "含 4 个规格（尺寸/速度档/权重格式合并）"
+  ],
+  "variants": 3,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-14B-Diffusers"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-14B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "wan2-1-t2v-1-3b-diffusers",
+  "variantNames": [
+   "Wan2.1 T2V 1.3B",
+   "Wan2.1 T2V 14B（Diffusers）",
+   "Wan2.1 T2V 14B"
+  ],
+  "variantRepos": [
+   "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+   "Wan-AI/Wan2.1-T2V-14B-Diffusers",
+   "Wan-AI/Wan2.1-T2V-14B"
+  ],
+  "assessedIds": [
+   "wan2-1-t2v-1-3b-diffusers"
+  ]
+ },
+ {
+  "id": "alibaba--qwen-image",
+  "name": "Qwen-Image",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "image-gen",
+  "released": "25-08-02",
+  "downloads": 324902,
+  "likes": 2686,
+  "license": "apache-2.0",
+  "repo": "Qwen/Qwen-Image",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen-Image"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedIds": [
+   "qwen-image"
+  ],
+  "assessedId": "qwen-image"
+ },
+ {
+  "id": "lightricks--ltx-2",
+  "name": "LTX-2",
+  "org": "Lightricks",
+  "teamId": "lightricks",
+  "category": "video-gen",
+  "released": "26-01-03",
+  "downloads": 301501,
+  "likes": 1813,
+  "license": "other",
+  "repo": "Lightricks/LTX-2",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Lightricks/LTX-2"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2",
+  "assessedId": "ltx-2",
+  "assessedIds": [
+   "ltx-2"
+  ]
+ },
+ {
+  "id": "fastvideo--fasth3-4-step-preview-v1-vsa-datafree",
+  "name": "FastH3 4-step Preview（VSA / Data-Free）",
+  "org": "FastVideo",
+  "teamId": "fastvideo",
+  "category": "video-gen",
+  "released": "26-08-27",
+  "downloads": 293636,
+  "likes": 343,
+  "license": "other",
+  "repo": "FastVideo/FastVideo-FastH3-4-step-Preview-v1-VSA-DataFree",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/FastVideo/FastVideo-FastH3-4-step-Preview-v1-VSA-DataFree"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "LICENSE",
+  "assessedId": "fasth3-4-step-preview-v1-vsa-datafree",
+  "assessedIds": [
+   "fasth3-4-step-preview-v1-vsa-datafree"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-1-i2v-14b-480p",
+  "name": "Wan 2.1 I2V",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-02-25",
+  "downloads": 221624,
+  "likes": 241,
+  "license": "apache-2.0",
+  "repo": "Wan-AI/Wan2.1-I2V-14B-480P",
+  "tags": [
+   "图生视频",
+   "含 4 个规格（尺寸/速度档/权重格式合并）"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P-Diffusers"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "wan2-1-i2v-14b-480p",
+  "variantNames": [
+   "Wan2.1 I2V 14B 480P",
+   "Wan2.1 I2V 14B 720P"
+  ],
+  "variantRepos": [
+   "Wan-AI/Wan2.1-I2V-14B-480P",
+   "Wan-AI/Wan2.1-I2V-14B-720P-Diffusers"
+  ],
+  "assessedIds": [
+   "wan2-1-i2v-14b-480p"
+  ]
+ },
+ {
+  "id": "alibaba--qwen-image-edit-2511",
+  "name": "Qwen-Image-Edit-2511",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "image-gen",
+  "released": "25-12-17",
+  "downloads": 202688,
+  "likes": 1505,
+  "license": "apache-2.0",
+  "repo": "Qwen/Qwen-Image-Edit-2511",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedIds": [
+   "qwen-image-edit-2511"
+  ],
+  "assessedId": "qwen-image-edit-2511"
+ },
+ {
+  "id": "alibaba--qwen-image-2-1",
+  "name": "Qwen-Image-2.1",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "image-gen",
+  "released": "26-09-14",
+  "downloads": 200640,
+  "likes": 3485,
+  "license": "other",
+  "repo": "Qwen/Qwen-Image-2.1",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen-Image-2.1"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "qwen-image-2-1",
+  "licenseSource": "huggingface",
+  "licenseLink": "LICENSE",
+  "assessedIds": [
+   "qwen-image-2-1"
+  ]
+ },
+ {
+  "id": "openmoss--mova-360p",
+  "name": "MOVA-360p",
+  "org": "OpenMOSS-Team",
+  "teamId": "openmoss",
+  "category": "video-gen",
+  "released": "26-01-28",
+  "downloads": 186666,
+  "likes": 217,
+  "license": "apache-2.0",
+  "repo": "OpenMOSS-Team/MOVA-360p",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OpenMOSS-Team/MOVA-360p"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "mova-360p",
+  "assessedIds": [
+   "mova-360p"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-2-t2v-a14b-diffusers",
+  "name": "Wan 2.2 T2V",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-07-28",
+  "downloads": 180923,
+  "likes": 163,
+  "license": "apache-2.0",
+  "repo": "Wan-AI/Wan2.2-T2V-A14B-Diffusers",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B-Diffusers"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "wan2-2-t2v-a14b-diffusers",
+  "assessedIds": [
+   "wan2-2-t2v-a14b-diffusers"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hunyuan3d-2",
+  "name": "Hunyuan3D-2",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "three-d",
+  "released": "25-01-20",
+  "downloads": 180372,
+  "likes": 1862,
+  "license": "other",
+  "repo": "tencent/Hunyuan3D-2",
+  "tags": [
+   "图生 3D",
+   "含 3 个规格（尺寸/速度档/权重格式）"
+  ],
+  "variants": 3,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-2"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-2mini"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-2mv"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "hunyuan3d",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://huggingface.co/tencent/Hunyuan3D-2/blob/main/LICENSE.txt",
+  "variantNames": [
+   "Hunyuan3D-2",
+   "Hunyuan3D-2mini",
+   "Hunyuan3D-2mv"
+  ],
+  "variantRepos": [
+   "tencent/Hunyuan3D-2",
+   "tencent/Hunyuan3D-2mini",
+   "tencent/Hunyuan3D-2mv"
+  ],
+  "assessedIds": [
+   "hunyuan3d"
+  ]
+ },
+ {
+  "id": "bfl--flux-2-small-decoder",
+  "name": "FLUX.2-small-decoder",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "category": "image-gen",
+  "released": "26-04-06",
+  "downloads": 178591,
+  "likes": 187,
+  "license": "apache-2.0",
+  "repo": "black-forest-labs/FLUX.2-small-decoder",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.2-small-decoder"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "flux-2-small-decoder",
+  "assessedIds": [
+   "flux-2-small-decoder"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-2-ti2v-5b-diffusers",
+  "name": "Wan 2.2 I2V / TI2V",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-07-28",
+  "downloads": 172250,
+  "likes": 170,
+  "license": "apache-2.0",
+  "repo": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+  "tags": [
+   "图生视频",
+   "含 3 个规格（尺寸/速度档/权重格式合并）"
+  ],
+  "variants": 3,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B-Diffusers"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "wan2-2-ti2v-5b-diffusers",
+  "variantNames": [
+   "Wan2.2 TI2V 5B（Diffusers）",
+   "Wan2.2-I2V-A14B",
+   "Wan2.2 TI2V 5B"
+  ],
+  "variantRepos": [
+   "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+   "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+   "Wan-AI/Wan2.2-TI2V-5B"
+  ],
+  "assessedIds": [
+   "wan2-2-ti2v-5b-diffusers"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-1-vace",
+  "name": "Wan 2.1 VACE",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-05-13",
+  "downloads": 140600,
+  "likes": 522,
+  "license": "apache-2.0",
+  "repo": "Wan-AI/Wan2.1-VACE-14B",
+  "tags": [
+   "图生视频",
+   "含 3 个规格（尺寸/速度档/权重格式合并）"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-VACE-14B"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.1-VACE-1.3B-diffusers"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "wan2-1-vace",
+  "variantNames": [
+   "Wan2.1-VACE",
+   "Wan2.1 VACE 1.3B"
+  ],
+  "variantRepos": [
+   "Wan-AI/Wan2.1-VACE-14B",
+   "Wan-AI/Wan2.1-VACE-1.3B-diffusers"
+  ],
+  "assessedIds": [
+   "wan2-1-vace"
+  ]
+ },
+ {
+  "id": "alibaba--qwen-image-edit",
+  "name": "Qwen-Image-Edit",
+  "org": "Qwen",
+  "teamId": "alibaba",
+  "category": "image-gen",
+  "released": "25-08-17",
+  "downloads": 135387,
+  "likes": 2562,
+  "license": "apache-2.0",
+  "repo": "Qwen/Qwen-Image-Edit",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen-Image-Edit"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedIds": [
+   "qwen-image-edit"
+  ],
+  "assessedId": "qwen-image-edit"
+ },
+ {
+  "id": "fastvideo--fastwan2-2-ti2v-5b-fullattn-diffusers",
+  "name": "FastWan2.2 TI2V 5B（FullAttn）",
+  "org": "FastVideo",
+  "teamId": "fastvideo",
+  "category": "video-gen",
+  "released": "25-08-02",
+  "downloads": 104605,
+  "likes": 74,
+  "license": "apache-2.0",
+  "repo": "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "fastwan2-2-ti2v-5b-fullattn-diffusers",
+  "assessedIds": [
+   "fastwan2-2-ti2v-5b-fullattn-diffusers"
+  ]
+ },
+ {
+  "id": "jd--joyai-image-edit-diffusers",
+  "name": "JoyAI-Image-Edit",
+  "org": "jdopensource",
+  "teamId": "jd",
+  "category": "image-gen",
+  "released": "26-04-10",
+  "downloads": 91303,
+  "likes": 23,
+  "license": "apache-2.0",
+  "repo": "jdopensource/JoyAI-Image-Edit-Diffusers",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/jdopensource/JoyAI-Image-Edit-Diffusers"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "joyai-image-edit-diffusers",
+  "assessedIds": [
+   "joyai-image-edit-diffusers"
+  ]
+ },
+ {
+  "id": "bytedance--da3",
+  "name": "Depth Anything 3（DA3）",
+  "org": "depth-anything",
+  "teamId": "bytedance",
+  "category": "three-d",
+  "released": "25-11-13",
+  "downloads": 85098,
+  "likes": 45,
+  "license": "apache-2.0",
+  "repo": "depth-anything/DA3-BASE",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/depth-anything/DA3-BASE"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "depth-anything-3",
+  "assessedIds": [
+   "depth-anything-3"
+  ],
+  "arch": [
+   "前馈重建",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hunyuan3d-2-1",
+  "name": "Hunyuan3D-2.1",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "three-d",
+  "released": "25-06-13",
+  "downloads": 84076,
+  "likes": 1325,
+  "license": "other",
+  "repo": "tencent/Hunyuan3D-2.1",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-2.1"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE",
+  "assessedId": "hunyuan3d-2-1",
+  "assessedIds": [
+   "hunyuan3d-2-1"
+  ]
+ },
+ {
+  "id": "nvidia--cosmos3-super-image2video",
+  "name": "Cosmos3-Super-Image2Video",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "category": "video-gen",
+  "released": "26-05-21",
+  "downloads": 45598,
+  "likes": 165,
+  "license": "other",
+  "repo": "nvidia/Cosmos3-Super-Image2Video",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/Cosmos3-Super-Image2Video"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://openmdw.ai/license/1-1/",
+  "assessedId": "cosmos3-super-image2video",
+  "assessedIds": [
+   "cosmos3-super-image2video"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hunyuanimage-3-0",
+  "name": "HunyuanImage-3.0",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "image-gen",
+  "released": "25-09-25",
+  "downloads": 39410,
+  "likes": 1062,
+  "license": "other",
+  "repo": "tencent/HunyuanImage-3.0-Instruct",
+  "tags": [
+   "图像编辑"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HunyuanImage-3.0-Instruct"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "hunyuanimage-3-0",
+  "assessedIds": [
+   "hunyuanimage-3-0"
+  ]
+ },
+ {
+  "id": "meta-fair--map-anything",
+  "name": "MapAnything",
+  "org": "facebook",
+  "teamId": "meta-fair",
+  "category": "three-d",
+  "released": "25-09-08",
+  "downloads": 36619,
+  "likes": 108,
+  "license": "cc-by-nc-4.0",
+  "repo": "facebook/map-anything",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 3,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/facebook/map-anything"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/facebook/map-anything-apache"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "map-anything",
+  "assessedIds": [
+   "map-anything"
+  ],
+  "arch": [
+   "前馈重建",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-2-s2v",
+  "name": "Wan 2.2 S2V",
+  "org": "Wan-AI",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-08-25",
+  "downloads": 35168,
+  "likes": 495,
+  "license": "apache-2.0",
+  "repo": "Wan-AI/Wan2.2-S2V-14B",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-S2V-14B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "wan2-2-s2v",
+  "assessedIds": [
+   "wan2-2-s2v"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-2-vace-fun",
+  "name": "Wan 2.2 VACE-Fun",
+  "org": "alibaba-pai",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-09-10",
+  "downloads": 27989,
+  "likes": 130,
+  "license": "apache-2.0",
+  "repo": "alibaba-pai/Wan2.2-VACE-Fun-A14B",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "wan2-2-vace-fun",
+  "assessedIds": [
+   "wan2-2-vace-fun"
+  ]
+ },
+ {
+  "id": "stability--stable-virtual-camera",
+  "name": "Stable Virtual Camera",
+  "org": "stabilityai",
+  "teamId": "stability",
+  "category": "video-gen",
+  "released": "25-02-19",
+  "downloads": 19058,
+  "likes": 243,
+  "license": "other",
+  "repo": "stabilityai/stable-virtual-camera",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/stabilityai/stable-virtual-camera"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://huggingface.co/stabilityai/stable-virtual-camera/blob/main/LICENSE",
+  "assessedId": "stable-virtual-camera",
+  "assessedIds": [
+   "stable-virtual-camera"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-2-fun-5b-control",
+  "name": "Wan 2.2 Fun",
+  "org": "alibaba-pai",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-08-19",
+  "downloads": 17964,
+  "likes": 18,
+  "license": "apache-2.0",
+  "repo": "alibaba-pai/Wan2.2-Fun-5B-Control",
+  "tags": [
+   "图生视频",
+   "含 2 个规格（尺寸/速度档/权重格式合并）"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-Control"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/alibaba-pai/Wan2.2-Fun-A14B-Control"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "wan2-2-fun-5b-control",
+  "variantNames": [
+   "Wan2.2-Fun-5B-Control",
+   "Wan2.2-Fun-A14B-Control"
+  ],
+  "variantRepos": [
+   "alibaba-pai/Wan2.2-Fun-5B-Control",
+   "alibaba-pai/Wan2.2-Fun-A14B-Control"
+  ],
+  "assessedIds": [
+   "wan2-2-fun-5b-control"
+  ]
+ },
+ {
+  "id": "nvidia--omni-dreams-models",
+  "name": "Omni-Dreams",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "category": "video-gen",
+  "released": "26-04-21",
+  "downloads": 16712,
+  "likes": 50,
+  "license": "other",
+  "repo": "nvidia/omni-dreams-models",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/omni-dreams-models"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+  "assessedId": "omni-dreams-models",
+  "assessedIds": [
+   "omni-dreams-models"
+  ]
+ },
+ {
+  "id": "nvidia--cosmos-predict2-2b-video2world",
+  "name": "Cosmos-Predict2-2B-Video2World",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "category": "video-gen",
+  "released": "25-04-25",
+  "downloads": 16135,
+  "likes": 110,
+  "license": "other",
+  "repo": "nvidia/Cosmos-Predict2-2B-Video2World",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/Cosmos-Predict2-2B-Video2World"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license",
+  "assessedId": "cosmos-predict2-2b-video2world",
+  "assessedIds": [
+   "cosmos-predict2-2b-video2world"
+  ]
+ },
+ {
+  "id": "mcg-nju--steadydancer",
+  "name": "SteadyDancer",
+  "org": "MCG-NJU",
+  "teamId": "mcg-nju",
+  "category": "video-gen",
+  "released": "25-11-24",
+  "downloads": 15993,
+  "likes": 69,
+  "license": "apache-2.0",
+  "repo": "MCG-NJU/SteadyDancer-14B",
+  "tags": [
+   "图生视频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/MCG-NJU/SteadyDancer-14B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "steadydancer",
+  "assessedIds": [
+   "steadydancer"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-1-fun-v1-1-1-3b-inp",
+  "name": "Wan 2.1 Fun",
+  "org": "alibaba-pai",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-04-24",
+  "downloads": 14863,
+  "likes": 12,
+  "license": "apache-2.0",
+  "repo": "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+  "tags": [
+   "含 3 个规格（尺寸/速度档/权重格式合并）"
+  ],
+  "variants": 3,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-14B-InP"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-14B-Control"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "wan2-1-fun-v1-1-1-3b-inp",
+  "variantNames": [
+   "Wan2.1-Fun-V1.1-1.3B-InP",
+   "Wan2.1-Fun-V1.1-14B-InP",
+   "Wan2.1-Fun-V1.1-14B-Control"
+  ],
+  "variantRepos": [
+   "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP",
+   "alibaba-pai/Wan2.1-Fun-V1.1-14B-InP",
+   "alibaba-pai/Wan2.1-Fun-V1.1-14B-Control"
+  ],
+  "assessedIds": [
+   "wan2-1-fun-v1-1-1-3b-inp"
+  ]
+ },
+ {
+  "id": "microsoft--trellis-text-xlarge",
+  "name": "TRELLIS-text-xlarge",
+  "org": "microsoft",
+  "teamId": "microsoft",
+  "category": "three-d",
+  "released": "25-03-24",
+  "downloads": 12802,
+  "likes": 88,
+  "license": "mit",
+  "repo": "microsoft/TRELLIS-text-xlarge",
+  "tags": [
+   "文生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/microsoft/TRELLIS-text-xlarge"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "trellis-text-xlarge",
+  "assessedIds": [
+   "trellis-text-xlarge"
+  ]
+ },
+ {
+  "id": "lightricks--ltx-video-0-9-5",
+  "name": "LTX-Video-0.9.5",
+  "org": "Lightricks",
+  "teamId": "lightricks",
+  "category": "video-gen",
+  "released": "25-03-16",
+  "downloads": 10194,
+  "likes": 36,
+  "license": "other",
+  "repo": "Lightricks/LTX-Video-0.9.5",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Lightricks/LTX-Video-0.9.5"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "ltx-video-0-9-5",
+  "assessedIds": [
+   "ltx-video-0-9-5"
+  ]
+ },
+ {
+  "id": "microsoft--trellis",
+  "name": "TRELLIS-text-large",
+  "org": "microsoft",
+  "teamId": "microsoft",
+  "category": "three-d",
+  "released": "25-03-24",
+  "downloads": 9260,
+  "likes": 22,
+  "license": "mit",
+  "repo": "microsoft/TRELLIS-text-large",
+  "tags": [
+   "文生 3D"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/microsoft/TRELLIS-text-large"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "trellis",
+  "assessedIds": [
+   "trellis"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hunyuanworld-1",
+  "name": "HunyuanWorld-1",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "three-d",
+  "released": "25-07-21",
+  "downloads": 6266,
+  "likes": 606,
+  "license": "other",
+  "repo": "tencent/HunyuanWorld-1",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HunyuanWorld-1"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0/blob/main/LICENSE",
+  "assessedId": "hunyuanworld-1",
+  "assessedIds": [
+   "hunyuanworld-1"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hunyuan3d-omni",
+  "name": "Hunyuan3D-Omni",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "three-d",
+  "released": "25-09-23",
+  "downloads": 5683,
+  "likes": 204,
+  "license": "other",
+  "repo": "tencent/Hunyuan3D-Omni",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hunyuan3D-Omni"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://github.com/Tencent-Hunyuan/Hunyuan3D-Omni/blob/main/LICENSE",
+  "assessedId": "hunyuan3d-omni",
+  "assessedIds": [
+   "hunyuan3d-omni"
+  ]
+ },
+ {
+  "id": "opengvlab--videochat-flash-qwen2-7b-res448",
+  "name": "VideoChat-Flash（Qwen2-7B）",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "category": "vision",
+  "released": "25-01-11",
+  "downloads": 5195,
+  "likes": 13,
+  "license": "apache-2.0",
+  "repo": "OpenGVLab/VideoChat-Flash-Qwen2-7B_res448",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OpenGVLab/VideoChat-Flash-Qwen2-7B_res448"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "videochat-flash-qwen2-7b-res448",
+  "assessedIds": [
+   "videochat-flash-qwen2-7b-res448"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hy-world-2-0",
+  "name": "HY-World-2.0",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "realtime",
+  "released": "26-04-10",
+  "downloads": 3211,
+  "likes": 720,
+  "license": "other",
+  "repo": "tencent/HY-World-2.0",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HY-World-2.0"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/License.txt",
+  "assessedId": "hy-world-2-0",
+  "assessedIds": [
+   "hy-world-2-0"
+  ]
+ },
+ {
+  "id": "apple--sharp",
+  "name": "Sharp",
+  "org": "apple",
+  "teamId": "apple",
+  "category": "three-d",
+  "released": "25-12-12",
+  "downloads": 3073,
+  "likes": 413,
+  "license": "apple-amlr",
+  "repo": "apple/Sharp",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/apple/Sharp"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "sharp",
+  "assessedIds": [
+   "sharp"
+  ]
+ },
+ {
+  "id": "mcg-nju--videochat3",
+  "name": "VideoChat3",
+  "org": "MCG-NJU",
+  "teamId": "mcg-nju",
+  "category": "vision",
+  "released": "26-07-05",
+  "downloads": 2617,
+  "likes": 31,
+  "license": "apache-2.0",
+  "repo": "MCG-NJU/VideoChat3-4B",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/MCG-NJU/VideoChat3-4B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "videochat3",
+  "assessedIds": [
+   "videochat3"
+  ]
+ },
+ {
+  "id": "nvidia--lyra-2-0",
+  "name": "Lyra-2.0",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "category": "realtime",
+  "released": "26-04-06",
+  "downloads": 2417,
+  "likes": 370,
+  "license": null,
+  "repo": "nvidia/Lyra-2.0",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/Lyra-2.0"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "lyra-2-0",
+  "assessedIds": [
+   "lyra-2-0"
+  ]
+ },
+ {
+  "id": "mcg-nju--timelens2",
+  "name": "TimeLens2",
+  "org": "MCG-NJU",
+  "teamId": "mcg-nju",
+  "category": "vision",
+  "released": "26-07-12",
+  "downloads": 1729,
+  "likes": 14,
+  "license": "apache-2.0",
+  "repo": "MCG-NJU/TimeLens2-4B",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 3,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/MCG-NJU/TimeLens2-4B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "timelens2",
+  "assessedIds": [
+   "timelens2"
+  ]
+ },
+ {
+  "id": "opengvlab--internvideo2-5",
+  "name": "InternVideo2.5",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "category": "vision",
+  "released": "25-01-22",
+  "downloads": 1661,
+  "likes": 93,
+  "license": "apache-2.0",
+  "repo": "OpenGVLab/InternVideo2_5_Chat_8B",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OpenGVLab/InternVideo2_5_Chat_8B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "internvideo2-5",
+  "assessedIds": [
+   "internvideo2-5"
+  ]
+ },
+ {
+  "id": "nvidia--nemotron-labs-diffusion-vlm",
+  "name": "Nemotron-Labs-Diffusion-VLM",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "category": "vision",
+  "released": "26-05-08",
+  "downloads": 1274,
+  "likes": 38,
+  "license": "other",
+  "repo": "nvidia/Nemotron-Labs-Diffusion-VLM-8B",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Diffusion-VLM-8B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "nemotron-labs-diffusion-vlm",
+  "assessedIds": [
+   "nemotron-labs-diffusion-vlm"
+  ]
+ },
+ {
+  "id": "openmoss--moss-vl-realtime",
+  "name": "MOSS-VL-Realtime",
+  "org": "OpenMOSS-Team",
+  "teamId": "openmoss",
+  "category": "vision",
+  "released": "26-07-14",
+  "downloads": 1215,
+  "likes": 114,
+  "license": "apache-2.0",
+  "repo": "OpenMOSS-Team/MOSS-VL-Realtime",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VL-Realtime"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "moss-vl-realtime",
+  "assessedIds": [
+   "moss-vl-realtime"
+  ]
+ },
+ {
+  "id": "jd--joyai-vl-interaction",
+  "name": "JoyAI-VL-Interaction",
+  "org": "jdopensource",
+  "teamId": "jd",
+  "category": "vision",
+  "released": "26-07-21",
+  "downloads": 929,
+  "likes": 23,
+  "license": "apache-2.0",
+  "repo": "jdopensource/JoyAI-VL-Interaction",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/jdopensource/JoyAI-VL-Interaction"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "joyai-vl-interaction",
+  "assessedIds": [
+   "joyai-vl-interaction"
+  ]
+ },
+ {
+  "id": "nvidia--vgg-ttt",
+  "name": "VGG-TTT",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "category": "three-d",
+  "released": "25-12-10",
+  "downloads": 915,
+  "likes": 31,
+  "license": "other",
+  "repo": "nvidia/vgg-ttt",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/vgg-ttt"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://github.com/nv-dvl/vgg-ttt/blob/main/LICENSE.txt",
+  "assessedId": "vgg-ttt",
+  "assessedIds": [
+   "vgg-ttt"
+  ]
+ },
+ {
+  "id": "nvidia--asset-harvester",
+  "name": "Asset Harvester",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "category": "three-d",
+  "released": "26-03-03",
+  "downloads": 766,
+  "likes": 51,
+  "license": "other",
+  "repo": "nvidia/asset-harvester",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/asset-harvester"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license",
+  "assessedId": "asset-harvester",
+  "assessedIds": [
+   "asset-harvester"
+  ]
+ },
+ {
+  "id": "kunlun--skycaptioner",
+  "name": "SkyCaptioner",
+  "org": "Skywork",
+  "teamId": "kunlun",
+  "category": "vision",
+  "released": "25-04-18",
+  "downloads": 746,
+  "likes": 51,
+  "license": "apache-2.0",
+  "repo": "Skywork/SkyCaptioner-V1",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Skywork/SkyCaptioner-V1"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "skycaptioner",
+  "assessedIds": [
+   "skycaptioner"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hy-embodied-vlm-1-0",
+  "name": "Hy-Embodied-VLM-1.0",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "vision",
+  "released": "26-07-14",
+  "downloads": 729,
+  "likes": 26,
+  "license": "apache-2.0",
+  "repo": "tencent/Hy-Embodied-VLM-1.0",
+  "tags": [],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hy-Embodied-VLM-1.0"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "hy-embodied-vlm-1-0",
+  "assessedIds": [
+   "hy-embodied-vlm-1-0"
+  ]
+ },
+ {
+  "id": "allenai--sage-mm-qwen2-5-vl",
+  "name": "SAGE-MM-Qwen2.5-VL",
+  "org": "allenai",
+  "teamId": "allenai",
+  "category": "vision",
+  "released": "25-11-23",
+  "downloads": 637,
+  "likes": 3,
+  "license": "apache-2.0",
+  "repo": "allenai/SAGE-MM-Qwen2.5-VL-7B-SFT",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/allenai/SAGE-MM-Qwen2.5-VL-7B-SFT"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "sage-mm-qwen2-5-vl",
+  "assessedIds": [
+   "sage-mm-qwen2-5-vl"
+  ]
+ },
+ {
+  "id": "allenai--sage-mm-molmo2",
+  "name": "SAGE-MM-Molmo2",
+  "org": "allenai",
+  "teamId": "allenai",
+  "category": "vision",
+  "released": "25-11-26",
+  "downloads": 612,
+  "likes": 5,
+  "license": "apache-2.0",
+  "repo": "allenai/SAGE-MM-Molmo2-8B-SFT",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/allenai/SAGE-MM-Molmo2-8B-SFT"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "sage-mm-molmo2",
+  "assessedIds": [
+   "sage-mm-molmo2"
+  ]
+ },
+ {
+  "id": "allenai--sage-mm-qwen3-vl",
+  "name": "SAGE-MM-Qwen3-VL",
+  "org": "allenai",
+  "teamId": "allenai",
+  "category": "vision",
+  "released": "25-11-23",
+  "downloads": 594,
+  "likes": 6,
+  "license": "apache-2.0",
+  "repo": "allenai/SAGE-MM-Qwen3-VL-4B-SFT_RL",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/allenai/SAGE-MM-Qwen3-VL-4B-SFT_RL"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "sage-mm-qwen3-vl",
+  "assessedIds": [
+   "sage-mm-qwen3-vl"
+  ]
+ },
+ {
+  "id": "opengvlab--videochat-r1-7b-caption",
+  "name": "VideoChat-R1（7B，Caption）",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "category": "vision",
+  "released": "25-04-22",
+  "downloads": 557,
+  "likes": 6,
+  "license": "apache-2.0",
+  "repo": "OpenGVLab/VideoChat-R1_7B_caption",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OpenGVLab/VideoChat-R1_7B_caption"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "videochat-r1-7b-caption",
+  "assessedIds": [
+   "videochat-r1-7b-caption"
+  ]
+ },
+ {
+  "id": "nvidia--nemotron-labs-audio-visual-flamingo",
+  "name": "Nemotron Audio-Visual Flamingo",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "category": "vision",
+  "released": "26-04-15",
+  "downloads": 547,
+  "likes": 19,
+  "license": "other",
+  "repo": "nvidia/nemotron-labs-audio-visual-flamingo-hf",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/nemotron-labs-audio-visual-flamingo-hf"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "nemotron-labs-audio-visual-flamingo",
+  "assessedIds": [
+   "nemotron-labs-audio-visual-flamingo"
+  ]
+ },
+ {
+  "id": "nvidia--dvlt",
+  "name": "DVLT",
+  "org": "nvidia",
+  "teamId": "nvidia",
+  "category": "three-d",
+  "released": "26-05-29",
+  "downloads": 546,
+  "likes": 57,
+  "license": "other",
+  "repo": "nvidia/dvlt",
+  "tags": [
+   "图生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia/dvlt"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://huggingface.co/nvidia/dvlt/blob/main/LICENSE.txt",
+  "assessedId": "dvlt",
+  "assessedIds": [
+   "dvlt"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hy-motion-1-0",
+  "name": "HY-Motion-1.0",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "three-d",
+  "released": "25-12-29",
+  "downloads": 530,
+  "likes": 446,
+  "license": "other",
+  "repo": "tencent/HY-Motion-1.0",
+  "tags": [
+   "文生 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HY-Motion-1.0"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "licenseLink": "https://huggingface.co/tencent/HY-Motion-1.0/blob/main/LICENSE.txt",
+  "assessedId": "hy-motion-1-0",
+  "assessedIds": [
+   "hy-motion-1-0"
+  ]
+ },
+ {
+  "id": "openmoss--moss-vl-instruct-0708",
+  "name": "MOSS-VL Instruct",
+  "org": "OpenMOSS-Team",
+  "teamId": "openmoss",
+  "category": "vision",
+  "released": "26-07-13",
+  "downloads": 519,
+  "likes": 34,
+  "license": "apache-2.0",
+  "repo": "OpenMOSS-Team/MOSS-VL-Instruct-0708",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OpenMOSS-Team/MOSS-VL-Instruct-0708"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "moss-vl-instruct-0708",
+  "assessedIds": [
+   "moss-vl-instruct-0708"
+  ]
+ },
+ {
+  "id": "mcg-nju--onestreamer",
+  "name": "OneStreamer",
+  "org": "MCG-NJU",
+  "teamId": "mcg-nju",
+  "category": "vision",
+  "released": "26-09-28",
+  "downloads": 510,
+  "likes": 13,
+  "license": "apache-2.0",
+  "repo": "MCG-NJU/OneStreamer-4B",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/MCG-NJU/OneStreamer-4B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "onestreamer",
+  "assessedIds": [
+   "onestreamer"
+  ]
+ },
+ {
+  "id": "allenai--molmopoint-vid",
+  "name": "MolmoPoint-Vid",
+  "org": "allenai",
+  "teamId": "allenai",
+  "category": "vision",
+  "released": "26-03-17",
+  "downloads": 443,
+  "likes": 13,
+  "license": "apache-2.0",
+  "repo": "allenai/MolmoPoint-Vid-4B",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/allenai/MolmoPoint-Vid-4B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "molmopoint-vid",
+  "assessedIds": [
+   "molmopoint-vid"
+  ]
+ },
+ {
+  "id": "opengvlab--videochat-flash-qwen2-5-2b-res448",
+  "name": "VideoChat-Flash（Qwen2.5-2B）",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "category": "vision",
+  "released": "25-01-11",
+  "downloads": 291,
+  "likes": 27,
+  "license": "apache-2.0",
+  "repo": "OpenGVLab/VideoChat-Flash-Qwen2_5-2B_res448",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OpenGVLab/VideoChat-Flash-Qwen2_5-2B_res448"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "videochat-flash-qwen2-5-2b-res448",
+  "assessedIds": [
+   "videochat-flash-qwen2-5-2b-res448"
+  ]
+ },
+ {
+  "id": "allenai--molmo2-videopoint",
+  "name": "Molmo2-VideoPoint",
+  "org": "allenai",
+  "teamId": "allenai",
+  "category": "vision",
+  "released": "25-12-16",
+  "downloads": 255,
+  "likes": 22,
+  "license": "apache-2.0",
+  "repo": "allenai/Molmo2-VideoPoint-4B",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/allenai/Molmo2-VideoPoint-4B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "molmo2-videopoint",
+  "assessedIds": [
+   "molmo2-videopoint"
+  ]
+ },
+ {
+  "id": "opengvlab--videochat-r1-5",
+  "name": "VideoChat-R1.5",
+  "org": "OpenGVLab",
+  "teamId": "opengvlab",
+  "category": "vision",
+  "released": "25-09-24",
+  "downloads": 196,
+  "likes": 11,
+  "license": "apache-2.0",
+  "repo": "OpenGVLab/VideoChat-R1_5-7B",
+  "tags": [
+   "视频理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OpenGVLab/VideoChat-R1_5-7B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "licenseSource": "huggingface",
+  "assessedId": "videochat-r1-5",
+  "assessedIds": [
+   "videochat-r1-5"
+  ]
+ },
+ {
+  "id": "nvidia--cosmos3-h-dreams",
+  "name": "Cosmos3-H-Dreams",
+  "org": "NVIDIA",
+  "teamId": "nvidia",
+  "category": "realtime",
+  "released": "26-10-20",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "动作条件",
+   "手术仿真",
+   "Cosmos3 系列权重开放，H-Dreams 检查点未检索到"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "官方页",
+    "url": "https://huggingface.co/blog/nvidia/cosmos3-h-dreams"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "cosmos3-dreams",
+  "assessedIds": [
+   "cosmos3-dreams"
+  ],
+  "arch": [
+   "DiT",
+   "VAE / 潜空间",
+   "蒸馏",
+   "KV Cache",
+   "因果生成"
+  ]
+ },
+ {
+  "id": "bfl--flux-3-video",
+  "name": "FLUX 3 Video",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "category": "video-gen",
+  "released": "26-08-04",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "black-forest-labs/flux-3-video",
+  "pricePerSecond": 0.17,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/black-forest-labs/flux-3-video"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "flux-3-max",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "flux-3-max"
+  ]
+ },
+ {
+  "id": "bfl--flux-video-edit",
+  "name": "FLUX Video Edit",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "category": "video-gen",
+  "released": "26-09-11",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "black-forest-labs/flux-video-edit",
+  "pricePerSecond": 0.03,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/black-forest-labs/flux-video-edit"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "flux-video-edit",
+  "assessedIds": [
+   "flux-video-edit"
+  ]
+ },
+ {
+  "id": "bfl--flux-video-upscale",
+  "name": "FLUX Video Upscale",
+  "org": "black-forest-labs",
+  "teamId": "bfl",
+  "category": "video-gen",
+  "released": "26-08-20",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "black-forest-labs/flux-video-upscale",
+  "pricePerSecond": null,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/black-forest-labs/flux-video-upscale"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "flux-video-upscale",
+  "assessedIds": [
+   "flux-video-upscale"
+  ]
+ },
+ {
+  "id": "google-deepmind--genie-4",
+  "name": "Genie 4",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "category": "realtime",
+  "released": "26-10-27",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "研究预览",
+   "原生音频"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "官方页",
+    "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "genie-4",
+  "assessedIds": [
+   "genie-4"
+  ],
+  "arch": [
+   "自回归",
+   "因果生成",
+   "世界模型"
+  ]
+ },
+ {
+  "id": "xai--grok-imagine-video",
+  "name": "Grok Imagine Video",
+  "org": "x-ai",
+  "teamId": "xai",
+  "category": "video-gen",
+  "released": "26-08-05",
+  "downloads": 0,
+  "likes": 122,
+  "license": "apache-2.0",
+  "repo": "sand-ai/MAGI-2-preview",
+  "tags": [
+   "114B MoE（每 token 激活 6B）",
+   "Apache-2.0 权重+代码",
+   "单流音视频同生",
+   "VBench 86.54%",
+   "10 秒硬约束"
+  ],
+  "variants": 1,
+  "api": "x-ai/grok-imagine-video",
+  "pricePerSecond": 0.07,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/SandAI-org/MAGI-2-preview"
+   },
+   {
+    "label": "技术报告",
+    "url": "https://sand.ai/blog/magi-2-preview"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "grok-imagine-video",
+  "assessedIds": [
+   "grok-imagine-video"
+  ]
+ },
+ {
+  "id": "xai--grok-imagine-video-1-5",
+  "name": "Grok Imagine Video 1.5",
+  "org": "x-ai",
+  "teamId": "xai",
+  "category": "video-gen",
+  "released": "26-08-05",
+  "downloads": 0,
+  "likes": 122,
+  "license": "apache-2.0",
+  "repo": "sand-ai/MAGI-2-preview",
+  "tags": [
+   "114B MoE（每 token 激活 6B）",
+   "Apache-2.0 权重+代码",
+   "单流音视频同生",
+   "VBench 86.54%",
+   "10 秒硬约束"
+  ],
+  "variants": 1,
+  "api": "x-ai/grok-imagine-video-1.5",
+  "pricePerSecond": 0.14,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/SandAI-org/MAGI-2-preview"
+   },
+   {
+    "label": "技术报告",
+    "url": "https://sand.ai/blog/magi-2-preview"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "grok-imagine-video-1-5",
+  "assessedIds": [
+   "grok-imagine-video-1-5"
+  ]
+ },
+ {
+  "id": "xai--grok-imagine-video-1-5-lite",
+  "name": "Grok Imagine Video 1.5 Lite",
+  "org": "x-ai",
+  "teamId": "xai",
+  "category": "video-gen",
+  "released": "26-08-05",
+  "downloads": 0,
+  "likes": 122,
+  "license": "apache-2.0",
+  "repo": "sand-ai/MAGI-2-preview",
+  "tags": [
+   "114B MoE（每 token 激活 6B）",
+   "Apache-2.0 权重+代码",
+   "单流音视频同生",
+   "VBench 86.54%",
+   "10 秒硬约束"
+  ],
+  "variants": 1,
+  "api": "x-ai/grok-imagine-video-1.5-lite",
+  "pricePerSecond": 0.03,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/SandAI-org/MAGI-2-preview"
+   },
+   {
+    "label": "技术报告",
+    "url": "https://sand.ai/blog/magi-2-preview"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "grok-imagine-video-1-5-lite",
+  "assessedIds": [
+   "grok-imagine-video-1-5-lite"
+  ]
+ },
+ {
+  "id": "minimax--hailuo-2-3",
+  "name": "Hailuo 2.3",
+  "org": "minimax",
+  "teamId": "minimax",
+  "category": "video-gen",
+  "released": "26-04-21",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "minimax/hailuo-2.3",
+  "pricePerSecond": 0.0817,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/minimax/hailuo-2.3"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "hailuo-2-3",
+  "assessedIds": [
+   "hailuo-2-3"
+  ]
+ },
+ {
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "variants": 2,
+  "fetched": "2026-10-28",
+  "id": "minimax--h3",
+  "name": "H3",
+  "org": "MiniMax",
+  "teamId": "minimax",
+  "category": "video-gen",
+  "released": "26-07",
+  "tags": [
+   "开源视频底座",
+   "2K",
+   "视频生成 API"
+  ],
+  "sources": [
+   {
+    "label": "官网",
+    "url": "https://www.hailuoai.com/"
+   }
+  ],
+  "api": "minimax/hailuo-3",
+  "pricePerSecond": 0.13,
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "assessedId": "minimax-h3",
+  "assessedIds": [
+   "minimax-h3"
+  ]
+ },
+ {
+  "id": "minimax--hailuo-h3-max",
+  "name": "H3 Max",
+  "org": "minimax",
+  "teamId": "minimax",
+  "category": "video-gen",
+  "released": "26-09-02",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "minimax/hailuo-3-max",
+  "pricePerSecond": 0.08,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/minimax/hailuo-3-max"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "hailuo-h3-max",
+  "assessedIds": [
+   "hailuo-h3-max"
+  ]
+ },
+ {
+  "id": "alibaba--happyoyster-1-0-adventure",
+  "name": "HappyOyster 1.0 Adventure",
+  "org": "阿里",
+  "teamId": "alibaba",
+  "category": "realtime",
+  "released": "26",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "StreamEval 世界生成 画质 58.34",
+   "指令跟随仅 5.56"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "StreamEval",
+    "url": "https://streameval.ai"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "happyoyster-1",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "happyoyster-1"
+  ],
+  "arch": [
+   "Diffusion",
+   "因果生成"
+  ]
+ },
+ {
+  "id": "heygen--heygen-avatar-iv",
+  "name": "HeyGen Avatar IV",
+  "org": "heygen",
+  "teamId": "heygen",
+  "category": "video-gen",
+  "released": "26-08-25",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "heygen/avatar-iv",
+  "pricePerSecond": 0.05,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/heygen/avatar-iv"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "heygen-avatar-iv",
+  "assessedIds": [
+   "heygen-avatar-iv"
+  ]
+ },
+ {
+  "id": "heygen--heygen-video",
+  "name": "HeyGen Video",
+  "org": "heygen",
+  "teamId": "heygen",
+  "category": "video-gen",
+  "released": "26-10-01",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "heygen/heygen-video-1",
+  "pricePerSecond": 0.02,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/heygen/heygen-video-1"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "heygen-1",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "heygen-1"
+  ]
+ },
+ {
+  "id": "hi3d--hi3d-v1-0",
+  "name": "Hi3D V1.0",
+  "org": "Hi3D",
+  "teamId": "hi3d",
+  "category": "three-d",
+  "released": "26-10-16",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "https://huggingface.co/hi3d-official/Hi3Dv1.0",
+  "tags": [
+   "开源",
+   "1536³",
+   "切片成功率 90%"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/hi3d-official/Hi3Dv1.0"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "hi3d-1",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "hi3d-1"
+  ],
+  "arch": [
+   "Diffusion",
+   "VAE / 潜空间"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hy-nomas",
+  "name": "Hy-Nomas",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "category": "realtime",
+  "released": "26-10-21",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "https://huggingface.co/tencent/Hy-Nomas",
+  "tags": [
+   "Apache-2.0",
+   "分段自回归"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Hy-Nomas"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "hy-nomas",
+  "assessedIds": [
+   "hy-nomas"
+  ],
+  "arch": [
+   "自回归",
+   "DiT",
+   "VAE / 潜空间",
+   "KV Cache",
+   "蒸馏"
+  ]
+ },
+ {
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "variants": 1,
+  "fetched": "2026-10-28",
+  "id": "kuaishou--kling-4-0",
+  "name": "Kling 4.0",
+  "org": "快手可灵",
+  "teamId": "kuaishou",
+  "category": "video-gen",
+  "released": "26-10-15",
+  "tags": [
+   "30s 原生",
+   "10 关键帧",
+   "15 项参考",
+   "API 未上线"
+  ],
+  "sources": [
+   {
+    "label": "官网",
+    "url": "https://klingai.com/"
+   }
+  ],
+  "assessedId": "kling-4",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "kling-4"
+  ],
+  "arch": [
+   "Diffusion"
+  ]
+ },
+ {
+  "id": "kuaishou--kling-video-o1",
+  "name": "Kling Video O1",
+  "org": "kwaivgi",
+  "teamId": "kuaishou",
+  "category": "video-gen",
+  "released": "26-04-21",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "kwaivgi/kling-video-o1",
+  "pricePerSecond": 0.112,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/kwaivgi/kling-video-o1"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "kling-video-o1",
+  "assessedIds": [
+   "kling-video-o1"
+  ]
+ },
+ {
+  "id": "kuaishou--kling-video-v3-0-pro",
+  "name": "Kling Video v3.0 Pro",
+  "org": "kwaivgi",
+  "teamId": "kuaishou",
+  "category": "video-gen",
+  "released": "26-04-30",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API",
+   "发布日期口径冲突：catalog 记 26-04-30，AA 记 26-02-04"
+  ],
+  "variants": 1,
+  "api": "kwaivgi/kling-v3.0-pro",
+  "pricePerSecond": 0.112,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/kwaivgi/kling-v3.0-pro"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "kling-video-v3-0-pro",
+  "assessedIds": [
+   "kling-video-v3-0-pro"
+  ]
+ },
+ {
+  "id": "kuaishou--kling-video-v3-0-standard",
+  "name": "Kling Video v3.0 Standard",
+  "org": "kwaivgi",
+  "teamId": "kuaishou",
+  "category": "video-gen",
+  "released": "26-04-30",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "kwaivgi/kling-v3.0-std",
+  "pricePerSecond": 0.084,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/kwaivgi/kling-v3.0-std"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "kling-video-v3-0-standard",
+  "assessedIds": [
+   "kling-video-v3-0-standard"
+  ]
+ },
+ {
+  "id": "krea--krea-3",
+  "name": "Krea 3",
+  "org": "Krea",
+  "teamId": "krea",
+  "category": "image-gen",
+  "released": "26-10-15",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "专用编辑模型"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "官方页",
+    "url": "https://www.krea.ai/krea-3"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "krea-3",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "krea-3"
+  ],
+  "arch": [
+   "Diffusion"
+  ]
+ },
+ {
+  "id": "krea--krea-realtime",
+  "name": "Krea Realtime",
+  "org": "Krea",
+  "teamId": "krea",
+  "category": "realtime",
+  "released": "26",
+  "downloads": null,
+  "likes": null,
+  "license": "apache-2.0",
+  "repo": "krea/krea-realtime-video",
+  "tags": [
+   "StreamEval 世界生成 指令跟随 25.93 最高"
+  ],
+  "variants": 2,
+  "sources": [
+   {
+    "label": "StreamEval",
+    "url": "https://streameval.ai"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/krea/krea-realtime-video"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "krea-realtime",
+  "assessedIds": [
+   "krea-realtime"
+  ]
+ },
+ {
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "variants": 1,
+  "fetched": "2026-10-28",
+  "id": "luma--luma-ray-3-2",
+  "name": "Luma Ray 3.2",
+  "org": "Luma AI",
+  "teamId": "luma",
+  "category": "video-gen",
+  "released": "26",
+  "tags": [
+   "Dream Machine"
+  ],
+  "sources": [
+   {
+    "label": "官网",
+    "url": "https://lumalabs.ai/dream-machine"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "assessedId": "luma-ray-3-2",
+  "assessedIds": [
+   "luma-ray-3-2"
+  ]
+ },
+ {
+  "id": "kunlun--matrix-game-3-5",
+  "name": "Matrix-Game 3.5",
+  "org": "昆仑万维天工",
+  "teamId": "kunlun",
+  "category": "realtime",
+  "released": "26",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "StreamEval 世界生成 连续性 34.50 最高"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "StreamEval",
+    "url": "https://streameval.ai"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "matrix-game-3-5",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "matrix-game-3-5"
+  ],
+  "arch": [
+   "自回归",
+   "因果生成",
+   "DiT",
+   "世界模型"
+  ]
+ },
+ {
+  "id": "kunlun--matrix-game-4-0",
+  "name": "Matrix-Game 4.0",
+  "org": "昆仑万维天工",
+  "teamId": "kunlun",
+  "category": "realtime",
+  "released": "26-10-12",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "https://huggingface.co/Skywork/Matrix-Game-4.0",
+  "tags": [
+   "开源",
+   "单卡 5090 实时"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Skywork/Matrix-Game-4.0"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "matrix-game-4-0",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "matrix-game-4-0"
+  ],
+  "arch": [
+   "自回归",
+   "因果生成",
+   "DiT",
+   "蒸馏",
+   "世界模型"
+  ]
+ },
+ {
+  "id": "hku--memflow",
+  "name": "MemFlow",
+  "org": "学术",
+  "teamId": "hku",
+  "category": "realtime",
+  "released": "26",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "StreamEval 世界生成综合 33.36 最高"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "StreamEval",
+    "url": "https://streameval.ai"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "memflow",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "memflow"
+  ]
+ },
+ {
+  "id": "google-deepmind--nano-banana-2-1",
+  "name": "Nano Banana 2.1",
+  "org": "Google",
+  "teamId": "google-deepmind",
+  "category": "image-gen",
+  "released": "26-10-06",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "图像编辑",
+   "$0.03/张"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "Gemini 官网",
+    "url": "https://gemini.google/"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "nano-banana-21",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "nano-banana-21"
+  ],
+  "arch": [
+   "Diffusion"
+  ]
+ },
+ {
+  "id": "odyssey--odyssey-3",
+  "name": "Odyssey-3",
+  "org": "Odyssey",
+  "teamId": "odyssey",
+  "category": "realtime",
+  "released": "26-10-08",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "物理基准"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "官方页",
+    "url": "https://odyssey.systems/"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "odyssey-3",
+  "assessedIds": [
+   "odyssey-3"
+  ]
+ },
+ {
+  "id": "aishi--pixverse-r2",
+  "name": "PixVerse R2",
+  "org": "爱诗科技 AIXE",
+  "teamId": "aishi",
+  "category": "realtime",
+  "released": "26",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "StreamEval 参评"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "StreamEval",
+    "url": "https://streameval.ai"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "pixverse-r2",
+  "assessedIds": [
+   "pixverse-r2"
+  ]
+ },
+ {
+  "id": "alibaba--qwen3-omni",
+  "name": "Qwen3-Omni",
+  "org": "阿里",
+  "teamId": "alibaba",
+  "category": "vision",
+  "released": "25-09-20",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct",
+  "tags": [
+   "开源",
+   "全模态"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "qwen3-omni",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "qwen3-omni"
+  ],
+  "arch": [
+   "VLM",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "runway--runway-aleph-2-0",
+  "name": "Runway Aleph 2.0",
+  "org": "runway",
+  "teamId": "runway",
+  "category": "video-gen",
+  "released": "26-07-29",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "runway/aleph-2",
+  "pricePerSecond": 0.28,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/runway/aleph-2"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "runway-aleph-2-0",
+  "assessedIds": [
+   "runway-aleph-2-0"
+  ]
+ },
+ {
+  "id": "runway--runway-gen-4-5",
+  "name": "Runway Gen-4.5",
+  "org": "runway",
+  "teamId": "runway",
+  "category": "video-gen",
+  "released": "26-07-29",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "runway/gen-4.5",
+  "pricePerSecond": 0.12,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/runway/gen-4.5"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "runway-gen-4-5",
+  "assessedIds": [
+   "runway-gen-4-5"
+  ]
+ },
+ {
+  "id": "bytedance--seedance-1-5-pro",
+  "name": "Seedance 1.5 Pro",
+  "org": "bytedance",
+  "teamId": "bytedance",
+  "category": "video-gen",
+  "released": "26-03-23",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "bytedance/seedance-1-5-pro",
+  "pricePerSecond": null,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/bytedance/seedance-1-5-pro"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "seedance-1-5-pro",
+  "assessedIds": [
+   "seedance-1-5-pro"
+  ]
+ },
+ {
+  "id": "bytedance--seedance-2-0",
+  "name": "Seedance 2.0",
+  "org": "bytedance",
+  "teamId": "bytedance",
+  "category": "video-gen",
+  "released": "26-04-15",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API",
+   "含 3 个规格（尺寸/速度档/权重格式）"
+  ],
+  "variants": 3,
+  "api": "bytedance/seedance-2.0",
+  "pricePerSecond": null,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/bytedance/seedance-2.0"
+   },
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/bytedance/seedance-2.0-fast"
+   },
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/bytedance/seedance-2.0-mini"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "seedance-2-0",
+  "variantNames": [
+   "Seedance 2.0",
+   "Seedance 2.0 Fast",
+   "Seedance 2.0 Mini"
+  ],
+  "variantRepos": [],
+  "assessedIds": [
+   "seedance-2-0"
+  ]
+ },
+ {
+  "id": "bytedance--seedance-2-5",
+  "name": "Seedance 2.5",
+  "org": "bytedance",
+  "teamId": "bytedance",
+  "category": "video-gen",
+  "released": "26-08-08",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "bytedance/seedance-2.5",
+  "pricePerSecond": null,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/bytedance/seedance-2.5"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "seedance-2-5",
+  "assessedIds": [
+   "seedance-2-5"
+  ],
+  "arch": [
+   "Diffusion",
+   "DiT"
+  ]
+ },
+ {
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "variants": 1,
+  "fetched": "2026-10-28",
+  "id": "bytedance--seedream-5-0-pro",
+  "name": "Seedream 5.0 Pro",
+  "org": "字节跳动",
+  "teamId": "bytedance",
+  "category": "image-gen",
+  "released": "26",
+  "tags": [
+   "文生图",
+   "设计类用途"
+  ],
+  "sources": [
+   {
+    "label": "即梦",
+    "url": "https://jimeng.jianying.com/"
+   }
+  ],
+  "assessedId": "seedream-5",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "seedream-5"
+  ],
+  "arch": [
+   "Diffusion",
+   "DiT"
+  ]
+ },
+ {
+  "id": "openai--sora-sora-2",
+  "name": "Sora（含 Sora 2）",
+  "org": "OpenAI",
+  "teamId": "openai",
+  "category": "video-gen",
+  "released": "24-12",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "已停服"
+  ],
+  "variants": 1,
+  "status": "retired",
+  "retiredAt": "2026-04-26",
+  "retiredNote": "Sora 网页与 App 于 2026-04-26 停止服务，Sora API 于 2026-09-24 停止服务。官方帮助中心明确说明。",
+  "sources": [
+   {
+    "label": "OpenAI 停服说明",
+    "url": "https://openai.com/sora"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "sora-sora-2",
+  "assessedIds": [
+   "sora-sora-2"
+  ]
+ },
+ {
+  "id": "meta-fair--v-jepa-2",
+  "name": "V-JEPA 2",
+  "org": "Meta FAIR",
+  "teamId": "meta-fair",
+  "category": "jepa",
+  "released": "25-05-31",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "https://huggingface.co/facebook/vjepa2-vitl-fpc64-256",
+  "tags": [
+   "MIT",
+   "零样本抓放"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/facebook/vjepa2-vitl-fpc64-256"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "v-jepa-2-1",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "v-jepa-2-1"
+  ]
+ },
+ {
+  "id": "google-deepmind--veo-3-1",
+  "name": "Veo 3.1",
+  "org": "google",
+  "teamId": "google-deepmind",
+  "category": "video-gen",
+  "released": "26-03-23",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API",
+   "含 3 个规格（尺寸/速度档/权重格式）"
+  ],
+  "variants": 3,
+  "api": "google/veo-3.1",
+  "pricePerSecond": 0.4,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/google/veo-3.1"
+   },
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/google/veo-3.1-fast"
+   },
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/google/veo-3.1-lite"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "veo-3-1",
+  "variantNames": [
+   "Veo 3.1",
+   "Veo 3.1 Fast",
+   "Veo 3.1 Lite"
+  ],
+  "variantRepos": [],
+  "assessedIds": [
+   "veo-3-1"
+  ]
+ },
+ {
+  "id": "videogen--videogen-model-1",
+  "name": "VideoGen Model 1",
+  "org": "VideoGen",
+  "teamId": "videogen",
+  "category": "video-gen",
+  "released": "26-10-20",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "≤10 分钟多镜头"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "官方页",
+    "url": "https://videogen.io/"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "videogen-1",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "videogen-1"
+  ]
+ },
+ {
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "variants": 1,
+  "fetched": "2026-10-28",
+  "id": "shengshu--vidu-q4",
+  "name": "Vidu Q4",
+  "org": "生数科技",
+  "teamId": "shengshu",
+  "category": "video-gen",
+  "released": "26-10-07",
+  "tags": [
+   "2K / 4K",
+   "15 张参考图",
+   "0.09 元/秒起"
+  ],
+  "sources": [
+   {
+    "label": "官网",
+    "url": "https://www.vidu.cn/"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "assessedId": "vidu-q4",
+  "assessedIds": [
+   "vidu-q4"
+  ]
+ },
+ {
+  "id": "shengshu--vidu-s2-s2-avatar",
+  "name": "Vidu S2 / S2-Avatar",
+  "org": "生数科技",
+  "teamId": "shengshu",
+  "category": "realtime",
+  "released": "26-09",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "StreamEval 数字人对话榜首 93.98",
+   "虚拟人表演 81.71"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "StreamEval",
+    "url": "https://streameval.ai"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "vidu-s2-avatar",
+  "checkedAt": "26-10-28",
+  "assessedIds": [
+   "vidu-s2-avatar"
+  ]
+ },
+ {
+  "id": "alibaba--wan-2-6",
+  "name": "Wan 2.6",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "26-03-28",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "alibaba/wan-2.6",
+  "pricePerSecond": 0.08,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/alibaba/wan-2.6"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "wan-2-6",
+  "assessedIds": [
+   "wan-2-6"
+  ]
+ },
+ {
+  "id": "alibaba--wan-2-7",
+  "name": "Wan 2.7",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "26-04-15",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "alibaba/wan-2.7",
+  "pricePerSecond": 0.1,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/alibaba/wan-2.7"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "priceNote": "OpenRouter 公布价，读于 26-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "wan-2-7",
+  "assessedIds": [
+   "wan-2-7"
+  ]
+ },
+ {
+  "id": "alibaba--wan-3-0",
+  "name": "Wan 3.0",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "26-08-25",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API",
+   "含 2 个规格（尺寸/速度档/权重格式合并）"
+  ],
+  "variants": 2,
+  "api": "alibaba/wan-3.0",
+  "pricePerSecond": 0.1,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/alibaba/wan-3.0"
+   },
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/alibaba/wan-3.0-prime"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "wan-3",
+  "variantNames": [
+   "Wan 3.0",
+   "Wan 3.0 Prime"
+  ],
+  "variantRepos": [],
+  "assessedIds": [
+   "wan-3"
+  ]
+ },
+ {
+  "id": "alibaba--wan-happyhorse-1-0",
+  "name": "HappyHorse 1.0",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "26-06-24",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "alibaba/happyhorse-1.0",
+  "pricePerSecond": 0.0988,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/alibaba/happyhorse-1.0"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "wan-happyhorse-1-0",
+  "assessedIds": [
+   "wan-happyhorse-1-0"
+  ]
+ },
+ {
+  "id": "alibaba--wan-happyhorse-1-1",
+  "name": "HappyHorse 1.1",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "26-06-24",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "alibaba/happyhorse-1.1",
+  "pricePerSecond": 0.0988,
+  "sources": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/alibaba/happyhorse-1.1"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "wan-happyhorse-1-1",
+  "assessedIds": [
+   "wan-happyhorse-1-1"
+  ]
+ },
+ {
+  "id": "tencent-wechat--wevisone-vl",
+  "name": "WeVisOne-VL",
+  "org": "腾讯微信视觉",
+  "teamId": "tencent-wechat",
+  "category": "vision",
+  "released": "26-10-22",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "https://huggingface.co/tencent/WeVisOne-VL-4B",
+  "tags": [
+   "Apache-2.0",
+   "对象级+像素级"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/WeVisOne-VL-4B"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "assessedId": "wevisone",
+  "assessedIds": [
+   "wevisone"
+  ],
+  "arch": [
+   "VLM",
+   "Transformer"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--yan",
+  "name": "腾讯 Yan",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "category": "realtime",
+  "released": "25-08-12",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "实时 1080P/60FPS（论文宣称）",
+   "无开源权重"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "论文",
+    "url": "https://arxiv.org/abs/2508.08601"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "tencent-yan",
+  "assessedIds": [
+   "tencent-yan"
+  ]
+ },
+ {
+  "id": "runway--runway-gwm-1",
+  "name": "Runway GWM-1",
+  "org": "Runway",
+  "teamId": "runway",
+  "category": "realtime",
+  "released": "25-12",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "自回归逐帧实时",
+   "三个变体：Worlds / Avatars / Robotics",
+   "无技术报告"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "官网",
+    "url": "https://runwayml.com/"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "runway-gwm-1",
+  "assessedIds": [
+   "runway-gwm-1"
+  ]
+ },
+ {
+  "id": "google-deepmind--genie-3",
+  "name": "Genie 3",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "category": "realtime",
+  "released": "25-08",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "24fps / 720p 实时交互",
+   "一致性数分钟",
+   "一致性为涌现而非显式 3D"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "官网博客",
+    "url": "https://deepmind.google/blog/"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "genie-3",
+  "assessedIds": [
+   "genie-3"
+  ],
+  "arch": [
+   "自回归",
+   "因果生成",
+   "世界模型"
+  ]
+ },
+ {
+  "id": "bytedance--seedance-1-0",
+  "name": "Seedance 1.0",
+  "org": "字节跳动",
+  "teamId": "bytedance",
+  "category": "video-gen",
+  "released": "25-06-10",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "有正式技术报告",
+   "多镜头原生",
+   "约 10× 蒸馏加速",
+   "论文未自称世界模型"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "论文",
+    "url": "https://arxiv.org/abs/2506.09113"
+   }
+  ],
+  "fetched": "2026-10-28",
+  "checkedAt": "26-10-28",
+  "assessedId": "seedance-1-0",
+  "assessedIds": [
+   "seedance-1-0"
+  ]
+ },
+ {
+  "id": "midjourney--v7",
+  "name": "Midjourney V7",
+  "org": "Midjourney",
+  "teamId": "midjourney",
+  "category": "image-gen",
+  "released": "25-04-04",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "美学标杆",
+   "Draft Mode",
+   "默认个性化"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "Midjourney 官方更新（V7 Alpha）",
+    "url": "https://midjourney.ghost.io/v7-alpha/"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "midjourney-v7",
+  "assessedIds": [
+   "midjourney-v7"
+  ]
+ },
+ {
+  "id": "ideogram--4",
+  "name": "Ideogram 4",
+  "org": "Ideogram",
+  "teamId": "ideogram",
+  "category": "image-gen",
+  "released": "26-06-03",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "ideogram-ai/ideogram-4-fp8",
+  "tags": [
+   "开放权重",
+   "文字渲染",
+   "JSON 结构化提示",
+   "2K 原生"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡（官方，含 2026-06-03 发布说明）",
+    "url": "https://huggingface.co/ideogram-ai/ideogram-4-fp8"
+   },
+   {
+    "label": "HuggingFace nf4 权重",
+    "url": "https://huggingface.co/ideogram-ai/ideogram-4-nf4"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "ideogram-4",
+  "assessedIds": [
+   "ideogram-4"
+  ]
+ },
+ {
+  "id": "recraft--v4",
+  "name": "Recraft V4",
+  "org": "Recraft",
+  "teamId": "recraft",
+  "category": "image-gen",
+  "released": "26-02",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "矢量 SVG",
+   "设计资产",
+   "品牌风格"
+  ],
+  "variants": 1,
+  "api": "recraft/recraft-v4",
+  "sources": [
+   {
+    "label": "Recraft 官方文档（V4 模型页）",
+    "url": "https://recraft.mintlify.dev/docs/recraft-models/recraft-V4"
+   },
+   {
+    "label": "OpenRouter 模型页（recraft/recraft-v4）",
+    "url": "https://openrouter.ai/recraft/recraft-v4"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "recraft-v4",
+  "assessedIds": [
+   "recraft-v4"
+  ]
+ },
+ {
+  "id": "adobe--firefly-image-model-5",
+  "name": "Adobe Firefly Image Model 5",
+  "org": "Adobe",
+  "teamId": "adobe",
+  "category": "image-gen",
+  "released": "25-10-28",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "4MP 原生",
+   "分层编辑",
+   "商用安全"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "Adobe 官方博客（MAX 2025 发布）",
+    "url": "https://blog.adobe.com/en/publish/2025/10/28/explore-new-adobe-firefly-your-all-in-one-home-ai-powered-creativity"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "firefly-image-model-5",
+  "assessedIds": [
+   "firefly-image-model-5"
+  ]
+ },
+ {
+  "id": "bytedance--seedream-4-0",
+  "name": "Seedream 4.0",
+  "org": "字节跳动 Seed",
+  "teamId": "bytedance",
+  "category": "image-gen",
+  "released": "25-09-09",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "文生图+编辑统一",
+   "4K 直出",
+   "多图参考"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "经济参考报（新华社）报道",
+    "url": "http://jjckb.xinhuanet.com/20250909/ed5eb338f71d4d00b566d366e49f4dcc/c.html"
+   },
+   {
+    "label": "证券时报报道",
+    "url": "https://www.stcn.com/article/detail/3329136.html"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "字节跳动-seed--seedream-4.0",
+  "assessedId": "seedream-4-0",
+  "assessedIds": [
+   "seedream-4-0"
+  ]
+ },
+ {
+  "id": "zhipu--glm-image",
+  "name": "GLM-Image",
+  "org": "智谱",
+  "teamId": "zhipu",
+  "category": "image-gen",
+  "released": "26-01-08",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "zai-org/GLM-Image",
+  "tags": [
+   "开源",
+   "图像基座",
+   "中文"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/zai-org/GLM-Image"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "智谱--glm-image",
+  "assessedId": "glm-image",
+  "assessedIds": [
+   "glm-image"
+  ]
+ },
+ {
+  "id": "zhipu--cogview4-6b",
+  "name": "CogView4-6B",
+  "org": "智谱",
+  "teamId": "zhipu",
+  "category": "image-gen",
+  "released": "25-03-03",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "zai-org/CogView4-6B",
+  "tags": [
+   "开源",
+   "DiT",
+   "中文文字渲染"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/zai-org/CogView4-6B"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "智谱--cogview4-6b",
+  "assessedId": "cogview4-6b",
+  "assessedIds": [
+   "cogview4-6b"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hunyuanimage-2-1",
+  "name": "HunyuanImage 2.1",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "category": "image-gen",
+  "released": "25-09-05",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "tencent/HunyuanImage-2.1",
+  "tags": [
+   "开源",
+   "图像生成"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/tencent/HunyuanImage-2.1"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "腾讯混元--hunyuanimage-2.1",
+  "assessedId": "hunyuanimage-2-1",
+  "assessedIds": [
+   "hunyuanimage-2-1"
+  ]
+ },
+ {
+  "id": "baidu--ernie-image",
+  "name": "ERNIE-Image",
+  "org": "百度",
+  "teamId": "baidu",
+  "category": "image-gen",
+  "released": "26-04-07",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "baidu/ERNIE-Image",
+  "tags": [
+   "开源",
+   "图像生成",
+   "中文"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 官方模型卡（baidu 官方组织）",
+    "url": "https://huggingface.co/baidu/ERNIE-Image"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "百度--ernie-image",
+  "assessedIds": [
+   "ernie-image"
+  ],
+  "assessedId": "ernie-image"
+ },
+ {
+  "id": "meitu--v6",
+  "name": "美图奇想大模型 V6",
+  "org": "美图",
+  "teamId": "meitu",
+  "category": "image-gen",
+  "released": "26-06-17",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "MoE",
+   "视觉决策",
+   "多模态输入"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "美图官网新闻（2026 美图影像节）",
+    "url": "https://www.meitu.com/zh/media/438"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "美图--美图奇想大模型-v6",
+  "assessedId": "meitu-qixiang-v6",
+  "assessedIds": [
+   "meitu-qixiang-v6"
+  ]
+ },
+ {
+  "id": "stepfun--step1x-edit",
+  "name": "Step1X-Edit",
+  "org": "阶跃星辰",
+  "teamId": "stepfun",
+  "category": "image-gen",
+  "released": "25-04-23",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "stepfun-ai/Step1X-Edit",
+  "tags": [
+   "开源",
+   "图像编辑",
+   "指令编辑"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/stepfun-ai/Step1X-Edit"
+   },
+   {
+    "label": "后续版本 v1.2",
+    "url": "https://huggingface.co/stepfun-ai/Step1X-Edit-v1p2"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "阶跃星辰--step1x-edit",
+  "assessedId": "step1x-edit",
+  "assessedIds": [
+   "step1x-edit"
+  ]
+ },
+ {
+  "id": "google-deepmind--veo-3",
+  "name": "Veo 3",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "category": "video-gen",
+  "released": "25-05",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "音画同步",
+   "对白生成"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "Google Cloud 文档（Veo 3 模型页，含发布日期）",
+    "url": "https://cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-0-generate"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "veo-3",
+  "assessedIds": [
+   "veo-3"
+  ]
+ },
+ {
+  "id": "kuaishou--kling-2-5-turbo",
+  "name": "Kling 2.5 Turbo",
+  "org": "快手可灵",
+  "teamId": "kuaishou",
+  "category": "video-gen",
+  "released": "25-09",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "图生视频",
+   "性价比"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "可灵官方 Release Notes（2.5 Turbo）",
+    "url": "https://app.klingai.com/global/release-notes/2025-09-19"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "快手可灵--kling-2.5-turbo",
+  "assessedId": "kling-2-5-turbo",
+  "assessedIds": [
+   "kling-2-5-turbo"
+  ]
+ },
+ {
+  "id": "shengshu--vidu-q2",
+  "name": "Vidu Q2",
+  "org": "生数科技",
+  "teamId": "shengshu",
+  "category": "video-gen",
+  "released": "25-09-25",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "图生视频",
+   "细微表情",
+   "首尾帧"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "百度百科 Vidu Q2 条目（引官方公众号）",
+    "url": "https://baike.baidu.com/item/Vidu%20Q2"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "生数科技--vidu-q2",
+  "assessedId": "vidu-q2",
+  "assessedIds": [
+   "vidu-q2"
+  ]
+ },
+ {
+  "id": "pika--2-2",
+  "name": "Pika 2.2",
+  "org": "Pika Labs",
+  "teamId": "pika",
+  "category": "video-gen",
+  "released": "25-02-27",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "Pikaframes",
+   "关键帧过渡",
+   "1080p/10s"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "Falcon 模型库条目（released 2025-02）",
+    "url": "https://falcon.so/resources/models/pika"
+   },
+   {
+    "label": "ATYUN 报道（称 2/27 官方 Twitter 发布）",
+    "url": "https://www.atyun.com/65723.html"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "pika-labs--pika-2.2",
+  "assessedId": "pika-2-2",
+  "assessedIds": [
+   "pika-2-2"
+  ]
+ },
+ {
+  "id": "alibaba--wan2-2-animate-14b",
+  "name": "Wan 2.2 Animate",
+  "org": "阿里 Wan",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "25-09-11",
+  "downloads": 203827,
+  "likes": 1302,
+  "license": null,
+  "repo": "Wan-AI/Wan2.2-Animate-14B",
+  "tags": [
+   "开源",
+   "角色动画",
+   "人物替换"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/Wan-AI/Wan2.2-Animate-14B"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "阿里-wan--wan2.2-animate-14b",
+  "assessedId": "wan2-2-animate-14b",
+  "assessedIds": [
+   "wan2-2-animate-14b"
+  ]
+ },
+ {
+  "id": "hpcai--open-sora-v2",
+  "name": "Open-Sora v2",
+  "org": "HPC-AI Tech（潞晨）",
+  "teamId": "hpcai",
+  "category": "video-gen",
+  "released": "25-03-04",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "hpcai-tech/Open-Sora-v2",
+  "tags": [
+   "开源",
+   "全栈复现",
+   "视频生成"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/hpcai-tech/Open-Sora-v2"
+   },
+   {
+    "label": "GitHub 仓库",
+    "url": "https://github.com/hpcaitech/Open-Sora"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "hpc-ai-tech（潞晨）--open-sora-v2",
+  "assessedId": "open-sora-v2",
+  "assessedIds": [
+   "open-sora-v2"
+  ]
+ },
+ {
+  "id": "opengvlab--internvl3-5",
+  "name": "InternVL3.5",
+  "org": "上海 AI Lab OpenGVLab",
+  "teamId": "opengvlab",
+  "category": "vision",
+  "released": "25-08-25",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "OpenGVLab/InternVL3_5-8B",
+  "tags": [
+   "开源",
+   "VLM",
+   "多模态"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/OpenGVLab/InternVL3_5-8B"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "上海-ai-lab-opengvlab--internvl3.5",
+  "assessedId": "internvl3-5",
+  "assessedIds": [
+   "internvl3-5"
+  ]
+ },
+ {
+  "id": "moondream--3",
+  "name": "Moondream 3",
+  "org": "Moondream",
+  "teamId": "moondream",
+  "category": "vision",
+  "released": "25-09-11",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "moondream/moondream3-preview",
+  "tags": [
+   "开源",
+   "端侧",
+   "小模型",
+   "MoE"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/moondream/moondream3-preview"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "moondream-3",
+  "assessedIds": [
+   "moondream-3"
+  ]
+ },
+ {
+  "id": "deepseek--ocr-2",
+  "name": "DeepSeek-OCR-2",
+  "org": "DeepSeek",
+  "teamId": "deepseek",
+  "category": "vision",
+  "released": "26-01-27",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "deepseek-ai/DeepSeek-OCR-2",
+  "tags": [
+   "开源",
+   "文档解析",
+   "视觉编码器"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "ocr-2",
+  "assessedIds": [
+   "ocr-2"
+  ]
+ },
+ {
+  "id": "baidu--qianfan-vl-70b",
+  "name": "Qianfan-VL 70B",
+  "org": "百度",
+  "teamId": "baidu",
+  "category": "vision",
+  "released": "25-09-16",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "baidu/Qianfan-VL-70B",
+  "tags": [
+   "开源",
+   "VLM",
+   "中文文档"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/baidu/Qianfan-VL-70B"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "百度--qianfan-vl-70b",
+  "assessedId": "qianfan-vl-70b",
+  "assessedIds": [
+   "qianfan-vl-70b"
+  ]
+ },
+ {
+  "id": "stepfun--step3-vl-10b",
+  "name": "Step3-VL-10B",
+  "org": "阶跃星辰",
+  "teamId": "stepfun",
+  "category": "vision",
+  "released": "26-01-13",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "stepfun-ai/Step3-VL-10B",
+  "tags": [
+   "开源",
+   "VLM",
+   "10B"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/stepfun-ai/Step3-VL-10B"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "阶跃星辰--step3-vl-10b",
+  "assessedId": "step3-vl-10b",
+  "assessedIds": [
+   "step3-vl-10b"
+  ]
+ },
+ {
+  "id": "vast-ai--triposg",
+  "name": "TripoSG",
+  "org": "VAST",
+  "teamId": "vast-ai",
+  "category": "three-d",
+  "released": "25-03-24",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "VAST-AI/TripoSG",
+  "tags": [
+   "开源",
+   "单图生 3D",
+   "mesh"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/VAST-AI/TripoSG"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "triposg",
+  "assessedIds": [
+   "triposg"
+  ]
+ },
+ {
+  "id": "stepfun--step1x-3d",
+  "name": "Step1X-3D",
+  "org": "阶跃星辰",
+  "teamId": "stepfun",
+  "category": "three-d",
+  "released": "25-05-11",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "stepfun-ai/Step1X-3D",
+  "tags": [
+   "开源",
+   "几何+纹理",
+   "3D 资产"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/stepfun-ai/Step1X-3D"
+   }
+  ],
+  "fetched": "26-10-28",
+  "formerId": "阶跃星辰--step1x-3d",
+  "assessedId": "step1x-3d",
+  "assessedIds": [
+   "step1x-3d"
+  ]
+ },
+ {
+  "id": "sensetime--sensenova-vision",
+  "name": "SenseNova-Vision",
+  "org": "商汤",
+  "teamId": "sensetime",
+  "category": "vision",
+  "released": "26-07-13",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": "sensenova/SenseNova-Vision-7B-MoT",
+  "tags": [
+   "开源",
+   "统一视觉",
+   "检测/分割/深度/3D"
+  ],
+  "variants": 1,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/sensenova/SenseNova-Vision-7B-MoT"
+   },
+   {
+    "label": "GitHub 仓库",
+    "url": "https://github.com/OpenSenseNova/SenseNova-Vision"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "sensenova-vision",
+  "assessedIds": [
+   "sensenova-vision"
+  ]
+ },
+ {
+  "id": "utopai--x",
+  "name": "Utopai X",
+  "org": "Utopai Studios",
+  "teamId": "utopai",
+  "category": "video-gen",
+  "released": "26-09",
+  "tags": [
+   "AA 文生视频第 2（1167）",
+   "无 API"
+  ],
+  "sources": [
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/text-to-video/arena"
+   }
+  ],
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "variants": 1,
+  "fetched": "26-10-28",
+  "assessedId": "utopai-x",
+  "assessedIds": [
+   "utopai-x"
+  ]
+ },
+ {
+  "id": "google-deepmind--gemini-omni-flash-1-1",
+  "name": "Gemini Omni Flash 1.1",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "category": "video-gen",
+  "released": "26-08",
+  "tags": [
+   "AA 文生视频第 10（1130）",
+   "有状态多轮编辑",
+   "10s 上限"
+  ],
+  "sources": [
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/text-to-video/arena"
+   },
+   {
+    "label": "Gemini 官方",
+    "url": "https://gemini.google/"
+   }
+  ],
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "variants": 1,
+  "fetched": "26-10-28",
+  "assessedId": "gemini-omni-flash-1-1",
+  "assessedIds": [
+   "gemini-omni-flash-1-1"
+  ]
+ },
+ {
+  "id": "aishi--pixverse-v6",
+  "name": "PixVerse V6",
+  "org": "爱诗科技 AIXE",
+  "teamId": "aishi",
+  "category": "video-gen",
+  "released": "26-10",
+  "tags": [
+   "AA 文生视频第 20（989）"
+  ],
+  "sources": [
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/text-to-video/arena"
+   }
+  ],
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "variants": 1,
+  "fetched": "26-10-28",
+  "assessedId": "pixverse-v6",
+  "assessedIds": [
+   "pixverse-v6"
+  ]
+ },
+ {
+  "id": "sandai--magi-2-preview",
+  "name": "MAGI-2 Preview",
+  "org": "Sand.ai",
+  "teamId": "sandai",
+  "category": "video-gen",
+  "released": "26-08-05",
+  "tags": [
+   "114B MoE（每 token 激活 6B）",
+   "Apache-2.0 权重+代码",
+   "单流音视频同生",
+   "VBench 86.54%",
+   "10 秒硬约束"
+  ],
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/SandAI-org/MAGI-2-preview"
+   },
+   {
+    "label": "技术报告",
+    "url": "https://sand.ai/blog/magi-2-preview"
+   }
+  ],
+  "downloads": 0,
+  "likes": 122,
+  "license": "apache-2.0",
+  "repo": "sand-ai/MAGI-2-preview",
+  "variants": 1,
+  "fetched": "26-10-28",
+  "assessedId": "magi-2-preview",
+  "assessedIds": [
+   "magi-2-preview"
+  ],
+  "arch": [
+   "Diffusion",
+   "MoE",
+   "蒸馏",
+   "两阶段生成"
+  ]
+ },
+ {
+  "id": "decart--lucy-edit",
+  "name": "Lucy Edit",
+  "org": "Decart AI",
+  "teamId": "decart",
+  "category": "video-gen",
+  "released": "25",
+  "downloads": null,
+  "likes": null,
+  "license": "非商用",
+  "repo": null,
+  "tags": [
+   "开源文本引导编辑",
+   "基于 Wan2.2 5B"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "Decart",
+    "url": "https://decart.ai/"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "lucy-edit",
+  "assessedIds": [
+   "lucy-edit"
+  ]
+ },
+ {
+  "id": "vast-ai--midi-3d",
+  "name": "MIDI-3D",
+  "org": "VAST-AI",
+  "teamId": "vast-ai",
+  "category": "three-d",
+  "released": "25-03-09",
+  "downloads": 518,
+  "likes": null,
+  "license": "apache-2.0",
+  "repo": "VAST-AI/MIDI-3D",
+  "tags": [
+   "单图生成带空间关系的 3D 场景",
+   "含实例分割",
+   "arXiv:2412.03558"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/VAST-AI/MIDI-3D"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2412.03558"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "midi-3d",
+  "assessedIds": [
+   "midi-3d"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan--hunyuanworld-mirror",
+  "name": "HunyuanWorld-Mirror",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "category": "realtime",
+  "released": "25-10-16",
+  "downloads": 1779,
+  "likes": null,
+  "license": "other",
+  "repo": "tencent/HunyuanWorld-Mirror",
+  "tags": [
+   "世界生成",
+   "arXiv:2510.10726"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/HunyuanWorld-Mirror"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2510.10726"
+   }
+  ],
+  "fetched": "26-10-28",
+  "assessedId": "hunyuanworld-mirror",
+  "assessedIds": [
+   "hunyuanworld-mirror"
+  ]
+ }
+]

@@ -1,0 +1,2172 @@
+[
+ {
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "nameEn": "DeepSeek",
+  "kind": "创业",
+  "focus": [
+   "视觉理解"
+  ],
+  "note": "以文本为主，视觉侧有 OCR 与多模态探索",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.deepseek.com/"
+   }
+  ],
+  "auto": true,
+  "region": "国内"
+ },
+ {
+  "id": "inspatio",
+  "name": "InSpatio 影溯",
+  "nameEn": "InSpatio",
+  "kind": "创业",
+  "focus": [
+   "4D 世界",
+   "空间智能"
+  ],
+  "note": "上海影溯智能（InSpatio）2025-07 成立，创始人章国锋（浙大 CAD&CG 全国重点实验室教授），鲍虎军任首席科学家；做单图/视频转可实时漫游的 4D 世界（InSpatio-World 系列，已开源）。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.inspatio.com/"
+   },
+   {
+    "label": "项目页",
+    "url": "https://inspatio.github.io/inspatio-world-1.5"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "opendatalab",
+  "name": "OpenDataLab",
+  "nameEn": "OpenDataLab",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "数据",
+   "OCR"
+  ],
+  "note": "上海人工智能实验室旗下的数据开源组织，MinerU / OmniDocBench 都出自这里。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/opendatalab"
+   },
+   {
+    "label": "OmniDocBench",
+    "url": "https://github.com/opendatalab/OmniDocBench"
+   }
+  ]
+ },
+ {
+  "id": "openmoss",
+  "name": "OpenMOSS（上海创智学院 / 复旦 NLP）",
+  "nameEn": "OpenMOSS Team",
+  "kind": "创业",
+  "focus": [
+   "视频生成",
+   "视觉理解"
+  ],
+  "note": "上海创智学院（SII）下属、与复旦大学 NLP 实验室（邱锡鹏）及模思智能协作的开源研究团队；MOSS / MOVA 系列多模态与视频生成模型。机构性质不是高校，按「非高校研究机构算创业」归类。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://openmoss.ai/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/OpenMOSS"
+   }
+  ],
+  "auto": true,
+  "lab": "上海创智学院（SII）OpenMOSS 团队 · 复旦 NLP 实验室（归入高校一类）",
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "sandai",
+  "name": "Sand.ai",
+  "nameEn": "Sand.ai",
+  "kind": "创业",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "曹越团队，自回归视频生成路线（MAGI 系列），MAGI-2 Preview 为千亿级 MoE。",
+  "links": [
+   {
+    "label": "AA 榜",
+    "url": "https://artificialanalysis.ai/text-to-video/arena"
+   }
+  ],
+  "region": "国内"
+ },
+ {
+  "id": "vast-ai",
+  "name": "VAST（Tripo）",
+  "nameEn": "VAST AI Research",
+  "kind": "创业",
+  "focus": [
+   "3D 生成",
+   "mesh 重建",
+   "3D 资产"
+  ],
+  "note": "清华系 3D 生成团队，Tripo 系列（TripoSR/TripoSG）是单图生 3D 的开源常青基线，商用产品为 Tripo。",
+  "links": [
+   {
+    "label": "HuggingFace 组织",
+    "url": "https://huggingface.co/VAST-AI"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "vivix",
+  "name": "Vivix",
+  "nameEn": "Vivix",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "实时交互生成",
+   "互动叙事",
+   "AI 角色"
+  ],
+  "note": "前商汤研究执行总监刘宇 2024-10 离职、2025 年创立，主打「互动内容」这一新品类而不是工具型视频模型。A1 / W1 均为约 30B 激活参数的流式统一架构，官方技术报告标注 2026 年 6 月。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://vivix.ai/"
+   },
+   {
+    "label": "研究页",
+    "url": "https://vivix.ai/research"
+   },
+   {
+    "label": "文档",
+    "url": "https://docs.vivix.ai/overview/introduction"
+   }
+  ]
+ },
+ {
+  "id": "opengvlab",
+  "name": "上海 AI Lab OpenGVLab",
+  "nameEn": "OpenGVLab",
+  "kind": "创业",
+  "focus": [
+   "视觉理解",
+   "视频生成"
+  ],
+  "note": "InternVL / InternVideo / VideoChat 开源多模态；团队隶属上海人工智能实验室（国家级科研机构，非高校）。机构性质不是高校，按「非高校研究机构算创业」归类。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.shlab.org.cn/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/OpenGVLab"
+   }
+  ],
+  "auto": true,
+  "lab": "上海人工智能实验室 通用视觉团队（国家级科研机构，归入高校一类）",
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "deemos",
+  "name": "影眸科技",
+  "nameEn": "Deemos Technologies (Hyper3D / Rodin)",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "3D 生成",
+   "原生 3D 生成模型",
+   "PBR 材质与 quad 拓扑"
+  ],
+  "note": "上海科技大学孵化的 3D 生成公司，产品线为 Rodin（国际站 hyper3d.ai）。走原生 3D 生成而不是多视角 2D 拼接，主打干净 quad 拓扑与 PBR 材质，代次已到 Rodin Gen-2.5。注意：deemos.com 在本机 HTTPS 证书校验失败，官网只能用 hyper3d.ai。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://hyper3d.ai/"
+   },
+   {
+    "label": "Rodin 产品页",
+    "url": "https://hyper3d.ai/rodin"
+   },
+   {
+    "label": "API 文档",
+    "url": "https://docs.hyper3d.ai/"
+   }
+  ]
+ },
+ {
+  "id": "hi3d",
+  "name": "数美万物（Hi3D）",
+  "nameEn": "Hitem3D / Hi3D",
+  "kind": "创业",
+  "focus": [
+   "3D 生成"
+  ],
+  "note": "Hi3D 是数美万物（北京）网络技术有限公司的 AI 3D 生成产品线：V1.0 开源（在 Sparc3D 上做高分辨率几何精修），V3.0 为闭源商用版本，主打可编辑、可打印的 3D 资产；国际站 hi3d.ai，中国站 hi3d.cn。",
+  "links": [
+   {
+    "label": "官网（中国）",
+    "url": "https://www.hi3d.cn/"
+   },
+   {
+    "label": "官网（国际）",
+    "url": "https://www.hi3d.ai/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/hi3d-official/Hi3Dv1.0"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "hpcai",
+  "name": "潞晨科技",
+  "nameEn": "HPC-AI Tech",
+  "kind": "创业",
+  "focus": [
+   "视频生成",
+   "训练框架",
+   "开源复现"
+  ],
+  "note": "Colossal-AI 团队，Open-Sora 系列把视频生成的数据/训练/推理全流程公开，是开源侧的参照系。",
+  "links": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/hpcaitech/Open-Sora"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "aishi",
+  "name": "爱诗科技",
+  "nameEn": "AIXE / PixVerse",
+  "kind": "创业",
+  "focus": [
+   "实时视频生成",
+   "视频生成"
+  ],
+  "note": "PixVerse 系列，2026 年转向实时交互生成（PixVerse R2），是 StreamEval 参评方之一。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.pixverse.ai/"
+   }
+  ],
+  "region": "国内"
+ },
+ {
+  "id": "shengshu",
+  "name": "生数科技",
+  "nameEn": "Shengshu Technology",
+  "kind": "创业",
+  "focus": [
+   "视频生成",
+   "实时视频生成"
+  ],
+  "note": "清华系，Vidu 系列。Vidu S2-Avatar 在 StreamEval 数字人对话与虚拟人表演两个任务上都排第一。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.vidu.cn/"
+   }
+  ],
+  "region": "国内"
+ },
+ {
+  "id": "lanzhitan",
+  "name": "蓝之炭（田柯宇）",
+  "nameEn": "Lanzhitan",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "世界模型",
+   "视频生成"
+  ],
+  "note": "北京一临彼方科技（曾用名北京蓝炭网络科技），2026-02 注册、2026-07 公开。创始人田柯宇，北航本科、北大博士（导师王立威），VAR（视觉自回归建模）获 NeurIPS 2024 最佳论文。路线是纯视觉：搭约 20 万个符号的专属视觉词典、输入约 1 亿小时视频，目标是让 1 秒视频的生成成本降一个数量级。五源资本孵化并领投，2026-10 完成近 3000 万美元融资、估值约 2 亿美元，团队约 10 人。**目前没有任何公开发布的模型**——官方口径是完整模型 2027 年发布，此前只做线下演示。",
+  "links": [
+   {
+    "label": "GitHub（VAR 论文代码）",
+    "url": "https://github.com/FoundationVision/VAR"
+   }
+  ]
+ },
+ {
+  "id": "physis",
+  "name": "逆矩阵科技（Physis）",
+  "nameEn": "Inverse Matrix Technology (Physis)",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "世界模型",
+   "具身智能"
+  ],
+  "note": "北京逆矩阵科技，2026-02-14 成立，智源研究院孵化。创始人陈博远（北大元培、智源行为世界模型创新中心负责人）与吉嘉铭（北大博士生，ACL 2025 最佳论文）。技术范式是「预测下一个物理状态」（Next Physical State Prediction）：把多模态信息统一编码进物理隐空间，学「动作→后果」而不是「像素怎么变」。2026-03 天使轮超千万美元、2026-06 种子++轮超亿美元（蚂蚁集团战投）。",
+  "links": [
+   {
+    "label": "智源发布",
+    "url": "https://www.baai.ac.cn/"
+   }
+  ]
+ },
+ {
+  "id": "stepfun",
+  "name": "阶跃星辰",
+  "nameEn": "StepFun",
+  "kind": "创业",
+  "focus": [
+   "多模态 VLM",
+   "图像编辑",
+   "3D 生成"
+  ],
+  "note": "Step 系列基座 + Step1X 视觉线（Edit/3D），是国内少有的同时覆盖图像编辑与 3D 资产的团队。",
+  "links": [
+   {
+    "label": "HuggingFace 组织",
+    "url": "https://huggingface.co/stepfun-ai"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "minimax",
+  "name": "MiniMax",
+  "nameEn": "MiniMax",
+  "kind": "大厂",
+  "focus": [],
+  "note": "海螺（Hailuo）系列视频模型，H3 是当前少数开源且能与 Seedance 2.0 相比的视频底座，也是不少实时世界模型创业公司的后训练起点。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.minimax.io/"
+   }
+  ],
+  "auto": true,
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "dots-studio",
+  "name": "dots studio（小红书）",
+  "nameEn": "dots studio, Xiaohongshu",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "视觉理解",
+   "OCR"
+  ],
+  "note": "小红书旗下团队，dots.ocr 是其开源文档解析模型（基于 Qwen2.5-VL）。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/dots-studio"
+   }
+  ]
+ },
+ {
+  "id": "jd",
+  "name": "京东",
+  "nameEn": "JD",
+  "kind": "大厂",
+  "focus": [
+   "图片生成"
+  ],
+  "note": "JoyAI 图像编辑",
+  "links": [
+   {
+    "label": "JoyAI",
+    "url": "https://joyai.jd.com/"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/jdopensource"
+   }
+  ],
+  "auto": true,
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "sensetime",
+  "name": "商汤",
+  "nameEn": "SenseTime",
+  "kind": "大厂",
+  "focus": [
+   "视觉理解",
+   "图像生成",
+   "统一多模态"
+  ],
+  "note": "日日新 SenseNova 体系，2026 年同时推交付级 U1 Pro 与全开源 SenseNova-Vision，走「经典视觉并入大模型」路线。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.sensetime.com/"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "bytedance",
+  "name": "字节跳动",
+  "nameEn": "ByteDance",
+  "kind": "大厂",
+  "focus": [
+   "视频生成",
+   "图片生成",
+   "3D 生成"
+  ],
+  "note": "Seed 团队做基座（Seedance / Seedream / Seed3D），即梦是 C 端产品；另有一条实时世界模型线（Matrix-Game 不在字节）。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.bytedance.com/"
+   }
+  ],
+  "region": "国内"
+ },
+ {
+  "id": "kuaishou",
+  "name": "快手可灵",
+  "nameEn": "Kuaishou Kling",
+  "kind": "大厂",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "可灵是国产视频生成商业化最成熟的一支，已独立融资并冲击港股。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://klingai.com/"
+   }
+  ],
+  "region": "国内"
+ },
+ {
+  "id": "kunlun",
+  "name": "昆仑万维天工",
+  "nameEn": "Kunlun Skywork",
+  "kind": "大厂",
+  "focus": [
+   "交互式世界模型"
+  ],
+  "note": "Matrix-Game 系列：引擎管状态、模型管画面，把实时游戏塞进单张消费卡。",
+  "links": [
+   {
+    "label": "项目页",
+    "url": "https://matrix-game-v4-0.github.io/page/"
+   }
+  ],
+  "region": "国内"
+ },
+ {
+  "id": "zhipu",
+  "name": "智谱",
+  "nameEn": "Zhipu AI",
+  "kind": "大厂",
+  "focus": [
+   "图片生成",
+   "视觉理解"
+  ],
+  "note": "GLM 系列，含视觉与图像生成",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://zhipuai.cn/"
+   }
+  ],
+  "auto": true,
+  "region": "国内"
+ },
+ {
+  "id": "baidu",
+  "name": "百度",
+  "nameEn": "Baidu",
+  "kind": "大厂",
+  "focus": [
+   "图片生成",
+   "视觉理解"
+  ],
+  "note": "ERNIE 系列，含图像生成与 OCR 视觉理解",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.baidu.com/"
+   }
+  ],
+  "auto": true,
+  "region": "国内"
+ },
+ {
+  "id": "meituan",
+  "name": "美团",
+  "nameEn": "Meituan (LongCat Team)",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "视频生成",
+   "图像生成与编辑",
+   "数字人",
+   "多模态理解"
+  ],
+  "note": "LongCat 团队 2025-10 开源 LongCat-Video（13.6B DiT，差异化在原生视频续写与长视频），随后扩到图像侧（LongCat-Image / LongCat-Image-Edit）与数字人（LongCat-Video-Avatar 系列），官方把这套路线定位成「探索世界模型的第一步」。",
+  "links": [
+   {
+    "label": "官方技术博客",
+    "url": "https://tech.meituan.com/2025/10/27/LongCat-Video.html"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/meituan-longcat/LongCat-Video"
+   },
+   {
+    "label": "Hugging Face",
+    "url": "https://huggingface.co/meituan-longcat"
+   }
+  ]
+ },
+ {
+  "id": "meitu",
+  "name": "美图",
+  "nameEn": "Meitu",
+  "kind": "大厂",
+  "focus": [
+   "图像生成",
+   "人像编辑",
+   "影像生产力"
+  ],
+  "note": "奇想大模型 V6（MoE）作为全系影像产品底座，2026 年 1–5 月生成式调用 96.3% 由自研模型承接，是「模型+应用」闭环样本。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.meitu.com/"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "manycore",
+  "name": "群核科技",
+  "nameEn": "Manycore Tech (Coohom / 酷家乐)",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "空间理解",
+   "3D 场景生成",
+   "空间智能数据"
+  ],
+  "note": "酷家乐 / Coohom 母公司，「杭州六小龙」之一，2025-02 向港交所递交上市申请。2025-03 在 GTC 2025 开源 SpatialLM（点云/视频 → 结构化 3D 场景），后续迭代 SpatialLM 1.1、SpatialGen 与 Interior GS 数据集；其 SpatialVerse 合成数据是很多具身智能团队的训练来源。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.kujiale.com/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/manycore-research/SpatialLM"
+   },
+   {
+    "label": "Hugging Face",
+    "url": "https://huggingface.co/manycore-research"
+   }
+  ]
+ },
+ {
+  "id": "tencent-qqgy",
+  "name": "腾讯 QQ GY Lab",
+  "nameEn": "Tencent QQ GY Lab",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "图片生成",
+   "评测"
+  ],
+  "note": "DPG-Bench 的提出方（ELLA 项目）。",
+  "links": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/TencentQQGYLab/ELLA"
+   }
+  ]
+ },
+ {
+  "id": "tencent-wechat",
+  "name": "腾讯微信视觉",
+  "nameEn": "WeChat Vision",
+  "kind": "大厂",
+  "focus": [
+   "视觉理解"
+  ],
+  "note": "WeVisOne-VL：用 9.6M 像素解码器把检测、分割、抠像收进一个模型。",
+  "links": [
+   {
+    "label": "项目页",
+    "url": "https://tencent.github.io/WeVisOne-VL"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "tencent-hunyuan",
+  "name": "腾讯混元",
+  "nameEn": "Tencent Hunyuan",
+  "kind": "大厂",
+  "focus": [
+   "视频生成",
+   "3D 生成",
+   "交互式世界模型"
+  ],
+  "note": "开源最激进的一家：Hy-Nomas、Hunyuan3D 都放权重。",
+  "links": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/Tencent-Hunyuan"
+   }
+  ],
+  "region": "国内"
+ },
+ {
+  "id": "lingbo",
+  "name": "蚂蚁灵波科技",
+  "nameEn": "Robbyant (Ant Group)",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "实时交互世界模型",
+   "视频生成",
+   "空间感知",
+   "具身智能"
+  ],
+  "note": "蚂蚁集团旗下的具身智能公司「灵波科技」，对外英文名 Robbyant。2026-01 起以 Robbyant 名义连续开源 LingBot 系列（Vision / Depth / Map / VLA / VA / Video / World），LingBot-World 是业界首批可对标 Genie 3 的开源实时交互世界模型；官网模型线已排到 LingBot-World 2.0 与 LingBot-Video 1.0。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.robbyant.com/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/robbyant"
+   },
+   {
+    "label": "Hugging Face",
+    "url": "https://huggingface.co/robbyant"
+   }
+  ]
+ },
+ {
+  "id": "alibaba",
+  "name": "阿里巴巴通义",
+  "nameEn": "Alibaba Tongyi (Qwen / Wan)",
+  "kind": "大厂",
+  "focus": [
+   "图像生成",
+   "视觉理解",
+   "视频生成"
+  ],
+  "note": "通义千问（Qwen）视觉语言线 + 通义万相（Wan）图像/视频线，另有 HappyHorse / HappyOyster 实时生成产品。",
+  "links": [
+   {
+    "label": "Qwen",
+    "url": "https://qwen.ai/"
+   },
+   {
+    "label": "通义万相",
+    "url": "https://wan.video/"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Qwen"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "sjtu",
+  "name": "上海交通大学",
+  "nameEn": "Shanghai Jiao Tong University",
+  "kind": "高校",
+  "region": "国内",
+  "focus": [
+   "评测"
+  ],
+  "note": "OneIG-Bench 与 PhyGenBench 的合作方。",
+  "links": []
+ },
+ {
+  "id": "mcg-nju",
+  "name": "南京大学 MCG 实验室",
+  "nameEn": "MCG, Nanjing University",
+  "kind": "高校",
+  "focus": [
+   "视频生成",
+   "视觉理解"
+  ],
+  "note": "南京大学媒体计算研究组（MCG）的多模态与视频理解/生成工作（VideoChat、SteadyDancer 等）。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://mcg.nju.edu.cn/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/MCG-NJU"
+   }
+  ],
+  "auto": true,
+  "lab": "南京大学计算机学院 媒体计算研究组（MCG）",
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "tsinghua",
+  "name": "清华大学",
+  "nameEn": "Tsinghua University",
+  "kind": "高校",
+  "region": "国内",
+  "focus": [
+   "评测"
+  ],
+  "note": "StreamEval 的主要发起方。",
+  "links": []
+ },
+ {
+  "id": "hku",
+  "name": "香港大学",
+  "nameEn": "The University of Hong Kong",
+  "kind": "高校",
+  "focus": [
+   "视觉理解",
+   "3D 生成",
+   "视频生成"
+  ],
+  "note": "计算机系赵恒爽（Hengshuang Zhao）组。Depth Anything 系列与 MemFlow 都出自这里，多篇工作与 TikTok / 快手合作完成——这也是为什么 HF 上的组织名（depth-anything）看起来像个项目而不是机构。（香港，按国内计。）",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.hku.hk/"
+   },
+   {
+    "label": "导师主页",
+    "url": "https://hszhao.github.io/"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/depth-anything"
+   }
+  ],
+  "lab": "赵恒爽组",
+  "checkedAt": "26-10-28",
+  "region": "国内"
+ },
+ {
+  "id": "allenai",
+  "name": "AI2",
+  "nameEn": "Allen Institute for AI",
+  "kind": "创业",
+  "focus": [
+   "视觉理解"
+  ],
+  "note": "Molmo / SAGE 系列开源多模态；机构性质是非营利研究机构 AI2，不是高校（四类桶无「研究机构」，归入高校）。机构性质不是高校，按「非高校研究机构算创业」归类。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://allenai.org/"
+   }
+  ],
+  "auto": true,
+  "lab": "Allen Institute for AI（AI2，非营利研究机构，归入高校一类）",
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "ami-labs",
+  "name": "AMI Labs",
+  "nameEn": "Advanced Machine Intelligence Labs",
+  "kind": "创业",
+  "focus": [
+   "JEPA",
+   "世界模型"
+  ],
+  "note": "LeCun 于 2025-11 宣布离开 Meta，2025 年底创办 AMI Labs（巴黎总部，另有纽约/蒙特利尔/新加坡点）；2026-03-10 宣布 10.3 亿美元种子轮、投前估值 35 亿美元；截至 2026-09 无产品无收入，首年专注研发。雷・库尔任执行主席。",
+  "links": [],
+  "noSiteNote": "未找到可核实的官方站点：amilabs.ai 只有「Launching Soon」占位页，advancedmachineintelligence.ai 是停放域名，归属都无法确认。",
+  "noSite": true,
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "anates-labs",
+  "name": "Anates Labs",
+  "nameEn": "Anates Labs",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "维护 Physics-IQ Verified —— 对 DeepMind 原始物理榜的修正重测。",
+  "links": [
+   {
+    "label": "Physics-IQ Verified",
+    "url": "https://physics-iq-verified.anates.ai/"
+   }
+  ]
+ },
+ {
+  "id": "artificial-analysis",
+  "name": "Artificial Analysis",
+  "nameEn": "Artificial Analysis",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "独立评测机构，维护视频与图像两组 Elo 榜；方法论公开、只纳入有可调用 API 的模型。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://artificialanalysis.ai/"
+   }
+  ]
+ },
+ {
+  "id": "bfl",
+  "name": "Black Forest Labs",
+  "nameEn": "Black Forest Labs",
+  "kind": "创业",
+  "focus": [
+   "图片生成",
+   "视频生成"
+  ],
+  "note": "FLUX 系列的开发方；FLUX 3 是一个多模态模型，统一覆盖图像、视频、音频与动作预测（官方页面口径）。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://bfl.ai/"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "cagliostrolab",
+  "name": "Cagliostro Lab",
+  "nameEn": "Cagliostro Lab",
+  "kind": "创业",
+  "focus": [
+   "图片生成"
+  ],
+  "note": "Animagine 系列动漫图像模型；自述为「虚拟 AI 实验室」（Virtual AI Lab）的独立团队，非公司建制。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://cagliostrolab.net/"
+   }
+  ],
+  "auto": true,
+  "noSiteNote": "未找到可核实的官方站点",
+  "noSite": false,
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "datalab",
+  "name": "Datalab",
+  "nameEn": "Datalab",
+  "kind": "创业",
+  "focus": [
+   "视觉理解"
+  ],
+  "note": "Surya / Chandra 系列 OCR 与版面理解",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://datalab.to/"
+   }
+  ],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "decart",
+  "name": "Decart AI",
+  "nameEn": "Decart AI",
+  "kind": "创业",
+  "focus": [
+   "视频编辑",
+   "实时视频生成"
+  ],
+  "note": "开源文本引导视频编辑 Lucy Edit 的开发方，基于 Wan2.2 5B 训练；同时做实时生成方向。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://decart.ai/"
+   }
+  ],
+  "region": "国外"
+ },
+ {
+  "id": "designarena",
+  "name": "DesignArena",
+  "nameEn": "DesignArena",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "众包式 AI 设计评测平台，按设计子类做两两投票排序。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://designarena.ai/"
+   }
+  ]
+ },
+ {
+  "id": "heygen",
+  "name": "HeyGen",
+  "nameEn": "HeyGen",
+  "kind": "创业",
+  "focus": [
+   "数字人"
+  ],
+  "note": "数字人/口播这条线的价格锚点。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.heygen.com/"
+   }
+  ],
+  "region": "国外"
+ },
+ {
+  "id": "huggingface",
+  "name": "Hugging Face",
+  "nameEn": "Hugging Face",
+  "kind": "创业",
+  "focus": [
+   "视觉理解"
+  ],
+  "note": "SmolVLM 等小尺寸多模态模型，以 HuggingFaceTB 组织发布。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://huggingface.co/"
+   }
+  ],
+  "auto": true,
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "ideogram",
+  "name": "Ideogram",
+  "nameEn": "Ideogram",
+  "kind": "创业",
+  "focus": [
+   "图像生成",
+   "文字渲染",
+   "设计版式"
+  ],
+  "note": "2023 年由 Google Brain / 多伦多大学研究者创立，总部多伦多+旧金山；以图内文字渲染起家，2026 年转向开放权重（Ideogram 4）。",
+  "links": [
+   {
+    "label": "HuggingFace 组织",
+    "url": "https://huggingface.co/ideogram-ai"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "krea",
+  "name": "Krea",
+  "nameEn": "Krea",
+  "kind": "创业",
+  "focus": [
+   "图片生成"
+  ],
+  "note": "专用编辑模型路线：算力只花在改动的区域。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/krea"
+   }
+  ],
+  "noSite": true,
+  "noSiteNote": "官网 krea.ai 在本机连接超时（000）；改用官方 HuggingFace 组织页。",
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "lightricks",
+  "name": "Lightricks",
+  "nameEn": "Lightricks",
+  "kind": "创业",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "LTX 系列，开源权重 + 影视级工序",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.lightricks.com/"
+   }
+  ],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "luma",
+  "name": "Luma AI",
+  "nameEn": "Luma AI",
+  "kind": "创业",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "Dream Machine / Ray 系列视频生成。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://lumalabs.ai/dream-machine"
+   }
+  ],
+  "region": "国外"
+ },
+ {
+  "id": "meshy",
+  "name": "Meshy",
+  "nameEn": "Meshy.ai",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "3D 生成",
+   "图像转 3D",
+   "3D 打印工作流"
+  ],
+  "note": "中文语境常被当成国产团队，但公司注册与总部在美国（创始人胡渊鸣，清华本科、MIT 博士、Taichi 作者），按站点口径归国外。官网在境内直连会被 DNS 污染，需用真实 IP 才能访问。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.meshy.ai/"
+   },
+   {
+    "label": "博客",
+    "url": "https://www.meshy.ai/blog/meshy-7-1-launch"
+   }
+  ]
+ },
+ {
+  "id": "midjourney",
+  "name": "Midjourney",
+  "nameEn": "Midjourney",
+  "kind": "创业",
+  "focus": [
+   "图片生成"
+  ],
+  "note": "做图像与视频模型；官网本轮不可达，团队规模与融资口径无可核实来源，暂不写入。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.midjourney.com/"
+   }
+  ],
+  "noSite": true,
+  "noSiteNote": "官网 www.midjourney.com 与 docs.midjourney.com 均返回 403（Cloudflare 拦截），本机无法访问；未找到可核实的其他官方站点（HuggingFace 无官方组织）。",
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "moondream",
+  "name": "Moondream",
+  "nameEn": "Moondream",
+  "kind": "创业",
+  "focus": [
+   "视觉理解",
+   "端侧小模型"
+  ],
+  "note": "专注小体积、可端侧部署的视觉模型（moondream2/3），在低成本私有化场景被广泛采用。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://moondream.ai/"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "nanonets",
+  "name": "Nanonets",
+  "nameEn": "Nanonets",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "OCR",
+   "文档智能"
+  ],
+  "note": "印度文档 AI 公司，OCR2/Nanonets-OCR-s 开源系列在文档解析榜上常年靠前。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nanonets"
+   }
+  ]
+ },
+ {
+  "id": "odyssey",
+  "name": "Odyssey",
+  "nameEn": "Odyssey",
+  "kind": "创业",
+  "focus": [
+   "交互式世界模型"
+  ],
+  "note": "前自动驾驶团队，Odyssey-3 主打物理基准与可玩性。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://odyssey.systems/"
+   }
+  ],
+  "region": "国外"
+ },
+ {
+  "id": "pika",
+  "name": "Pika",
+  "nameEn": "Pika Labs",
+  "kind": "创业",
+  "focus": [
+   "视频生成",
+   "关键帧过渡",
+   "特效"
+  ],
+  "note": "Pika 系列视频生成。pika.art 在本机不可达（带 www 与否都失败），型号与权重的口径只能以 HuggingFace 仓库与 AA 榜单为准。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://pika.art/"
+   }
+  ],
+  "checkedAt": "26-11-04",
+  "region": "国外"
+ },
+ {
+  "id": "recraft",
+  "name": "Recraft",
+  "nameEn": "Recraft",
+  "kind": "创业",
+  "focus": [
+   "图像生成",
+   "矢量 SVG",
+   "品牌设计资产"
+  ],
+  "note": "面向设计师的生成模型公司，主打可编辑 SVG 矢量输出与品牌风格一致性，是矢量赛道目前的事实标准。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://recraft.ai/"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "runway",
+  "name": "Runway",
+  "nameEn": "Runway",
+  "kind": "创业",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "Gen 系列与世界模型 GWM",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://runwayml.com/"
+   }
+  ],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "stability",
+  "name": "Stability AI",
+  "nameEn": "Stability AI",
+  "kind": "创业",
+  "focus": [
+   "视频生成",
+   "图片生成"
+  ],
+  "note": "Stable Diffusion 与虚拟相机",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://stability.ai/"
+   }
+  ],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "thinkingmachines",
+  "name": "Thinking Machines",
+  "nameEn": "Thinking Machines",
+  "kind": "创业",
+  "focus": [
+   "视觉理解"
+  ],
+  "note": "Inkling 多模态",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://thinkingmachines.ai/"
+   }
+  ],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "utopai",
+  "name": "Utopai Studios",
+  "nameEn": "Utopai Studios",
+  "kind": "创业",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "Utopai X 在 AA 文生视频榜排第 2，但无公开 API，属不可获取的高榜位。",
+  "links": [
+   {
+    "label": "AA 榜",
+    "url": "https://artificialanalysis.ai/text-to-video/arena"
+   }
+  ],
+  "region": "国外"
+ },
+ {
+  "id": "videogen",
+  "name": "VideoGen",
+  "nameEn": "VideoGen",
+  "kind": "创业",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "YC 系，Model 1 主打超长多镜头成片。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://videogen.io/"
+   }
+  ],
+  "region": "国外"
+ },
+ {
+  "id": "wayve",
+  "name": "Wayve",
+  "nameEn": "Wayve",
+  "kind": "创业",
+  "focus": [
+   "视频生成",
+   "交互世界"
+  ],
+  "note": "自动驾驶公司，GAIA-1/GAIA-2 把世界模型用于安全关键场景的数据扩增与仿真。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://wayve.ai/"
+   }
+  ],
+  "auto": false,
+  "region": "国外"
+ },
+ {
+  "id": "worldlabs",
+  "name": "World Labs",
+  "nameEn": "World Labs",
+  "kind": "创业",
+  "focus": [
+   "空间智能",
+   "世界模型"
+  ],
+  "note": "李飞飞创立，主打空间智能与商业世界模型 Marble；2026-06 提出世界模型「渲染器/模拟器/规划器」三分法；2026-09-28 宣布与 AMD 签署确定性协议并入 AMD（李飞飞将任 AMD EVP 兼首席科学家，Justin Johnson、Ben Mildenhall 继续带队），交易预计 2026 年底前完成、待监管批准。核心产品是 Marble（多模态世界模型，25-11 商用、26-06 全面开放），26-02 完成 10 亿美元融资（Autodesk 领投 2 亿）。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://worldlabs.ai/"
+   }
+  ],
+  "auto": false,
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "fal",
+  "name": "fal",
+  "nameEn": "fal",
+  "kind": "创业",
+  "focus": [
+   "推理基础设施"
+  ],
+  "note": "做后训练与托管：FLUX 3 Max 就是它在 BFL 底座上后训练出来的。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://fal.ai/"
+   }
+  ],
+  "region": "国外"
+ },
+ {
+  "id": "xai",
+  "name": "xAI",
+  "nameEn": "xAI",
+  "kind": "创业",
+  "focus": [
+   "图片生成",
+   "视频生成"
+  ],
+  "note": "Grok Imagine 图像与视频",
+  "links": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/xai-org"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/x-ai"
+   }
+  ],
+  "auto": true,
+  "noSiteNote": "官网 x.ai / x.ai/news 在本机均连接超时（000）；改用官方 GitHub 组织（xai-org）与 HuggingFace 组织（x-ai）页。",
+  "noSite": true,
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "adobe",
+  "name": "Adobe",
+  "nameEn": "Adobe",
+  "kind": "大厂",
+  "focus": [
+   "图像生成",
+   "图像编辑",
+   "创意工作流"
+  ],
+  "note": "Firefly 系列自研模型（Image Model 5 等）+ 聚合第三方模型的平台策略，训练数据商用可赔偿是其护城河。",
+  "links": [
+   {
+    "label": "官方博客",
+    "url": "https://blog.adobe.com/"
+   }
+  ],
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "nameEn": "Apple",
+  "kind": "大厂",
+  "focus": [
+   "3D 生成",
+   "视觉理解"
+  ],
+  "note": "视觉表征与 3D 重建研究",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.apple.com/"
+   }
+  ],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "nameEn": "Canva",
+  "kind": "大厂",
+  "region": "国外",
+  "focus": [
+   "图像生成",
+   "设计工具"
+  ],
+  "note": "设计平台，2025 年成立 Canva Research（含收购的 Leonardo.ai、Kaleido 团队，160+ 人）。Craft 是其第一个从零训练的基座模型。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.canva.com/"
+   },
+   {
+    "label": "Craft 发布",
+    "url": "https://www.canva.com/newsroom/news/canva-craft/"
+   }
+  ]
+ },
+ {
+  "id": "google-deepmind",
+  "name": "Google DeepMind",
+  "nameEn": "Google DeepMind",
+  "kind": "大厂",
+  "focus": [
+   "交互式世界模型",
+   "视频生成",
+   "图片生成",
+   "多模态理解"
+  ],
+  "note": "Genie 系列 + Veo + Nano Banana + Gemini Omni；Gemini 4（Carbon / Argon）与 3.8 Flash 是视觉理解的主力入口——Carbon 原生吃视频与语音，Argon 只吃文本+图像。",
+  "links": [
+   {
+    "label": "博客",
+    "url": "https://deepmind.google/blog/"
+   }
+  ],
+  "checkedAt": "26-11-04",
+  "region": "国外"
+ },
+ {
+  "id": "meta-fair",
+  "name": "Meta FAIR",
+  "nameEn": "Meta FAIR",
+  "kind": "大厂",
+  "focus": [
+   "JEPA",
+   "世界模型"
+  ],
+  "note": "JEPA 路线的发源与主要开源方（I-JEPA / V-JEPA / V-JEPA 2.1）。",
+  "links": [
+   {
+    "label": "Meta AI",
+    "url": "https://ai.meta.com/"
+   }
+  ],
+  "region": "国外"
+ },
+ {
+  "id": "motional",
+  "name": "Motional",
+  "nameEn": "Motional",
+  "kind": "大厂",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "nuScenes 数据集的维护方（与现代合作）。",
+  "links": [
+   {
+    "label": "nuScenes",
+    "url": "https://www.nuscenes.org/"
+   }
+  ]
+ },
+ {
+  "id": "nvidia",
+  "name": "NVIDIA",
+  "nameEn": "NVIDIA",
+  "kind": "大厂",
+  "focus": [
+   "世界模型",
+   "3D 生成"
+  ],
+  "note": "Cosmos 家族走「动作条件 + 单卡实时」，面向机器人与物理 AI。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/nvidia"
+   }
+  ],
+  "region": "国外"
+ },
+ {
+  "id": "openai",
+  "name": "OpenAI",
+  "nameEn": "OpenAI",
+  "kind": "大厂",
+  "focus": [
+   "图片生成"
+  ],
+  "note": "图像榜前二长期被 GPT Image 占据；Sora 已退场。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/openai"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/openai"
+   }
+  ],
+  "noSite": true,
+  "noSiteNote": "官网 openai.com 在本机返回 403（Cloudflare 拦截）；改用官方 HuggingFace 组织页与 GitHub 组织页。",
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "microsoft",
+  "name": "微软",
+  "nameEn": "Microsoft",
+  "kind": "大厂",
+  "focus": [
+   "3D 生成",
+   "视觉理解"
+  ],
+  "note": "TRELLIS 做图生 3D；Florence 做视觉理解",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.microsoft.com/"
+   }
+  ],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "arcade",
+  "name": "Arcade Learning Environment",
+  "nameEn": "ALE",
+  "kind": "高校",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "Atari 100k 的环境与协议提供方。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://ale.farama.org/"
+   }
+  ]
+ },
+ {
+  "id": "carla-team",
+  "name": "CARLA 团队",
+  "nameEn": "CARLA",
+  "kind": "高校",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "开源驾驶仿真器 CARLA 的维护方。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://carla.org/"
+   }
+  ]
+ },
+ {
+  "id": "insait",
+  "name": "INSAIT",
+  "nameEn": "INSAIT, Sofia University",
+  "kind": "高校",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "保加利亚索菲亚大学的研究机构，Physics-IQ 原始榜的合作方。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://insait.ai/"
+   }
+  ]
+ },
+ {
+  "id": "monash-ocr",
+  "name": "Monash OCR 组",
+  "nameEn": "Monash University OCR Group",
+  "kind": "高校",
+  "region": "国外",
+  "focus": [
+   "评测",
+   "OCR"
+  ],
+  "note": "杨玉良（Yuliang Liu）团队，维护 OCRBench / OCRBench v2 与 MME 系列多模态基准。",
+  "links": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/Yuliang-Liu/MultimodalOCR"
+   }
+  ]
+ },
+ {
+  "id": "ucla",
+  "name": "UCLA",
+  "nameEn": "UCLA",
+  "kind": "高校",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "VideoPhy / VideoPhy-2 的提出方。",
+  "links": []
+ },
+ {
+  "id": "fastvideo",
+  "name": "UCSD Hao AI Lab（FastVideo）",
+  "nameEn": "Hao AI Lab, UC San Diego",
+  "kind": "高校",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "加州大学圣地亚哥分校 Hao AI Lab（Hao Zhang，Halıcıoğlu 数据科学研究所 / CSE）的视频生成后训练与推理加速框架 FastVideo，及其 FastWan / FastH3 蒸馏系列。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://haoailab.com/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/hao-ai-lab/FastVideo"
+   }
+  ],
+  "auto": true,
+  "lab": "Hao AI Lab, UC San Diego（Hao Zhang 组）",
+  "checkedAt": "26-10-28",
+  "region": "国外"
+ },
+ {
+  "id": "uw",
+  "name": "华盛顿大学",
+  "nameEn": "University of Washington",
+  "kind": "高校",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "GenEval 的第一单位。",
+  "links": []
+ },
+ {
+  "id": "ntu-slab",
+  "name": "南洋理工 S-Lab",
+  "nameEn": "NTU S-Lab",
+  "kind": "高校",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "与上海 AI Lab 共同维护 VBench。",
+  "links": [
+   {
+    "label": "VBench",
+    "url": "https://vchitect.github.io/VBench-project/"
+   }
+  ]
+ },
+ {
+  "id": "stanford",
+  "name": "斯坦福大学",
+  "nameEn": "Stanford University",
+  "kind": "高校",
+  "region": "国外",
+  "focus": [
+   "评测"
+  ],
+  "note": "WorldScore 与 WorldGym 的主要提出方。",
+  "links": []
+ },
+ {
+  "id": "videorebirth",
+  "name": "Video Rebirth",
+  "nameEn": "Video Rebirth",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "视频生成",
+   "推理加速"
+  ],
+  "note": "新加坡公司，2024-10 由刘威（前腾讯杰出科学家、IEEE Fellow）创立；2026-03 完成 8000 万美元融资（AMD Ventures、现代汽车领投）。Hyperflow H3 是把 MiniMax H3 压到 8 步的加速 LoRA。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/VideoRebirthAI"
+   },
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   }
+  ],
+  "checkedAt": "26-11-04"
+ },
+ {
+  "id": "anthropic",
+  "name": "Anthropic",
+  "nameEn": "Anthropic",
+  "kind": "大厂",
+  "region": "国外",
+  "focus": [
+   "多模态理解",
+   "Agent",
+   "编码"
+  ],
+  "note": "Claude 系列。Opus 5.5（26-09-22）是当前主力，1M 上下文、文本+图像输入，$4/$20，比 Opus 5 便宜约 40%。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.anthropic.com/"
+   }
+  ],
+  "checkedAt": "26-11-04"
+ },
+ {
+  "id": "moonshot",
+  "name": "月之暗面",
+  "nameEn": "Moonshot AI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "多模态理解",
+   "长上下文",
+   "Agent"
+  ],
+  "note": "Kimi 系列。K3 是首个 3T 级开放权重模型；K3.1 Pro（26-10-24）为后训练加强版，2.8T 总参 / 104B 激活，原生视觉（MoonViT-V2）。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.kimi.com/"
+   }
+  ],
+  "checkedAt": "26-11-04"
+ },
+ {
+  "id": "meta",
+  "name": "Meta（MSL）",
+  "nameEn": "Meta Superintelligence Labs",
+  "kind": "大厂",
+  "region": "国外",
+  "focus": [
+   "多模态理解",
+   "Agent"
+  ],
+  "note": "2025 年重组后的超级智能实验室，Muse 系列取代 Llama 成为前沿线。Muse Wonder（26-10-12）起转向闭源 API + 订阅，不再优先开源；开源侧另有 Muse Spark Open。",
+  "links": [
+   {
+    "label": "AI 博客",
+    "url": "https://ai.meta.com/blog/"
+   }
+  ],
+  "checkedAt": "26-11-04"
+ },
+ {
+  "id": "pruna",
+  "name": "Pruna AI",
+  "nameEn": "Pruna AI",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "推理优化",
+   "视频生成"
+  ],
+  "note": "以模型压缩与推理优化起家，P-Video 系列是自研视频生成模型，在 Replicate 上以 speed / quality 双档提供。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.pruna.ai/"
+   }
+  ],
+  "checkedAt": "26-11-05"
+ },
+ {
+  "id": "agnes",
+  "name": "Agnes AI",
+  "nameEn": "Agnes AI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "Agnes-Video-2.5 走自建 API（api.agnes-ai.cn），按秒计费，支持多图 / 音频 / 视频参考。",
+  "links": [
+   {
+    "label": "官方 API 文档",
+    "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-video-25"
+   }
+  ],
+  "checkedAt": "26-11-05"
+ },
+ {
+  "id": "creatify",
+  "name": "Creatify",
+  "nameEn": "Creatify Labs",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "视频生成",
+   "广告素材"
+  ],
+  "note": "广告素材生成平台；Boreal（26-09-15）基于音视频同生的开源模型后训练，主打 720p 与每秒一美分。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://creatify.ai/"
+   }
+  ],
+  "checkedAt": "26-11-05"
+ },
+ {
+  "id": "hidream",
+  "name": "智象未来",
+  "nameEn": "HiDream.ai",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "图像生成",
+   "视频生成"
+  ],
+  "note": "国内图像/视频生成创业公司，以开源图像模型 HiDream-I1 起家；视频线 O1-Video-1.0 于 26-08 出现在 AA 图生榜（第 11）。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://hidreamai.com/"
+   }
+  ],
+  "checkedAt": "26-11-06"
+ },
+ {
+  "id": "bria",
+  "name": "Bria",
+  "nameEn": "Bria",
+  "kind": "创业",
+  "focus": [
+   "图片生成"
+  ],
+  "note": "FIBO 系列，强调可控性与结构化提示",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://bria.ai"
+   }
+  ],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "reve",
+  "name": "Reve",
+  "nameEn": "Reve",
+  "kind": "创业",
+  "focus": [
+   "图片生成"
+  ],
+  "note": "Reve V1，指令式图像编辑",
+  "links": [],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "mistral",
+  "name": "Mistral AI",
+  "nameEn": "Mistral AI",
+  "kind": "创业",
+  "focus": [
+   "视觉理解"
+  ],
+  "note": "Mistral Large / Medium 系列，开源与闭源并行",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://mistral.ai"
+   }
+  ],
+  "auto": true,
+  "region": "国外"
+ },
+ {
+  "id": "xiaomi",
+  "name": "小米",
+  "nameEn": "Xiaomi",
+  "kind": "大厂",
+  "focus": [
+   "视觉理解"
+  ],
+  "note": "MiMo 系列多模态模型",
+  "links": [],
+  "auto": true,
+  "region": "国内"
+ },
+ {
+  "id": "backflip",
+  "name": "Backflip AI",
+  "nameEn": "Backflip AI",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "3D 生成",
+   "CAD"
+  ],
+  "note": "把扫描/网格转成可编辑参数化 CAD 的 3D 生成公司，2026 年转入 AI 3D 建模主线。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.backflip.ai/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "dashu",
+  "name": "大晓机器人",
+  "nameEn": "Dashu Robotics",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "具身世界模型"
+  ],
+  "note": "商汤系团队，做端侧可交互世界模型（开悟 Kairos 系列），主打全屋三维场景。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.sensetime.com/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "moonvalley",
+  "name": "Moonvalley",
+  "nameEn": "Moonvalley",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "视频生成",
+   "影视制作"
+  ],
+  "note": "版权干净训练数据路线的视频生成公司，Marey 面向影视工业化。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.moonvalley.com/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "physical-intelligence",
+  "name": "Physical Intelligence",
+  "nameEn": "Physical Intelligence",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "VLA",
+   "机器人基座"
+  ],
+  "note": "π0 / π0.5 系列，机器人基础模型的事实对标基座。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.physicalintelligence.company/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "skild",
+  "name": "Skild AI",
+  "nameEn": "Skild AI",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "具身大脑"
+  ],
+  "note": "Skild Brain，强调少样本泛化的通用机器人大脑。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.skild.ai/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "baai",
+  "name": "智源研究院",
+  "nameEn": "BAAI",
+  "kind": "高校",
+  "region": "国内",
+  "focus": [
+   "世界模型",
+   "多模态基座"
+  ],
+  "note": "研究机构（非高校，按可选项归入高校类）。Emu 系列、悟界 Physis、RoboBrain 等世界模型路线的主要定义者之一。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.baai.ac.cn/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "agibot",
+  "name": "智元机器人",
+  "nameEn": "AgiBot",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "具身世界模型",
+   "机器人本体"
+  ],
+  "note": "Genie Envisioner 系列与 WorldArena 评测的参与方，评测与数据闭环较完整。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.agibot.com/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "gigaai",
+  "name": "极佳视界",
+  "nameEn": "GigaAI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "世界模型",
+   "视频生成"
+  ],
+  "note": "GigaWorld / WonderTurbo 系列，国内世界模型方向的头部创业公司之一。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.gigaai.cc/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "manifold",
+  "name": "流形空间",
+  "nameEn": "Manifold AI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "世界模型",
+   "空间智能"
+  ],
+  "note": "清华系，WorldScape 系列，主攻全场景原生世界模型。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.manifoldai.cn/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "galbot",
+  "name": "星海图",
+  "nameEn": "Galbot",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "世界模型",
+   "VLA"
+  ],
+  "note": "Fast-WAM 系列，走 VLA 与世界模型融合路线，同时做机器人本体。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.galbot.com/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "meituan-longcat",
+  "name": "美团 LongCat",
+  "nameEn": "Meituan LongCat",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "视频生成",
+   "交互世界模型"
+  ],
+  "note": "美团 LongCat 团队，做视频/世界模型，并与高校共建 WBench 评测。",
+  "links": [
+   {
+    "label": "WBench",
+    "url": "https://meituan-longcat.github.io/WBench/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "lmarena",
+  "name": "LMArena",
+  "nameEn": "LMArena",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "评测",
+   "盲测"
+  ],
+  "note": "社区驱动的盲测竞技场，视觉/视频/图像编辑多张榜；HF 上有开源赛果数据集。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://lmarena.ai/"
+   }
+  ],
+  "checkedAt": "26-11-18"
+ },
+ {
+  "id": "nyu",
+  "name": "纽约大学",
+  "nameEn": "New York University (Pinto Lab)",
+  "kind": "高校",
+  "region": "国外",
+  "focus": [
+   "世界模型",
+   "表征学习",
+   "机器人学习"
+  ],
+  "note": "Courant Institute，Lerrel Pinto 组；DINO-WM 为 NYU 与 Meta-FAIR（Yann LeCun）合作成果。",
+  "links": [
+   {
+    "label": "项目站",
+    "url": "https://dino-wm.github.io/"
+   }
+  ],
+  "checkedAt": "26-11-24"
+ },
+ {
+  "id": "inclusionai",
+  "name": "蚂蚁百灵（inclusionAI）",
+  "nameEn": "Ant Group inclusionAI",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "设计图像生成",
+   "多模态",
+   "开源权重"
+  ],
+  "note": "蚂蚁集团百灵大模型团队。Ming-Image 系列走开源路线（MIT）：0.1-Design（6B，2026-09）主打 UI/海报等设计图生成与 RGBA 透明素材；0.2-Design 于 2026-11-25 在 HF 发布。",
+  "links": [
+   {
+    "label": "Hugging Face",
+    "url": "https://huggingface.co/inclusionAI"
+   }
+  ],
+  "checkedAt": "26-11-27"
+ }
+]
