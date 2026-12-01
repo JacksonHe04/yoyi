@@ -1,0 +1,71 @@
+# ==========================================
+# 1. 项目专属的特有规则 (Project Specific)
+# ==========================================
+# 本地用的临时文件，不参与构建，也不该反复出现在 git status 里
+tmp
+# 未核实的条目与内部样本：只留本地，不进线上 bundle
+*_local.json
+# 品牌位图资产：og 分享卡与 favicon 兜底必须是 png，覆盖下面的通用图片规则
+!public/*.png
+# 订阅快照与技能说明由 scripts/make_feed.py 在构建前生成，不入仓
+public/subscribe/latest.json
+public/subscribe/yoyi-track.html
+# 本地跑一轮更新的中间产物（抓取快照、核验报告）
+.cache/
+
+
+# ==========================================
+# 2. Agent 运行时与私有数据 (Agent & Local)
+# ==========================================
+/local
+*_local/
+_satellites/
+.agents/
+.claude/
+.codex/
+.trae/
+.cursor/
+.screenshots/
+.playwright-cli/
+.worktrees/
+
+
+# ==========================================
+# 3. 依赖与环境 (Dependencies & Env)
+# ==========================================
+node_modules/
+.pnpm-store/
+.pnp
+.pnp.*
+.env*
+!.env.example
+
+
+# ==========================================
+# 4. 构建输出与缓存 (Build Output & Cache)
+# ==========================================
+out/
+dist/
+dist-ssr/
+build/
+.vercel/
+*.tsbuildinfo
+.vite/
+
+
+# ==========================================
+# 5. 系统与编辑器 (OS & IDE)
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+
+
+# ==========================================
+# 6. 日志与测试 (Logs & Testing)
+# ==========================================
+*.log
+npm-debug.log*
