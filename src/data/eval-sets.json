@@ -86,14 +86,14 @@
   ],
   "purpose": "盲评人偏好投票折算 Elo，是目前引用最多、更新最勤的视频横评",
   "metric": "Elo（锚点 Kling 3.0 1080p (Pro) = 1000）",
-  "baseline": "分榜+版本+日期记录：26-11-28 T2V 榜首 1175（Wan 3.0）；I2V 榜首 1163（MAGI-2）；编辑榜首 1197（Wan 3.0）",
+  "baseline": "分榜+版本+日期记录：26-12-02 T2V 榜首 1175（Wan 3.0）；I2V 榜首 1163（MAGI-2）；编辑榜首 1197（Wan 3.0）",
   "updated": "持续更新（分数每日变，引用须标日期与版本）",
   "doc": {
    "label": "视频榜",
    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
   },
   "note": "相邻名次的置信区间大量重叠，「第 2」和「第 5」经常统计上不可分；读数必须带日期。榜单按版本换代（T2V v2.1 / I2V v1.1），被取代或达不到标准的模型会被移出榜，旧分不可比。另注意两点：①榜上的 1000.0 是锚点常数（Kling 3.0 Pro、Wan 2.1 14B 被钉在 1000），不是实测值；②AA 只收录到「上一版」，新版常无读数（如 Vidu 只到 Q4 Preview、LTX 只到 2.5），引用必须标版本，不能把旧版分数张冠李戴给新版。",
-  "checkedAt": "26-11-28",
+  "checkedAt": "26-12-02",
   "teamId": "artificial-analysis"
  },
  {
@@ -101,7 +101,7 @@
   "name": "Artificial Analysis 图像榜",
   "modality": "image",
   "maintainer": "Artificial Analysis",
-  "size": "T2I 118 行 + 编辑 87 行（AA-Image-T2I v2.1 / AA-Image-Editing v2.1，26-11-28）",
+  "size": "T2I 118 行 + 编辑 87 行（AA-Image-T2I v2.1 / AA-Image-Editing v2.1，26-12-02）",
   "metrics": [
    "文生图 Elo",
    "图像编辑 Elo",
@@ -117,7 +117,7 @@
    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
   },
   "note": "优先纳入有可调用 API 的模型，纯研究模型可能不在榜上。榜单版本为 Image v2.1 / Editing v2.1，2026-09 重新锚定后旧分一律不可比。1000.0 是锚点常数（FLUX.2 [dev]），不是实测值。编辑榜 https://artificialanalysis.ai/image/leaderboard/editing",
-  "checkedAt": "26-11-28",
+  "checkedAt": "26-12-02",
   "teamId": "artificial-analysis"
  },
  {
@@ -596,14 +596,14 @@
   ],
   "purpose": "用一个独立复跑的专家级多学科视觉基准，替代厂商自报的 MMMU-Pro 数字",
   "metric": "准确率 %（越高越好）",
-  "baseline": "Gemini 4 Carbon 89%（第 1/27）",
+  "baseline": "GPT-6.2 Astra 89%（第 1/27，与 Gemini 4 Carbon 89% 并列榜首，AA 按 x 轴排序取 1）",
   "updated": "持续更新",
   "doc": {
    "label": "MMMU-Pro",
    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
   },
   "note": "页面是图表，没有表格；数据从图表 <title> 与分数标签按 x 位置配对读出。27 名的分母只是这 27 个被 AA 实测的模型，不是它跟踪的 302 个。",
-  "checkedAt": "26-11-08",
+  "checkedAt": "26-12-02",
   "teamId": "artificial-analysis"
  },
  {
@@ -625,8 +625,8 @@
    "label": "镜像视觉榜",
    "url": "https://aitntnews.com/arena/vision/"
   },
-  "note": "官方 arena.ai 被 Cloudflare 按 IP 拦截，条目读数取自 aitntnews 镜像（2026-10-19）。同一模型的高低档在榜上分行，条目只记最好的一档并在 note 标明；分母 167 是镜像当期行数。",
-  "checkedAt": "26-11-06",
+  "note": "官方 arena.ai 被 Cloudflare 按 IP 拦截，条目读数取自 aitntnews 镜像（2026-10-19）。26-12-02 复核：镜像最新期为 2026-11-08，166 行里榜首票数列为 0 票、价格列空，属沿用旧 Elo 的残缺快照，不采用。同一模型的高低档在榜上分行，条目只记最好的一档并在 note 标明；分母 167 是镜像当期行数。",
+  "checkedAt": "26-12-02",
   "teamId": "designarena"
  },
  {
