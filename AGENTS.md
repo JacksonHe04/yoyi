@@ -2,7 +2,7 @@
 
 YOYI · 多模态行业追踪。一个**完全公开的纯静态站**：把多模态与生成式模型的行业读数按证据档位整理成可核对的档案，每天自动更新一次。
 
-线上 <https://jacksonhe04.github.io/yoyi-track/>，数据快照 `/subscribe/latest.json`。
+线上 <https://yoyi.inon.space/>，数据快照 `/subscribe/latest.json`。
 
 ## 这个仓库是什么
 

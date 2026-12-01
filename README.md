@@ -2,9 +2,9 @@
 
 多模态与生成式 AI 的行业追踪站。**纯静态、完全公开**：数据是 JSON，代码是 Vite + React + TS，产物是 `dist/`，没有后端、没有账号、没有埋点。
 
-- 线上：<https://jacksonhe04.github.io/yoyi-track/>
-- 数据快照（机器可读）：<https://jacksonhe04.github.io/yoyi-track/subscribe/latest.json>
-- 订阅技能说明：<https://jacksonhe04.github.io/yoyi-track/subscribe/yoyi-track.md>
+- 线上：<https://yoyi.inon.space/>
+- 数据快照（机器可读）：<https://yoyi.inon.space/subscribe/latest.json>
+- 订阅技能说明：<https://yoyi.inon.space/subscribe/yoyi-track.md>
 - 更新：每日 02:00 自动跑一轮（抓取 → 核验 → 写数据 → 自检 → 构建 → 提交 → 部署）
 
 本站只承载**行业追踪**。质检台、评估台、改写台那套工作台不在这里——它处理的是公司内部数据，是另一个站点。

@@ -34,9 +34,9 @@ def main():
     feed = {
         "site": {
             "name": "YOYI · 多模态行业追踪",
-            "url": "https://jacksonhe04.github.io/yoyi-track/",
-            "feed": "https://jacksonhe04.github.io/yoyi-track/subscribe/latest.json",
-            "skill": "https://jacksonhe04.github.io/yoyi-track/subscribe/yoyi-track.md",
+            "url": "https://yoyi.inon.space/",
+            "feed": "https://yoyi.inon.space/subscribe/latest.json",
+            "skill": "https://yoyi.inon.space/subscribe/yoyi-track.md",
         },
         "generated_at": datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds"),
         "counts": {
@@ -69,7 +69,7 @@ def main():
                 "benchmarks": m.get("benchmarks", []),
                 "availability": m.get("availability", {}),
                 "note": m.get("note", ""),
-                "url": f"https://jacksonhe04.github.io/yoyi-track/#/model/{m['id']}",
+                "url": f"https://yoyi.inon.space/#/model/{m['id']}",
             }
             for m in models
         ],

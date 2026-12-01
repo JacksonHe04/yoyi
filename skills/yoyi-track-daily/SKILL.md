@@ -8,7 +8,7 @@ description: YOYI Track（公开的多模态行业追踪站）的每日更新全
 每天把这份公开数据集往前推一格：**新增发布 + 刷新读数 + 核验 + 发布上线**。全流程要能无人值守跑，所以每一步都有可回退的中间态和明确的停止条件。
 
 站点根目录 `/Users/sandai/Sand/Codes/yoyi-track`（下称仓根，脚本都按自身位置推导它，不必 cd）。
-线上 `https://jacksonhe04.github.io/yoyi-track/`，push 到 `main` 由 `.github/workflows/deploy.yml` 构建发布，**没有手工发布这一步**。
+线上 `https://yoyi.inon.space/`，push 到 `main` 由 `.github/workflows/deploy.yml` 构建发布，**没有手工发布这一步**。
 
 本仓是公开仓：任何内部数据、内部域名、同事姓名都不许进来（详见仓根 `AGENTS.md` 的红线）。
 
@@ -262,7 +262,7 @@ git push origin main
 push 即触发 Pages 部署。等 workflow 结束（约 40 秒）：
 
 ```bash
-gh run list -R JacksonHe04/yoyi-track --limit 1     # gh 在 ~/.local/bin/gh
+gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 ```
 
 必须是 `completed success`。然后必须用浏览器验一次线上（固定 space，自建 page 用完 `page.close()`）：

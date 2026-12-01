@@ -30,9 +30,9 @@ const DIRECTORY = [
 
 const SUBSCRIBE_PROMPT = `请帮我订阅 YOYI 多模态行业追踪（多模态模型/团队/评测集档案平台）的每日更新：
 
-1. 读取技能说明并安装成技能：https://jacksonhe04.github.io/yoyi-track/subscribe/yoyi-track.md
+1. 读取技能说明并安装成技能：https://yoyi.inon.space/subscribe/yoyi-track.md
    —— 把正文保存为当前项目的 .agents/skills/yoyi-track-daily/SKILL.md（保留 frontmatter）。
-2. 用这个技能创建每天 09:30 的定时任务：拉取 https://jacksonhe04.github.io/yoyi-track/subscribe/latest.json，和上一次快照对比，
+2. 用这个技能创建每天 09:30 的定时任务：拉取 https://yoyi.inon.space/subscribe/latest.json，和上一次快照对比，
    给我 5 行以内的摘要（新增模型、读数变化、新增团队/评测集/推荐）。
 3. 快照地址需要公司内网和登录态；curl 被 302 到登录页时改用浏览器抓取。取不到就如实告诉我，不要编数据。只读，不要修改平台上的任何内容。`;
 

@@ -5,9 +5,9 @@ description: YOYI 多模态行业追踪的订阅与查询。拉取平台快照�
 
 # YOYI 多模态行业追踪 · 订阅与查询
 
-平台：https://jacksonhe04.github.io/yoyi-track/
-机器可读快照（全量）：https://jacksonhe04.github.io/yoyi-track/subscribe/latest.json
-技能说明（给人看的 HTML 版）：https://jacksonhe04.github.io/yoyi-track/subscribe/yoyi-track.html
+平台：https://yoyi.inon.space/
+机器可读快照（全量）：https://yoyi.inon.space/subscribe/latest.json
+技能说明（给人看的 HTML 版）：https://yoyi.inon.space/subscribe/yoyi-track.html
 
 这是一个**只读**订阅：不写平台数据、不改平台上的任何记录。快照每天 02:00 之后由平台更新，
 一次拉全量，之后既可以做「今天变了什么」，也可以做「档案里有什么」。
@@ -15,7 +15,7 @@ description: YOYI 多模态行业追踪的订阅与查询。拉取平台快照�
 ## 一、拉快照
 
 ```bash
-curl -sSL --max-time 30 "https://jacksonhe04.github.io/yoyi-track/subscribe/latest.json" -o /tmp/yoyi-latest.json
+curl -sSL --max-time 30 "https://yoyi.inon.space/subscribe/latest.json" -o /tmp/yoyi-latest.json
 ```
 
 整站挂在 UUAP 后面，裸 `curl` 会 302 到登录页。拿到 HTML 跳转页时改用带登录态的浏览器（本机 ego）：
@@ -24,7 +24,7 @@ curl -sSL --max-time 30 "https://jacksonhe04.github.io/yoyi-track/subscribe/late
 ~/.local/bin/ego-browser nodejs <<'JS' > /tmp/yoyi-latest.json 2>/dev/null
 const task = await taskSpace("WEG");
 const page = await task.newPage();
-await page.goto("https://jacksonhe04.github.io/yoyi-track/subscribe/latest.json", { waitUntil: "domcontentloaded", timeout: 60000 });
+await page.goto("https://yoyi.inon.space/subscribe/latest.json", { waitUntil: "domcontentloaded", timeout: 60000 });
 console.log(await page.evaluate("document.body.innerText"));
 await page.close();
 JS
