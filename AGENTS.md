@@ -32,7 +32,8 @@ pnpm dev                                     # 本地
 python3 scripts/check_data.py                # 数据自检，必须 0 error
 pnpm build                                   # 必须过
 python3 scripts/make_feed.py                 # 重生成订阅快照
-bash scripts/deploy.sh                       # 发布到 Vercel（需 VERCEL_TOKEN）
+git push origin main                           # 就是这一步上线：Vercel 连了仓，push 触发构建
+bash scripts/deploy.sh                         # 手动兜底（需本机 vercel 登录态或 VERCEL_TOKEN）
 ```
 
 数据管线脚本与每日更新流程见 `README.md`。
@@ -48,8 +49,8 @@ bash scripts/deploy.sh                       # 发布到 Vercel（需 VERCEL_TOK
 ## 更新与发布
 
 每日 02:00 的定时任务跑完整链路：抓取 → 逐条核验 → 写数据 → 自检 → 构建 → 提交 → push。
-发布是两步：`git push origin main` 留版本历史，`bash scripts/deploy.sh` 把站点发到 Vercel（首次会自动 link 名为 `yoyi` 的项目）。`.github/workflows/ci.yml` 只做校验（数据自检 + 构建），不负责上线。
-部署需要环境变量 `VERCEL_TOKEN`。没有它照样提交代码，但在运行日志里写清「未发布」。域名 `yoyi.inon.space` 走的是「Vercel 托管 + Cloudflare 解析」：解析记录建在 Cloudflare 的 `inon.space` zone 上（实测解析到 Vercel edge 的 `76.76.21.164`），自定义域名绑在 Vercel 项目上；把域名从一个 Vercel 项目挪到另一个即可，Cloudflare 不必改。这两件事都不在 `deploy.sh` 里，也不每天重做。
+发布只有一步：**push 到 `main` 就上线**——Vercel 项目 `yoyi` 已连接 `JacksonHe04/yoyi`，push 触发云端构建（构建配置读仓里的 `vercel.json`，安装命令 `pnpm install --no-frozen-lockfile`，产物 `dist/`）。本机因此不需要任何 Vercel 凭据；`scripts/deploy.sh` 留作手动兜底（改了域名绑定或云端构建挂了时，在已登录的机器上跑一次）。`.github/workflows/ci.yml` 只做校验（数据自检 + 构建），不负责上线。
+域名 `yoyi.inon.space` 是「Vercel 托管 + Cloudflare 解析」：Cloudflare 的 `inon.space` zone 上有一条 `yoyi` CNAME → `cname.vercel-dns.com`（仅 DNS，不代理），域名绑在 Vercel 项目上。每天都不必碰这两件事；换项目发布只要在 Vercel 侧挪域名，Cloudflare 不用改。
 
 提交遵循 `sayless-git`：全英文 `type(module)` + 要点列表 + `Co-Authored-By`，单次 diff 不超过 1000 行。
 每次带数据改动的提交把 `package.json` 的补丁位 +1（`npm version patch --no-git-tag-version`），侧栏的版本徽章就是这条时间线。

@@ -1,6 +1,6 @@
 ---
 name: yoyi-track-daily
-description: YOYI Track（公开的多模态行业追踪站）的每日更新全流程：抓第三方榜单 → 逐条核验 → 写入 src/data/models-unified.json → 同步 headline/verdict/specs → 自检 → 分批 commit/push → deploy.sh 发布 → 线上验收 → 写运行日志。用户说"更新行业追踪""YOYI track 更新一下""把新模型补进追踪""榜单读数刷一下"，或每日 02:00 的定时任务触发时使用。也负责视觉理解分类的收录口径（有视觉输入就算，不限于视觉专模）。
+description: YOYI Track（公开的多模态行业追踪站）的每日更新全流程：抓第三方榜单 → 逐条核验 → 写入 src/data/models-unified.json → 同步 headline/verdict/specs → 自检 → 分批 commit/push（push 即经 Vercel 自动构建上线）→ 线上验收 → 写运行日志。用户说"更新行业追踪""YOYI track 更新一下""把新模型补进追踪""榜单读数刷一下"，或每日 02:00 的定时任务触发时使用。也负责视觉理解分类的收录口径（有视觉输入就算，不限于视觉专模）。
 ---
 
 # YOYI Track 每日更新
@@ -8,7 +8,7 @@ description: YOYI Track（公开的多模态行业追踪站）的每日更新全
 每天把这份公开数据集往前推一格：**新增发布 + 刷新读数 + 核验 + 发布上线**。全流程要能无人值守跑，所以每一步都有可回退的中间态和明确的停止条件。
 
 站点根目录 `/Users/sandai/Sand/site/yoyi`（下称仓根，脚本都按自身位置推导它，不必 cd）。
-线上 `https://yoyi.inon.space/`。发布两步：`git push origin main`（留痕）+ `bash scripts/deploy.sh`（发 Vercel）。仓里的 `.github/workflows/ci.yml` 只做数据自检与构建校验，不负责上线。
+线上 `https://yoyi.inon.space/`。发布只有一步：`git push origin main`——Vercel 项目 `yoyi` 连了本仓，push 即触发云端构建并上线，所以**本机不需要任何 Vercel 凭据**。`scripts/deploy.sh` 是手动兜底（只在改了域名绑定、或云端构建挂了需要立刻强发时，在有登录态的机器上跑）。仓里的 `.github/workflows/ci.yml` 只做数据自检与构建校验，不负责上线。
 
 本仓是公开仓：任何内部数据、内部域名、同事姓名都不许进来（详见仓根 `AGENTS.md` 的红线）。
 
@@ -256,14 +256,20 @@ corepack pnpm build 2>&1 | tail -n 25    # 必须成功（prebuild 会自动重�
 ### 2.7 发布与验收
 
 ```bash
-git push origin main
-bash scripts/deploy.sh            # 发 Vercel；首次会自动 link 名为 yoyi 的项目
+git push origin main              # 就这一步：Vercel 连了本仓，push 自动构建上线
 ```
 
-`deploy.sh` 会重跑一次构建（含数据自检），再走 `vercel build --prod` + `vercel deploy --prebuilt --prod`。它需要环境变量 `VERCEL_TOKEN`（可选 `VERCEL_SCOPE` 指定团队）。
-**本机没有凭据时**：照常 push（CI 仍会校验构建），把日志的发布一行写成「已 push <sha>；未部署（本机缺 VERCEL_TOKEN）」并照常通知用户，不要为了绕过认证去改部署方式。
+没有 `deploy.sh` 这一步，也不需要本机有 Vercel 凭据。push 后 Vercel 会在 main 上起一个生产构建（约 30–90 秒），发布状态回写成 commit 的 check-run：
 
-部署完再等 CI workflow（约 40 秒）：
+```bash
+gh api repos/JacksonHe04/yoyi/commits/$(git rev-parse HEAD)/check-runs --jq '.check_runs[] | .name + " " + .status + " " + (.conclusion // "")'   # gh 在 ~/.local/bin/gh
+```
+
+看到 Vercel 那条 `completed success` 再往下；仍是 `in_progress` 就每 20 秒重查，最多等 5 分钟。5 分钟还没有成功（或失败），按 §3 的停止条件处理：提交保留，日志写「已 push <sha>；线上未更新（Vercel 构建未完成）」，**不要**改走 `deploy.sh` 硬发——那台机器没有凭据，绕过去只会造成两个产物漂移。
+
+`scripts/deploy.sh` 只在两种人手场景用：改了域名绑定/项目结构，或云端构建坏了需要立刻强发，且必须在有 vercel 登录态或 `VERCEL_TOKEN` 的机器上跑。
+
+再等 CI workflow（约 40 秒）：
 
 ```bash
 gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
@@ -288,7 +294,7 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 - 新增：<名称>（<日期>，证据 ②，一句话）
 - 刷新：<模型> T2V #3 1160 → #4 1155
 - 未收录：<线索>（原因：核不到总数 / 只有 demo）
-- 发布：已 push <sha>；deploy.sh 成功；线上验收 OK
+- 发布：已 push <sha>；Vercel 构建 completed；线上验收 OK
 ```
 
 日志与数据一起提交（`docs(track-runs)`）。
@@ -296,7 +302,7 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 ## 3. 停止条件
 
 - 自检报 error、构建失败 → **不提交不 push**，日志写清失败点。
-- `deploy.sh` 失败（多为 token 失效）→ 重试一次；仍失败保留提交并写「未部署（VERCEL_TOKEN）」，不要改走别的发布通道。
+- Vercel 构建失败或超时 → 先看 check-run 的日志链接定位（多是依赖或数据体积），修完重推一次；仍失败保留提交并写「线上未更新（Vercel 构建失败）」，不要改走 `deploy.sh` 或别的发布通道。
 - CI workflow 失败 → 看 `gh run view --log-failed`，修完重推。
 - 当天没有可核验的新增或漂移 → 只写日志，不动数据集。
 - 涉及删除条目、改公开范围、改域名 → 停下来交给用户。
@@ -312,5 +318,5 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 - LMArena 镜像的「最新期」可能是**残缺快照**，采用前必须验：数一下票数为 0 的行（正常期应为 0 行），并抽查榜首的价格/上下文列是否还在。2026-11-06 期就是 167 行里 71 行零票、价格与上下文列空掉，而 Elo 和置信区间与 10-19 期逐字相同（说明是沿用旧值，不是新测）——这种期一律不刷新。
 - 镜像各期是**独立 URL**：`select#date-select` 的 option value 就是路径（`./` = 最新，`./2026-10-19/` = 该期）。要复核库内旧读数，直接抓对应期的 URL，比切下拉框稳。
 - 站是 `base: "./"` 的纯静态产物，路由走 hash（`#/…`），不依赖服务端 rewrite；线上一切 404 先查 `dist/` 里的路径而不是本地 dev。
-- `yoyi.inon.space` 的解析记录已在 Cloudflare 上生效（指向 Vercel edge），域名绑在 Vercel 项目上；换项目发布只要在 Vercel 侧挪域名，不必改 DNS。`deploy.sh` 只管发产物。
+- `yoyi.inon.space` 的解析记录在 Cloudflare 上（CNAME → `cname.vercel-dns.com`，仅 DNS），域名绑在 Vercel 项目 `yoyi` 上，项目又连着本仓的 main——所以日常只有 push 这一个动作。换项目发布只要在 Vercel 侧挪域名，不必改 DNS。
 - 视觉数字最容易串口径：MMMU-Pro 有 0-shot / 4-shot / Standard 10 之分，引用必须带口径。

@@ -1,10 +1,14 @@
 #!/usr/bin/env bash
-# 发布 YOYI 公开站到 Vercel，线上地址 https://yoyi.inon.space。
+# 手动发布 YOYI 公开站到 Vercel，线上地址 https://yoyi.inon.space。
+#
+# 平时不用跑：Vercel 项目 yoyi 连着 JacksonHe04/yoyi 的 main，push 即自动构建上线。
+# 这个脚本是兜底——改了域名绑定/项目结构，或云端构建挂了需要立刻强发时才用，
+# 且必须跑在有 vercel 登录态的机器上。
 #
 # 认证二选一：本机 `vercel login` 的登录态，或环境变量 VERCEL_TOKEN。
 # 可选：VERCEL_PROJECT（默认 yoyi）、VERCEL_SCOPE（团队 slug，留空即个人账号）。
 #
-# DNS 不在这里动：yoyi.inon.space 已有解析记录指向 Vercel edge（实测 76.76.21.164），
+# DNS 不在这里动：yoyi.inon.space 在 Cloudflare 上是一条 CNAME → cname.vercel-dns.com（仅 DNS），
 # 域名绑在 Vercel 项目上；换部署项目只需把域名从一个项目挪到另一个项目，Cloudflare 不用改。
 set -euo pipefail
 cd "$(dirname "$0")/.."
