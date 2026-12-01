@@ -85,7 +85,7 @@ redirects/              历史改名站的跳转 stub
 2. 写 `models-unified.json`，同步 `headline` / `verdict` / `specs`，推 `WINDOW` 与日期守卫。
 3. `check_data.py` 必须 0 error，`pnpm build` 必须过。
 4. 一次提交带上数据、`track-runs/<yy-mm-dd>.md` 运行日志与 `package.json` 的版本号。
-5. push 到 `main` 触发 GitHub Actions：构建 `dist/` → 发布 GitHub Pages。
+5. `git push origin main` 留痕，再跑 `bash scripts/deploy.sh` 把 `dist/` 发到 Cloudflare Pages。
 6. 线上验收：首页总数、读数日期、榜单首位与站点版本徽章。
 
 失败就停在失败那一步，写进当天日志，不拿昨天的读数冒充今天。

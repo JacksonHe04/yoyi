@@ -1,6 +1,6 @@
 ---
 name: yoyi-track-daily
-description: YOYI Track（公开的多模态行业追踪站）的每日更新全流程：抓第三方榜单 → 逐条核验 → 写入 src/data/models-unified.json → 同步 headline/verdict/specs → 自检 → 分批 commit/push → Pages 线上验收 → 写运行日志。用户说"更新行业追踪""YOYI track 更新一下""把新模型补进追踪""榜单读数刷一下"，或每日 02:00 的定时任务触发时使用。也负责视觉理解分类的收录口径（有视觉输入就算，不限于视觉专模）。
+description: YOYI Track（公开的多模态行业追踪站）的每日更新全流程：抓第三方榜单 → 逐条核验 → 写入 src/data/models-unified.json → 同步 headline/verdict/specs → 自检 → 分批 commit/push → deploy.sh 发布 → 线上验收 → 写运行日志。用户说"更新行业追踪""YOYI track 更新一下""把新模型补进追踪""榜单读数刷一下"，或每日 02:00 的定时任务触发时使用。也负责视觉理解分类的收录口径（有视觉输入就算，不限于视觉专模）。
 ---
 
 # YOYI Track 每日更新
@@ -8,7 +8,7 @@ description: YOYI Track（公开的多模态行业追踪站）的每日更新全
 每天把这份公开数据集往前推一格：**新增发布 + 刷新读数 + 核验 + 发布上线**。全流程要能无人值守跑，所以每一步都有可回退的中间态和明确的停止条件。
 
 站点根目录 `/Users/sandai/Sand/Codes/yoyi-track`（下称仓根，脚本都按自身位置推导它，不必 cd）。
-线上 `https://yoyi.inon.space/`，push 到 `main` 由 `.github/workflows/deploy.yml` 构建发布，**没有手工发布这一步**。
+线上 `https://yoyi.inon.space/`。发布两步：`git push origin main`（留痕）+ `bash scripts/deploy.sh`（发 Cloudflare Pages）。仓里的 `.github/workflows/ci.yml` 只做数据自检与构建校验，不负责上线。
 
 本仓是公开仓：任何内部数据、内部域名、同事姓名都不许进来（详见仓根 `AGENTS.md` 的红线）。
 
@@ -257,9 +257,13 @@ corepack pnpm build 2>&1 | tail -n 25    # 必须成功（prebuild 会自动重�
 
 ```bash
 git push origin main
+bash scripts/deploy.sh            # 发 Cloudflare Pages；首次会自动建 yoyi 项目
 ```
 
-push 即触发 Pages 部署。等 workflow 结束（约 40 秒）：
+`deploy.sh` 会重跑一次构建（含数据自检）。它需要 Cloudflare 凭据：本机 `wrangler` 登录态，或环境变量 `CLOUDFLARE_API_TOKEN`（可加 `CLOUDFLARE_ACCOUNT_ID` 跳过账号探测）。
+**本机没有凭据时**：照常 push（CI 仍会校验构建），把日志的发布一行写成「已 push <sha>；未部署（本机缺 Cloudflare 凭据）」并照常通知用户，不要为了绕过认证去改部署方式。
+
+部署完再等 CI workflow（约 40 秒）：
 
 ```bash
 gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
@@ -284,7 +288,7 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 - 新增：<名称>（<日期>，证据 ②，一句话）
 - 刷新：<模型> T2V #3 1160 → #4 1155
 - 未收录：<线索>（原因：核不到总数 / 只有 demo）
-- 发布：已 push <sha>；Pages 部署 success；线上验收 OK
+- 发布：已 push <sha>；deploy.sh 成功；线上验收 OK
 ```
 
 日志与数据一起提交（`docs(track-runs)`）。
@@ -292,7 +296,8 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 ## 3. 停止条件
 
 - 自检报 error、构建失败 → **不提交不 push**，日志写清失败点。
-- workflow 失败 → 看 `gh run view --log-failed`，修完重推；仍失败就保留本地提交并在日志写「发布未完成」。
+- `deploy.sh` 失败（多为凭据过期）→ 重试一次；仍失败保留提交并写「未部署（Cloudflare 凭据）」，不要改走别的发布通道。
+- CI workflow 失败 → 看 `gh run view --log-failed`，修完重推。
 - 当天没有可核验的新增或漂移 → 只写日志，不动数据集。
 - 涉及删除条目、改公开范围、改域名 → 停下来交给用户。
 
@@ -306,5 +311,6 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 - ego 的 page **没有 `setViewport`**，调用即抛错；验收截图用默认视口即可。
 - LMArena 镜像的「最新期」可能是**残缺快照**，采用前必须验：数一下票数为 0 的行（正常期应为 0 行），并抽查榜首的价格/上下文列是否还在。2026-11-06 期就是 167 行里 71 行零票、价格与上下文列空掉，而 Elo 和置信区间与 10-19 期逐字相同（说明是沿用旧值，不是新测）——这种期一律不刷新。
 - 镜像各期是**独立 URL**：`select#date-select` 的 option value 就是路径（`./` = 最新，`./2026-10-19/` = 该期）。要复核库内旧读数，直接抓对应期的 URL，比切下拉框稳。
-- 站是 `base: "./"` 的静态产物，资源必须走相对路径；线上一切 404 先查 `dist/` 里的路径而不是本地 dev。
+- 站是 `base: "./"` 的静态产物，Pages 子路径和自有域名根路径都能跑；线上一切 404 先查 `dist/` 里的路径而不是本地 dev。
+- Cloudflare Pages 的自定义域名要在 dashboard/API 绑一次（`yoyi.inon.space`），`deploy.sh` 只管传产物，不建 DNS 记录。
 - 视觉数字最容易串口径：MMMU-Pro 有 0-shot / 4-shot / Standard 10 之分，引用必须带口径。

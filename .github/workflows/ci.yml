@@ -1,18 +1,12 @@
-name: Deploy YOYI Track to GitHub Pages
+name: CI
 
 on:
   push:
     branches: [main]
-  workflow_dispatch:
+  pull_request:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
 
 jobs:
   build:
@@ -36,22 +30,14 @@ jobs:
       - name: Install
         run: pnpm install --frozen-lockfile
 
-      # prebuild：数据自检（check_data.py）+ 生成订阅快照（make_feed.py）
+      # prebuild：数据自检（check_data.py，0 error 才继续）+ 生成订阅快照（make_feed.py）
       - name: Build
         run: pnpm build
 
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Guard internal references
+        run: |
+          set -e
+          if grep -rniE "baidu-int|popo\.|如流" src public scripts track-runs index.html; then
+            echo "internal reference found — this is a public repo"; exit 1
+          fi
+          echo "clean"
