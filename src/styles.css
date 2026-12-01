@@ -1,0 +1,83 @@
+/* ============================================================
+   YOYI · 多模态行业追踪 — 全局基座
+
+   样式主体已经全部迁到 Tailwind 工具类（token 在 tailwind.css 的 `@theme static`，
+   其余在各自组件的 className 里）。这里只留「工具类表达不了、或者每页都必须一样」
+   的那一层，一共 8 条规则：
+
+   - 盒模型与文本渲染的全局基线（box-sizing、apple 字号自适应、字体平滑）
+   - body 的纸色底与正文默认字族/字号/行高
+   - a 的默认形态：正文色、无下划线（hover 的标记由各组件自己给）
+   - ::selection（选中态是纸上的另一层墨，不是系统默认蓝）
+   - :focus-visible（键盘可达性，2px 朱色 + offset 2px）
+   - h1 / h2 的默认排版（标题是行内唯一用衬线的地方，§6.2）
+   - prefers-reduced-motion 下关掉一切动效（§8.2）
+
+   设计纪律（改之前先读）：
+   1. 只有一套暖纸色。不做暗色模式（§12）。
+   2. 页面里没有任何渐变；圆角只保留在极小徽章上（2px），
+      一切「卡」退化为线 + 留白（§6.3）。
+   3. 朱色 seal 只表达一件事：这条有依据。
+      出现位置：证据标记 ①、active、hover 竖标、主操作、focus 环。
+   4. 板块之间是 1px 通栏线，像纸上的横线（§6.4）。
+   5. 动效 200ms、位移 ≤ 4px，prefers-reduced-motion 下全关（§8.2）。
+
+   色 / 字族 / 尺度的唯一来源是 tailwind.css 的 `@theme static`：这里一律引用
+   主题变量（--color-*、--font-*），不要再定义一份，否则两处会慢慢漂。
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font: 400 15px/1.75 var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+::selection {
+  background: #e3dcc9;
+  color: var(--color-ink);
+}
+/* 焦点可见：2px 朱色 + offset 2px（§8.2） */
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-seal);
+  outline-offset: 2px;
+}
+/* ── 抬头：标题是行内唯一用衬线的地方 ───────────── */
+h1 {
+  font-family: var(--font-serif);
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  margin: 0;
+  line-height: 1.3;
+}
+h2 {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0;
+}
+@media (max-width: 760px) {
+  h1 {
+    font-size: 27px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

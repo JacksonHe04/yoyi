@@ -1,0 +1,86 @@
+/* ============================================================
+   YOYI · Tailwind CSS v4 入口
+
+   视觉系统的唯一事实源在这里：品牌 token 全部落进 `@theme`，
+   组件用工具类引用它们（bg-paper / text-ink-2 / border-rule …）。
+   依据：docs/brand.md §6 视觉系统 / §7 标志系统 / §8 交互细节 / §12 明确不做。
+
+   纪律（改之前先读这几条）：
+   1. 只有一套暖纸色。不做暗色模式（§12）。
+   2. 页面里没有任何渐变；圆角只保留在极小徽章上（2px），
+      一切「卡」退化为线 + 留白（§6.3）。
+   3. 朱色 seal 只表达一件事：这条有依据。
+   4. 板块之间是 1px 通栏线，像纸上的横线（§6.4）。
+   5. 动效 200ms、位移 ≤ 4px，prefers-reduced-motion 下全关（§8.2）。
+
+   为什么 `@theme static`：不加 static 时 Tailwind 会按用量摇树，
+   没被工具类引用的变量不会输出，迁移期间 legacy CSS 里的
+   `var(--paper)` 就可能在生产包里失效。static 保证全量输出。
+   ============================================================ */
+
+/* 层序：legacy（历史 styles.css）必须排在 utilities 下面，
+   否则未分层的旧样式（哪怕只是 `a { color: inherit }`）会压过工具类，
+   迁移永远不生效。@layer 语句必须在所有 @import 之前。 */
+@layer theme, legacy, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "./styles.css" layer(legacy);
+
+@theme static {
+  /* ── 色（§6.1）───────────────────────── */
+  --color-paper: #f6f3ea; /* 页面底 */
+  --color-surface: #fcfaf4; /* 侧栏、极少量面 */
+  --color-ink: #1a1d1b; /* 正文 */
+  --color-ink-2: #4b5350; /* 次级文字 */
+  --color-ink-3: #636a65; /* 元信息、日期；纸色底 5.0:1（2026-11-05 从 #858b86 提深） */
+  --color-rule: #d8d2c2; /* 主分隔线 1px */
+  --color-line: #e4dfd2; /* 细分隔线 */
+  --color-seal: #b3372b; /* 唯一强调色：有依据 */
+  --color-dusk: #2e3b4e; /* 靛青：停服 / 已归档，≤1% */
+  --color-gilt: #b08a4a; /* 金：仅 1px 线，标记官方 / 已核实，≤1% */
+  --color-wash: #f1ede2; /* 表格行 hover（§6.3） */
+  --color-select: #e3dcc9; /* ::selection 底色 */
+
+  /* ── 状态色（brand §6.1：不借朱色）──────── */
+  --color-status-ok: #4e7355; /* 可用 / 通过 */
+  --color-status-warn: #8a6100; /* 缺证据 / 待补 */
+  --color-status-err: #8c3b32; /* 不可用 / 失败（只做文字与细线） */
+  --color-status-muted: #858b86; /* 未开始 / 已归档 */
+
+  /* 媒体查看器（视频 / 灯箱）的深底：不做暗色主题，只是让画面不被纸色干扰 */
+  --color-media: #0b1020;
+  --color-media-deep: #050816;
+  --color-media-ink: #e8eaee;
+
+  /* ── 字体（§6.2）─────────────────────── */
+  --font-sans: "PingFang SC", "Source Han Sans SC", -apple-system,
+    BlinkMacSystemFont, "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif: "Songti SC", "STSong", "Source Han Serif SC", "Noto Serif CJK SC",
+    "Noto Serif SC", "SimSun", Georgia, serif;
+  --font-serif-latin: "EB Garamond", "Source Serif 4", Georgia, serif;
+
+  /* ── 版式（§6.3）中文正文 28–32 字/行 ── */
+  --text-body: 15px;
+  --text-body--line-height: 1.75;
+  --text-meta: 12.5px;
+  --text-meta--line-height: 1.6;
+  --text-small: 13px;
+  --text-nav: 14px;
+
+  /* ── 尺度 ────────────────────────────── */
+  --container-measure: 30em; /* 正文栏上限（附录 A.3 全站唯一） */
+  --spacing-rail: 232px; /* 左栏宽度 */
+  --spacing-topbar: 48px; /* 全局顶栏高度：所有页面同一根线，侧栏 logo 区同高 */
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace; /* 代码/占位符，和旧 CSS 逐字一致 */
+  --radius-badge: 2px; /* 唯一允许的圆角 */
+  --ease-paper: ease; /* §8.2 动效曲线：200ms ease */
+}
+
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* 灯箱淡入。只在这里放 keyframes，组件里用 arbitrary animation 引用：
+   计算样式快照不比对 animation-*，漏掉不会报错，所以要显式保住。 */
+@keyframes lb-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
