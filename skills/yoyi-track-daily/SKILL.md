@@ -1,0 +1,310 @@
+---
+name: yoyi-track-daily
+description: YOYI Track（公开的多模态行业追踪站）的每日更新全流程：抓第三方榜单 → 逐条核验 → 写入 src/data/models-unified.json → 同步 headline/verdict/specs → 自检 → 分批 commit/push → Pages 线上验收 → 写运行日志。用户说"更新行业追踪""YOYI track 更新一下""把新模型补进追踪""榜单读数刷一下"，或每日 02:00 的定时任务触发时使用。也负责视觉理解分类的收录口径（有视觉输入就算，不限于视觉专模）。
+---
+
+# YOYI Track 每日更新
+
+每天把这份公开数据集往前推一格：**新增发布 + 刷新读数 + 核验 + 发布上线**。全流程要能无人值守跑，所以每一步都有可回退的中间态和明确的停止条件。
+
+站点根目录 `/Users/sandai/Sand/Codes/yoyi-track`（下称仓根，脚本都按自身位置推导它，不必 cd）。
+线上 `https://jacksonhe04.github.io/yoyi-track/`，push 到 `main` 由 `.github/workflows/deploy.yml` 构建发布，**没有手工发布这一步**。
+
+本仓是公开仓：任何内部数据、内部域名、同事姓名都不许进来（详见仓根 `AGENTS.md` 的红线）。
+
+## 0. 铁律（违反就停）
+
+1. **宁缺勿错**：核不到一手/第三方可复核来源的条目，不写。宁可当天少一条，也不让数据集出现假名次。
+2. **证据分级不可混**：① 第三方榜可复核 ② 厂商自评/自建 benchmark ③ 只有 demo/通稿。同一段话里不许把 ② 说成 ①。
+3. **改了数字就同步文案**：`benchmarks` 里的名次一变，`headline`、`verdict`、`specs` 里所有旧名次必须一起改。否则同一页自相矛盾，这是最容易漏的一步。
+4. **没变化就不提交**：只写运行日志。
+5. **不碰别人的改动**：`git status` 里不属于本流程的文件一律不加、不还原。
+6. **提交前扫一遍**：`git diff --cached` 里出现内部域名、内部工具名、同事姓名，立刻停手。
+
+## 0.1 上下文预算（定时任务必读）
+
+- **禁止 `Read` 截图**（`/tmp/yoyi-*.png`）。一张图 ≈ 6 万 token，进来一次就逼出一次压缩；
+  验收改用 ego 取 DOM 文本做断言（条目数、读数日期、目标条目是否可搜到）。
+- **禁止整文件 `Read` `models-unified.json`**（已 346 条）。只允许这类摘要查询：
+  ```bash
+  python3 -c "import json;d=json.load(open('src/data/models-unified.json'));print(len(d))"
+  python3 -c "import json;d=json.load(open('src/data/models-unified.json'));print([m['id'] for m in d if m['id'] in {'<候选1>','<候选2>'}])"
+  ```
+- **TSV 只打印差异**，不打印全表：用 `scripts/aa_diff.py`，它只输出 `NEW`（JSON 里没有）和 `DRIFT`（Elo 或名次变了）两类行，
+  默认最多 40 行（脚本在本技能的 `scripts/` 下，路径自己推导，无需 `--json`）：
+  ```bash
+  S=skills/yoyi-track-daily/scripts
+  python3 $S/aa_parse.py /tmp/yoyi-aa.txt > /tmp/yoyi-aa.tsv
+  python3 $S/aa_diff.py /tmp/yoyi-aa.tsv
+  ```
+  `aa_diff.py` 按模型名归一化匹配 JSON 条目；`SAME` 行只在 `--all` 时出现（调试用）。Silent 榜不参与比对。
+  它只做字面匹配，AA 改过名的行（`Kling 3.0 1080p (Pro)` ↔ `Kling Video v3.0 Pro`、`MiniMax H3 (768p)`）
+  与 Fast/Lite/Turbo 这类变体都会报 `NEW`，必须人工确认是同一型号还是新增。
+- **网页/搜索只取结论行**：AA 页面、厂商页先把 `innerText` 落到 `/tmp`，再用 `grep -E` 抓「模型名/日期/名次」，
+  不要把整页粘进上下文。
+- **ego-browser 合并成一次调用**：每次调用都会带回约 10k 字符的使用说明，三张榜 + 两个验收页写在同一个脚本里跑完。
+
+## 0.2 定时任务（prompt 只有一句，细节全在本文件）
+
+每天 02:00 的定时任务只说「执行 yoyi-track-daily 技能」。**不要指望 prompt 里带流程、口径或坑**，全部按本文件执行：
+
+- 开工前读 `references/data-contract.md`（字段、枚举、证据分级）与 `references/sources.md`（榜单地址、抓取方式、已知坑）。
+- 流程 = §2 逐节做完；红线 = §0；收尾 = §3 停止条件。
+- 跑完按下面格式回报（**不超过 8 行**，不许贴 JSON、TSV、页面全文）：
+
+  ```
+  新增 3 条：<名称>（<日期>，证据 ②）；…
+  刷新 5 条：<模型> T2V #3 → #4
+  未收录：<线索>（核不到总数 / 只有 demo）
+  发布：已 push <sha> / 未发布（原因）
+  线上验收：通过 / 失败（断言项）
+  ```
+
+- 无事可做时也只回两行：「无新增无漂移；已写运行日志 YY-MM-DD」。
+
+## 1. 视觉理解的收录口径
+
+**判据是「有没有视觉输入能力」，不是「是不是视觉专模」。**
+
+- 文本为主、但能吃图/视频/屏幕的多模态模型**全部算**：GPT 系列、Claude 系列、Gemini 系列、Grok、Kimi、GLM、Qwen、Step、Seed、Meta、MiniMax 等。
+- 只有纯文本、没有图像输入的，不算。
+- 收录时至少要有一种可核验的视觉读数（MMMU-Pro / CharXiv / Chartography / LVBench / OCRBench / 自建视觉评测），或明确写「无视觉读数」并把证据降到 ③。
+- 覆盖检查：同一代里如果只收了开源小模型、没收藏闭源主力，视为本分类不完整，当次要补。
+
+## 1.1 收录口径（2026-11-06 定）
+
+- **范围**：发布月 ≥ 2025-01 的模型都要入档。**2026-11-18 起门槛再降**：不要求先上榜、也不要求读数齐全，
+  只要存在**官方发布物**（官方博客 / 模型页 / 官方文档 / arXiv / GitHub / HF 模型卡）就收。
+- **唯一不收**：只有二手媒体报道、官方没有任何发布物的传闻（「内部演示」「据悉将发」「即将上线」）。
+  这类写进运行日志的「未收录」，等官方页出来再入档。
+- **细节可以缺**：日期只到月就写 `YY-MM-01` 并在 `note` 写「月精度」；没有读数就不写 `benchmarks`，
+  `evidence` 降为 `["③"]`，`note` 写「待下一轮核」——**后续每日任务的职责就是把欠账补上**，不是反复重新发现。
+- **预览版**：有官方发布物就收，`note` 写明 preview / 开放范围（如 trusted-tester、waitlist），不要因此跳过。
+- **粒度**：一族一条。变体（4B/9B、Ultra/Fast、Instruct/Tencent Cloud、max/high、Pro/Lite）不单独建条目，
+  但必须在 `note` 里写清其它档位的读数；主行取榜上的默认/主档。
+- **只收能对上号的**：榜单名对不上具体型号（如 `Kling 3.0 1080p (Pro)` ↔ `Kling Video v3.0 Pro`）时人工确认；
+  确认不了就不建条目，写进运行日志的「未收录」。
+- **机构**：org 不确定的不建条目；新机构要同时补 `teams.json`（kind ∈ 大厂/创业/高校，region ∈ 国内/国外）。
+- **文本**：自动入档的条目 `assessed: false`，`verdict` 只写可核事实（官方口径要标「厂商自评」），不写判断；后续有人核过再改 true。
+
+### 1.1.1 每个方向的最低覆盖义务（2026-11-18）
+
+每次运行在「新增」之外，必须按方向做一次缺口检查，不能只追当天发布：
+
+- **世界模型三方向**（realtime / three-d / jepa）：至少确认当期没有整代缺失；jepa 这类薄方向允许收录 arXiv
+  一手模型（不需要产品化），但「方法 / 复现库」不入模型库。
+- **团队**：不允许只靠新增模型被动带出。每次运行扫一遍当期发布方的机构名单，缺的机构直接补 `teams.json`，
+  即使它还没有入档模型。
+- **评测集**：每月至少扫一次新 benchmark（arXiv cs.CV / cs.GR 的 benchmark 类论文、Papers with Code 新榜），
+  已饱和或被新版取代的旧榜在 `note` 里标注，不删除。
+- **信息推荐**：按 `references/sources.md` 的固定信息源清单周期性挑选，不靠手工回忆。
+
+## 1.2 排名口径（UI）
+
+- 排名门槛 `MIN_BOARDS_FOR_RANK = 1`：有榜单成绩就进位次，单榜的波动用徽章的「N 榜」提示。
+- **跨榜排序用百分位（rank/total），不用名次原值**：27 行榜的第 1 名和 167 行榜的第 1 名不是同一个量级，
+  直接平均会把小榜放大、大榜压扁。徽章显示「前 X%」，详情页显示平均百分位。
+- **只让主榜参与排序**（`isRankableBoard`，2026-11-18）：百分位只在「同一把尺」上成立，下面几类只作读数、不进排序——
+  - `Silent` 榜（AA 图生视频 / 文生视频的无声池，81 行、含大量 2025 老模型）：和有声主榜不是同一批参评者。
+    只有 Silent 读数的模型（如 Kling 2.5 Turbo、Grok Imagine Video）不再有名次徽章，`note` 里写清原因。
+  - `A / B` 合并行（如 `AA 图生视频 / 文生视频`）：没有单一分母，百分位无意义。
+  - `评测·子维度`（如 `StreamEval 世界生成·画质/连续性/指令跟随`）：只取 `·综合` 那一行，避免同一评测按维度重复计入。
+  - DesignArena 只取总榜，子类（人物、风景）与总榜是同一批设计模型。
+  新增榜单标签时先判断它属于主榜还是变体/子维度；拿不准就按「不参与排序」处理，并在日志里写明。
+- **通用智力指数不参与视觉排名**：AA Intelligence Index 只能作 metric 记录，不能带 rank/total 混进 vision 的榜单表现。
+  同理，跨锚点/跨站（LMArena vs AA）的 Elo 不许混在同一个 evalId 下平均。
+
+## 2. 每次运行的顺序
+
+### 2.0 读现状（只读）
+
+```bash
+cd /Users/sandai/Sand/Codes/yoyi-track
+python3 - <<'EOF'
+import json, collections
+d=json.load(open('src/data/models-unified.json'))
+print('entries', len(d))
+for x in sorted(d, key=lambda m: m['date'])[-12:]:
+    print(x['date'], x['category'], x['id'])
+print(collections.Counter(x['category'] for x in d))
+EOF
+git log --oneline -3
+git status --short
+```
+
+记下三个数：条目总数、各类目数量、最新 `date`。**这三个数就是本次的基线**，发布后要对得上。
+
+接着跑覆盖审计（每个方向：证据①却无榜行、完全没有榜行、能进排名的条数）：
+
+```bash
+python3 - <<'EOF'
+import json, collections
+d=json.load(open('src/data/models-unified.json'))
+def n(x): return len([b for b in (x.get('benchmarks') or []) if (b.get('rank') or 0)>0 and (b.get('total') or 0)>1])
+for cat in ['video-gen','image-gen','vision','realtime','three-d','jepa']:
+    ms=[m for m in d if m['category']==cat]
+    c=collections.Counter(n(m) for m in ms)
+    print(cat, len(ms), 'ranked', sum(v for k,v in c.items() if k), '| no-row', c[0])
+EOF
+```
+
+**判据**：某方向「ranked / 总数」低于 1/3，就说明榜没有被完整收进来，按 2.1 重抓、按 1.1 补条目。
+
+### 2.1 抓榜单
+
+```bash
+cd /Users/sandai/Sand/Codes/yoyi-track/skills/yoyi-track-daily
+~/.local/bin/ego-browser nodejs < scripts/aa_boards.mjs > /tmp/yoyi-aa.txt 2>&1
+python3 scripts/aa_parse.py /tmp/yoyi-aa.txt > /tmp/yoyi-aa.tsv
+```
+
+`aa_boards.mjs` 会依次打开 AA 的文生 / 图生 / 视频编辑三张榜，**每页等 7 秒再整页取 innerText**（首屏只渲染 21 行，不等就少一半）。
+
+`/tmp/yoyi-aa.tsv` 的列：`board  rank  elo  samples  price  released  model`。**不要整表打印**，
+回仓根跑 `python3 skills/yoyi-track-daily/scripts/aa_diff.py /tmp/yoyi-aa.tsv` 拿差异行（NEW / DRIFT）；只有需要核验某一行时才 `grep` 那一行。
+
+图像侧另有两张主榜（`/image/arena` 是投票页，没有表格）：
+
+```bash
+~/.local/bin/ego-browser nodejs < scripts/aa_image_boards.mjs > /dev/null 2>&1
+python3 scripts/aa_image_parse.py /tmp/yoyi-aa-image-t2i.txt t2i > /tmp/yoyi-aa-image-t2i.tsv
+python3 scripts/aa_image_parse.py /tmp/yoyi-aa-image-edit.txt edit > /tmp/yoyi-aa-image-edit.tsv
+```
+
+视频与图像的读数写回统一走 **`scripts/apply_aa.py --date YY-MM-DD`**（先 `--dry-run` 看 dirty 行和未命中文案）：
+
+- 条目映射在脚本顶部的 `VIDEO_ROWS` / `IMAGE_ROWS`，**新增条目必须同时补映射**，否则它的读数永远是旧的；
+- `total` 取当日 TSV 的行数（不再写死 106/77 或 108/79），榜面行数变了自动跟上；
+- 脚本会把 headline / verdict / specs / tags 里成对出现的 (名次, 分数) 一起改掉，改完仍要对「文案里还剩的旧分数」做一遍断言（见 2.5）。
+
+变体（4B / 9B、Ultra / Fast、Instruct / Tencent Cloud、max / high）在榜上分行，**按档位精确匹配**，不要合并。
+
+视觉方向有两张第三方榜：AA 的 MMMU-Pro（客观准确率，27 个模型）和 LMArena 视觉（盲测 Elo，167 个模型）。
+
+LMArena 官方 `arena.ai` 被 Cloudflare 按 IP 拦截，走镜像 `https://aitntnews.com/arena/vision/`：
+表格第一列前三行是奖牌 🥇🥈🥉（要映射成 1/2/3），模型单元格是「名称 + 机构 + 许可」，
+同一模型的高低档分行（`(High)/(Max)/(xHigh)`）——**每个条目只取最好的一档，把档位写进 note**。
+镜像页面有快照日期（如 2026-10-19），`date` 用快照日，`total` 用当期行数；note 必须写「镜像读数」。
+
+MMMU-Pro 的数据在图表里（无表格）：
+
+```bash
+~/.local/bin/ego-browser nodejs < scripts/aa_mmmu_rows.mjs > /tmp/yoyi-mmmu.json
+```
+
+它输出 `rank/name/score`（按分数降序，27 个模型）。**分母固定写 27**——这是 AA 实测的模型数，
+不是它跟踪的 302 个；不能拿 27 当「全量视觉模型榜」对外说。厂商自报的 MMMU-Pro（不同 shot / harness）不能和它混。`total` 用 27、`label` 用「MMMU-Pro（AA 独立评测）」。
+
+### 2.2 找新增
+
+按优先级：
+
+1. AA 榜单里 `released` 落在最近 7 天、且 JSON 里没有的模型（这是最高产的一路）。
+2. AA 模型页 `/models` 的最近发布列表（LLM/视觉），以及 `/models/releases/<slug>`。
+3. 各厂官方模型页：DeepMind `models/gemini/`、OpenAI、Anthropic、xAI、Kimi、智谱、Qwen、StepFun、字节 Seed、MiniMax、Meta。**只认官方页或官方博客**，二手聚合站只用来发现线索。
+4. 开源侧：HF 仓库的 `createdAt` / downloads / license（写进事实层）。
+5. 视觉理解分类：按第 1 节的口径扫一遍，缺哪一代就补哪一代。
+
+图像 / 视频的批量补录直接跑脚本（条目配置在脚本顶部的 `IMAGE` / `VIDEO` 列表）：
+
+```bash
+python3 skills/yoyi-track-daily/scripts/import_board_entries.py   # 追加条目，assessed=false；已存在的 id 会跳过
+```
+
+补完再跑一次 `apply_aa.py --date <当天>` 刷新已有条目，两个脚本不重叠：前者只新增，后者只刷新。
+
+### 2.3 逐条核验（写之前）
+
+每条必须能回答：
+
+- **日期**：公布日 vs 全面开放日分开写；`released` 用公布日，`date` 与 `released` 一致，文案里写清开放进度。
+- **名次**：榜名、第 N、共 M、Elo/分数、读数日期，五样齐全才写 `rank/total/score`；缺总数就只写 `metric/value`，别猜 M。
+- **口径**：厂商自评的数字进 `specs`/`benchmarks` 时必须带「厂商自评」；同一模型不同榜的数字不许混在一句话里。
+- **可用性**：闭源但只对部分人开放的（如某模型先给安全防御方），`availability.note` 必须写清，**不能因为 AA 有分数就写成「已可用」**。
+- **没核到**：写进 `note` 并标 ③，或干脆不写。
+
+### 2.4 写入
+
+- `src/data/models-unified.json`：数组，追加在末尾即可（列表按 `date` 排序）。
+- 字段与枚举见 `references/data-contract.md`；新机构要同时加到 `src/data/teams.json`（`kind` ∈ 大厂/创业/高校，`region` ∈ 国内/国外）。
+- 落盘格式：`json.dumps(data, ensure_ascii=False, indent=1)`，**文件末尾不要换行**，否则整个文件都是假 diff。
+- 新条目的 `fetched` 写运行当天（`YYYY-MM-DD`），`assessed: true`。
+
+### 2.5 自检
+
+```bash
+cd /Users/sandai/Sand/Codes/yoyi-track
+python3 scripts/check_data.py            # 必须 0 error；warning 要判断是不是本次引入的
+corepack pnpm build 2>&1 | tail -n 25    # 必须成功（prebuild 会自动重跑自检与订阅快照）；成功时不要打印完整日志
+```
+
+`check_data.py` 里的 `_today` 卡在某个日期时，**当天有新条目就把它改成运行当天**，否则规则 L 会拦下未来日期。
+
+检查三处一致性（这一步靠人眼，不靠脚本）：
+
+1. 每条被改的模型，`headline` 里的名次 == `benchmarks` 里的名次；
+2. `verdict` 里引用的对比数字（差多少 Elo、超过谁）与新读数自洽；
+3. `specs` 的「能力指标」行与 `benchmarks` 同源。
+
+### 2.6 提交
+
+- 按模块分批，**单次 diff < 1000 行**：读数刷新和新增条目分成两个 commit（JSON 用 indent=1，一个条目约 55 行）。
+- 全英文 message：`type(module): summary` + `-` 列表 + `Co-Authored-By`（规范见 `skills/sayless-git`）。
+- 只 `git add` 本流程改的文件。
+- 有数据改动时把 `package.json` 补丁位 +1：`npm version patch --no-git-tag-version`，一起提交。
+
+### 2.7 发布与验收
+
+```bash
+git push origin main
+```
+
+push 即触发 Pages 部署。等 workflow 结束（约 40 秒）：
+
+```bash
+gh run list -R JacksonHe04/yoyi-track --limit 1     # gh 在 ~/.local/bin/gh
+```
+
+必须是 `completed success`。然后必须用浏览器验一次线上（固定 space，自建 page 用完 `page.close()`）：
+
+- 首页：条目总数、读数日期、六个方向的数量与最近三条；
+- `#/models/vision`：本次新增的条目能搜到、徽章（开源/闭源/待确认）正确；
+- 用 `page.evaluate` 取 `innerText` 做断言（如「条目总数 346」「26-11-28」「某模型名」是否出现），
+  **断言结果只打一行 PASS/FAIL，不要打印页面全文**；
+- 截图存 `/tmp/yoyi-<日期>.png` 供人类查看，**不要 `Read` 这张图**；需要贴给用户看时只给文件路径。
+
+### 2.8 写运行日志
+
+`track-runs/YY-MM-DD.md`，一屏以内：
+
+```md
+# 2026-12-01
+
+- 基线 → 结果：346 → 349 条（视觉 55 → 58）
+- 新增：<名称>（<日期>，证据 ②，一句话）
+- 刷新：<模型> T2V #3 1160 → #4 1155
+- 未收录：<线索>（原因：核不到总数 / 只有 demo）
+- 发布：已 push <sha>；Pages 部署 success；线上验收 OK
+```
+
+日志与数据一起提交（`docs(track-runs)`）。
+
+## 3. 停止条件
+
+- 自检报 error、构建失败 → **不提交不 push**，日志写清失败点。
+- workflow 失败 → 看 `gh run view --log-failed`，修完重推；仍失败就保留本地提交并在日志写「发布未完成」。
+- 当天没有可核验的新增或漂移 → 只写日志，不动数据集。
+- 涉及删除条目、改公开范围、改域名 → 停下来交给用户。
+
+## 4. 常见坑
+
+- AA 的真实路径是 `/video/leaderboard/{text-to-video,image-to-video,video-editing}`；`/arena`、`/most-recent` 都是 404。
+- AA 榜单分「有音频」和「Silent」两套，参评总数不同（31/29/10 vs 81），**不能互相换算名次**。
+- 1000 分在 AA 是锚点常数，不是实测 Elo，写的时候要注明。
+- `ego-browser` 不转发环境变量，URL 必须内联在脚本里；`taskSpace()` 返回 Promise，要 `await`。
+- `ego-browser` 把脚本的 `console.log` 转发到 **stderr**：`> /tmp/x.txt` 只会拿到空文件，必须 `> /tmp/x.txt 2>&1`。
+- ego 的 page **没有 `setViewport`**，调用即抛错；验收截图用默认视口即可。
+- LMArena 镜像的「最新期」可能是**残缺快照**，采用前必须验：数一下票数为 0 的行（正常期应为 0 行），并抽查榜首的价格/上下文列是否还在。2026-11-06 期就是 167 行里 71 行零票、价格与上下文列空掉，而 Elo 和置信区间与 10-19 期逐字相同（说明是沿用旧值，不是新测）——这种期一律不刷新。
+- 镜像各期是**独立 URL**：`select#date-select` 的 option value 就是路径（`./` = 最新，`./2026-10-19/` = 该期）。要复核库内旧读数，直接抓对应期的 URL，比切下拉框稳。
+- 站是 `base: "./"` 的静态产物，资源必须走相对路径；线上一切 404 先查 `dist/` 里的路径而不是本地 dev。
+- 视觉数字最容易串口径：MMMU-Pro 有 0-shot / 4-shot / Standard 10 之分，引用必须带口径。
