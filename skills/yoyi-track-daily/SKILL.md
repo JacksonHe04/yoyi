@@ -119,7 +119,7 @@ description: YOYI Track（公开的多模态行业追踪站）的每日更新全
 ### 2.0 读现状（只读）
 
 ```bash
-cd /Users/sandai/Sand/Codes/yoyi-track
+cd /Users/sandai/Sand/site/yoyi
 python3 - <<'EOF'
 import json, collections
 d=json.load(open('src/data/models-unified.json'))
@@ -153,7 +153,7 @@ EOF
 ### 2.1 抓榜单
 
 ```bash
-cd /Users/sandai/Sand/Codes/yoyi-track/skills/yoyi-track-daily
+cd /Users/sandai/Sand/site/yoyi/skills/yoyi-track-daily
 ~/.local/bin/ego-browser nodejs < scripts/aa_boards.mjs > /tmp/yoyi-aa.txt 2>&1
 python3 scripts/aa_parse.py /tmp/yoyi-aa.txt > /tmp/yoyi-aa.tsv
 ```
@@ -177,6 +177,19 @@ python3 scripts/aa_image_parse.py /tmp/yoyi-aa-image-edit.txt edit > /tmp/yoyi-a
 - `total` 取当日 TSV 的行数（不再写死 106/77 或 108/79），榜面行数变了自动跟上；
 - 脚本会把 headline / verdict / specs / tags 里成对出现的 (名次, 分数) 一起改掉，改完仍要对「文案里还剩的旧分数」做一遍断言（见 2.5）。
 
+`apply_aa` 只认「名次与分数紧邻」的写法，`AA 文生图 #83/118（936），26-11-28 读数`、`Elo 1170（第 2/40）`
+这类把参评总数也写进括号的形态它会漏（dry-run 里的 `LEFT` 只是其中一小部分）。所以**紧跟一步**：
+
+```bash
+python3 scripts/fix_stale_text.py --date YY-MM-DD --prev-date <上次刷新日> --dry-run   # 看 entries_changed
+python3 scripts/fix_stale_text.py --date YY-MM-DD --prev-date <上次刷新日>
+```
+
+它按**参评总数**反查该条目的榜行（39 文生视频 / 40 图生视频 / 12 视频编辑 / 118 文生图 / 87 图像编辑），
+改完再断言一遍：全库不应再有 `26-11-28 读数`，且文案里的 `#R/T（S）` 必须与 `benchmarks` 一致。
+换榜季（行数变了）要同步脚本顶部的 `TOTAL2LABEL`，否则它会安静地不改。剩下的历史快照引用（写成 `#R/108`、
+`#R/79` 并注明「26-11-11 读数」）是别档的当期记录，**不要**改成今天的数。
+
 变体（4B / 9B、Ultra / Fast、Instruct / Tencent Cloud、max / high）在榜上分行，**按档位精确匹配**，不要合并。
 
 视觉方向有两张第三方榜：AA 的 MMMU-Pro（客观准确率，27 个模型）和 LMArena 视觉（盲测 Elo，167 个模型）。
@@ -185,11 +198,19 @@ LMArena 官方 `arena.ai` 被 Cloudflare 按 IP 拦截，走镜像 `https://aitn
 表格第一列前三行是奖牌 🥇🥈🥉（要映射成 1/2/3），模型单元格是「名称 + 机构 + 许可」，
 同一模型的高低档分行（`(High)/(Max)/(xHigh)`）——**每个条目只取最好的一档，把档位写进 note**。
 镜像页面有快照日期（如 2026-10-19），`date` 用快照日，`total` 用当期行数；note 必须写「镜像读数」。
+**每期先跑体检脚本**再决定要不要刷新，别拿残缺快照覆盖旧读数：
+
+```bash
+~/.local/bin/ego-browser nodejs < scripts/lmarena_check.mjs > /tmp/yoyi-lma.json 2>&1
+```
+
+它只回一行：期次、行数、零票行数、价格列空行数、前三行摘要。**零票行 > 0 或价格列大量为空 → 当期不采用**，
+在 eval-sets 的 `note` 里写「复核最新期为残缺快照」，读数继续沿用上一期。
 
 MMMU-Pro 的数据在图表里（无表格）：
 
 ```bash
-~/.local/bin/ego-browser nodejs < scripts/aa_mmmu_rows.mjs > /tmp/yoyi-mmmu.json
+~/.local/bin/ego-browser nodejs < scripts/aa_mmmu_rows.mjs > /tmp/yoyi-mmmu.json 2>&1
 ```
 
 它输出 `rank/name/score`（按分数降序，27 个模型）。**分母固定写 27**——这是 AA 实测的模型数，
@@ -233,7 +254,7 @@ python3 skills/yoyi-track-daily/scripts/import_board_entries.py   # 追加条目
 ### 2.5 自检
 
 ```bash
-cd /Users/sandai/Sand/Codes/yoyi-track
+cd /Users/sandai/Sand/site/yoyi
 python3 scripts/check_data.py            # 必须 0 error；warning 要判断是不是本次引入的
 corepack pnpm build 2>&1 | tail -n 25    # 必须成功（prebuild 会自动重跑自检与订阅快照）；成功时不要打印完整日志
 ```

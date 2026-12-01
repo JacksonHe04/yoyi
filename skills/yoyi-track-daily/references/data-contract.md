@@ -1,12 +1,12 @@
 # YOYI 数据契约
 
-数据文件：`core/yoyi/src/data/`
+数据文件：仓根 `src/data/`
 - `models-unified.json` — 模型条目数组（唯一主表，目录字段已合并进来）
 - `teams.json` — 机构
 - `eval-sets.json` — 评测集
 - `sources.json` — 信源
 
-类型定义：`core/yoyi/src/types/index.ts`。**改字段先改这里**，再改数据。
+类型定义：`src/types/index.ts`。**改字段先改这里**，再改数据。
 
 ## 条目字段
 
