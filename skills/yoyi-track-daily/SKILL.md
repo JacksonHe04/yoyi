@@ -7,8 +7,8 @@ description: YOYI Track（公开的多模态行业追踪站）的每日更新全
 
 每天把这份公开数据集往前推一格：**新增发布 + 刷新读数 + 核验 + 发布上线**。全流程要能无人值守跑，所以每一步都有可回退的中间态和明确的停止条件。
 
-站点根目录 `/Users/sandai/Sand/Codes/yoyi-track`（下称仓根，脚本都按自身位置推导它，不必 cd）。
-线上 `https://yoyi.inon.space/`。发布两步：`git push origin main`（留痕）+ `bash scripts/deploy.sh`（发 Cloudflare Pages）。仓里的 `.github/workflows/ci.yml` 只做数据自检与构建校验，不负责上线。
+站点根目录 `/Users/sandai/Sand/site/yoyi`（下称仓根，脚本都按自身位置推导它，不必 cd）。
+线上 `https://yoyi.inon.space/`。发布两步：`git push origin main`（留痕）+ `bash scripts/deploy.sh`（发 Vercel）。仓里的 `.github/workflows/ci.yml` 只做数据自检与构建校验，不负责上线。
 
 本仓是公开仓：任何内部数据、内部域名、同事姓名都不许进来（详见仓根 `AGENTS.md` 的红线）。
 
@@ -257,11 +257,11 @@ corepack pnpm build 2>&1 | tail -n 25    # 必须成功（prebuild 会自动重�
 
 ```bash
 git push origin main
-bash scripts/deploy.sh            # 发 Cloudflare Pages；首次会自动建 yoyi 项目
+bash scripts/deploy.sh            # 发 Vercel；首次会自动 link 名为 yoyi 的项目
 ```
 
-`deploy.sh` 会重跑一次构建（含数据自检）。它需要 Cloudflare 凭据：本机 `wrangler` 登录态，或环境变量 `CLOUDFLARE_API_TOKEN`（可加 `CLOUDFLARE_ACCOUNT_ID` 跳过账号探测）。
-**本机没有凭据时**：照常 push（CI 仍会校验构建），把日志的发布一行写成「已 push <sha>；未部署（本机缺 Cloudflare 凭据）」并照常通知用户，不要为了绕过认证去改部署方式。
+`deploy.sh` 会重跑一次构建（含数据自检），再走 `vercel build --prod` + `vercel deploy --prebuilt --prod`。它需要环境变量 `VERCEL_TOKEN`（可选 `VERCEL_SCOPE` 指定团队）。
+**本机没有凭据时**：照常 push（CI 仍会校验构建），把日志的发布一行写成「已 push <sha>；未部署（本机缺 VERCEL_TOKEN）」并照常通知用户，不要为了绕过认证去改部署方式。
 
 部署完再等 CI workflow（约 40 秒）：
 
@@ -296,7 +296,7 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 ## 3. 停止条件
 
 - 自检报 error、构建失败 → **不提交不 push**，日志写清失败点。
-- `deploy.sh` 失败（多为凭据过期）→ 重试一次；仍失败保留提交并写「未部署（Cloudflare 凭据）」，不要改走别的发布通道。
+- `deploy.sh` 失败（多为 token 失效）→ 重试一次；仍失败保留提交并写「未部署（VERCEL_TOKEN）」，不要改走别的发布通道。
 - CI workflow 失败 → 看 `gh run view --log-failed`，修完重推。
 - 当天没有可核验的新增或漂移 → 只写日志，不动数据集。
 - 涉及删除条目、改公开范围、改域名 → 停下来交给用户。
@@ -311,6 +311,6 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 - ego 的 page **没有 `setViewport`**，调用即抛错；验收截图用默认视口即可。
 - LMArena 镜像的「最新期」可能是**残缺快照**，采用前必须验：数一下票数为 0 的行（正常期应为 0 行），并抽查榜首的价格/上下文列是否还在。2026-11-06 期就是 167 行里 71 行零票、价格与上下文列空掉，而 Elo 和置信区间与 10-19 期逐字相同（说明是沿用旧值，不是新测）——这种期一律不刷新。
 - 镜像各期是**独立 URL**：`select#date-select` 的 option value 就是路径（`./` = 最新，`./2026-10-19/` = 该期）。要复核库内旧读数，直接抓对应期的 URL，比切下拉框稳。
-- 站是 `base: "./"` 的静态产物，Pages 子路径和自有域名根路径都能跑；线上一切 404 先查 `dist/` 里的路径而不是本地 dev。
-- Cloudflare Pages 的自定义域名要在 dashboard/API 绑一次（`yoyi.inon.space`），`deploy.sh` 只管传产物，不建 DNS 记录。
+- 站是 `base: "./"` 的纯静态产物，路由走 hash（`#/…`），不依赖服务端 rewrite；线上一切 404 先查 `dist/` 里的路径而不是本地 dev。
+- `yoyi.inon.space` 是一次性配置：Cloudflare 的 `inon.space` zone 加一条 CNAME 指向 `cname.vercel-dns.com`，Vercel 项目里绑这个域名；`deploy.sh` 只管发产物，不碰 DNS。
 - 视觉数字最容易串口径：MMMU-Pro 有 0-shot / 4-shot / Standard 10 之分，引用必须带口径。

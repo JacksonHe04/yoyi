@@ -32,7 +32,7 @@ pnpm dev                                     # 本地
 python3 scripts/check_data.py                # 数据自检，必须 0 error
 pnpm build                                   # 必须过
 python3 scripts/make_feed.py                 # 重生成订阅快照
-bash scripts/deploy.sh                       # 发布到 Cloudflare Pages（需 CF 凭据）
+bash scripts/deploy.sh                       # 发布到 Vercel（需 VERCEL_TOKEN）
 ```
 
 数据管线脚本与每日更新流程见 `README.md`。
@@ -48,8 +48,8 @@ bash scripts/deploy.sh                       # 发布到 Cloudflare Pages（需 
 ## 更新与发布
 
 每日 02:00 的定时任务跑完整链路：抓取 → 逐条核验 → 写数据 → 自检 → 构建 → 提交 → push。
-发布是两步：`git push origin main` 留版本历史，`bash scripts/deploy.sh` 把 `dist/` 发到 Cloudflare Pages（首次会自动建 `yoyi` 项目）。`.github/workflows/ci.yml` 只做校验（数据自检 + 构建），不再负责上线。
-部署需要 Cloudflare 凭据：本机 `wrangler` 登录态，或环境变量 `CLOUDFLARE_API_TOKEN`。没有凭据时照样提交代码，但在运行日志里写清「未发布」。
+发布是两步：`git push origin main` 留版本历史，`bash scripts/deploy.sh` 把站点发到 Vercel（首次会自动 link 名为 `yoyi` 的项目）。`.github/workflows/ci.yml` 只做校验（数据自检 + 构建），不负责上线。
+部署需要环境变量 `VERCEL_TOKEN`。没有它照样提交代码，但在运行日志里写清「未发布」。域名 `yoyi.inon.space` 走的是「Vercel 托管 + Cloudflare 解析」：解析记录建在 Cloudflare 的 `inon.space` zone 上（CNAME 指向 `cname.vercel-dns.com`），自定义域名在 Vercel 项目设置里绑一次；这两件事都不在 `deploy.sh` 里，也不每天重做。
 
 提交遵循 `sayless-git`：全英文 `type(module)` + 要点列表 + `Co-Authored-By`，单次 diff 不超过 1000 行。
 每次带数据改动的提交把 `package.json` 的补丁位 +1（`npm version patch --no-git-tag-version`），侧栏的版本徽章就是这条时间线。
