@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="YOYI">
+  <title>YOYI</title>
+  <!-- 16px 档：描边 2.2 → 2.8，保留朱色（标签页里那点红是这个标志唯一能被记住的地方） -->
+  <g fill="none" stroke-linecap="square">
+    <path d="M4 3.5 12 11.5"  stroke="#1A1D1B" stroke-width="2.8"/>
+    <path d="M20 3.5 12 11.5" stroke="#1A1D1B" stroke-width="2.8"/>
+    <path d="M12 9.5v11"     stroke="#B3372B" stroke-width="2.8"/>
+  </g>
+</svg>

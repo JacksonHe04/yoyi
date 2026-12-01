@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="YOYI">
+  <title>YOYI</title>
+  <!-- 左臂＝Observe（观察）；右臂＝Imagine（想象）；竖干＝记下来（全站唯一朱色） -->
+  <g fill="none" stroke-linecap="square">
+    <path d="M4 3.5 12 11.5"  stroke="#1A1D1B" stroke-width="2.2"/>
+    <path d="M20 3.5 12 11.5" stroke="#1A1D1B" stroke-width="2.2"/>
+    <path d="M12 9.5v11"     stroke="#B3372B" stroke-width="2.2"/>
+  </g>
+</svg>
