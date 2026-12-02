@@ -310,4 +310,4 @@ export const VERIFY_META: Record<VerifyLevel, string> = {
 };
 
 /** 站点覆盖范围：2025 年以来至今 */
-export const WINDOW = { from: "25-01", to: "26-12-02", updated: "26-12-02" };
+export const WINDOW = { from: "25-01", to: "26-12-03", updated: "26-12-03" };

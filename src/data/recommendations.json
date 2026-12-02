@@ -337,5 +337,18 @@
   "url": "https://www.huxiu.com/article/4904201.html",
   "why": "少见的冷静视角：把世界模型的技术叙事和商业收入分开算账，适合对冲一下行业口径。",
   "checkedAt": "26-11-18"
+ },
+ {
+  "id": "reworldbench-paper",
+  "kind": "论文",
+  "title": "ReWorldBench：用可执行代码重建与编辑真实感 3D 场景",
+  "people": [
+   "Ruibing Wang 等 11 人"
+  ],
+  "show": "3D / 世界模型评测",
+  "lang": "英文",
+  "url": "https://arxiv.org/abs/2611.36206",
+  "why": "把「代码搭 3D 场景」拆成可执行性、布局连贯性与物理合理性三层，正好是目前 three-d 方向最缺的第三方可复核口径。",
+  "checkedAt": "26-12-03"
  }
 ]
