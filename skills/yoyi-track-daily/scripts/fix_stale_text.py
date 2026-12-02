@@ -27,6 +27,7 @@ DATA = Path(__file__).resolve().parents[3] / "src/data/models-unified.json"
 TOTAL2LABEL = {
     "39": "AA 文生视频",
     "40": "AA 图生视频",
+    "41": "AA 图生视频",
     "12": "AA 视频编辑",
     "118": "AA 文生图",
     "87": "AA 图像编辑",

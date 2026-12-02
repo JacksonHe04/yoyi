@@ -176,6 +176,10 @@ python3 scripts/aa_image_parse.py /tmp/yoyi-aa-image-edit.txt edit > /tmp/yoyi-a
 - 条目映射在脚本顶部的 `VIDEO_ROWS` / `IMAGE_ROWS`，**新增条目必须同时补映射**，否则它的读数永远是旧的；
 - `total` 取当日 TSV 的行数（不再写死 106/77 或 108/79），榜面行数变了自动跟上；
 - 脚本会把 headline / verdict / specs / tags 里成对出现的 (名次, 分数) 一起改掉，改完仍要对「文案里还剩的旧分数」做一遍断言（见 2.5）。
+- ⚠ **apply_aa 会把同一段里出现的第二、第三组 (名次, 分数) 也按主行值替换**——凡 note/specs 里写了多个档位
+  （Pro / Fast / Max / Lite / Turbo / Highspeed / Mini / Flash / 同族另一代），跑完这些档位读数会被压成主行的数。
+  26-12-03 就一次性中招 11 个条目（Qwen-Image-2.1 的 Pro 与 Turbo 被写成同一组数、HiDream-O1-Image 的 1.5/Dev/编辑档全塌成本行数）。
+  **所以 `apply_aa` 之后、`fix_stale_text` 之后，必须再跑一遍 2.5 的档位断言，并按当日 TSV 手工把每个档位写回。**
 
 `apply_aa` 只认「名次与分数紧邻」的写法，`AA 文生图 #83/118（936），26-11-28 读数`、`Elo 1170（第 2/40）`
 这类把参评总数也写进括号的形态它会漏（dry-run 里的 `LEFT` 只是其中一小部分）。所以**紧跟一步**：
@@ -185,10 +189,12 @@ python3 scripts/fix_stale_text.py --date YY-MM-DD --prev-date <上次刷新日> 
 python3 scripts/fix_stale_text.py --date YY-MM-DD --prev-date <上次刷新日>
 ```
 
-它按**参评总数**反查该条目的榜行（39 文生视频 / 40 图生视频 / 12 视频编辑 / 118 文生图 / 87 图像编辑），
+它按**参评总数**反查该条目的榜行（当期 39 文生视频 / 41 图生视频 / 12 视频编辑 / 118 文生图 / 87 图像编辑；
+图生视频 26-12-03 起从 40 行涨到 41 行，`TOTAL2LABEL` 里 40 与 41 都指向「AA 图生视频」），
 改完再断言一遍：全库不应再有 `26-11-28 读数`，且文案里的 `#R/T（S）` 必须与 `benchmarks` 一致。
-换榜季（行数变了）要同步脚本顶部的 `TOTAL2LABEL`，否则它会安静地不改。剩下的历史快照引用（写成 `#R/108`、
-`#R/79` 并注明「26-11-11 读数」）是别档的当期记录，**不要**改成今天的数。
+**换季（行数变了）光加 `TOTAL2LABEL` 不够**：上一季写下的 `/40` 形态它认不出（分母对不上），
+要把 `aa_diff` 之外多出来的旧分母逐条 grep 出来手工换成当期值——26-12-03 有 16 处 `/40`，其中 2 处（`magi-2`、`boreal`）连分母都没被 apply_aa 命中。
+剩下的历史快照引用（写成 `#R/108`、`#R/79` 并注明「26-11-11 读数」）是别档的当期记录，**不要**改成今天的数。
 
 变体（4B / 9B、Ultra / Fast、Instruct / Tencent Cloud、max / high）在榜上分行，**按档位精确匹配**，不要合并。
 
@@ -267,6 +273,10 @@ corepack pnpm build 2>&1 | tail -n 25    # 必须成功（prebuild 会自动重�
 2. `verdict` 里引用的对比数字（差多少 Elo、超过谁）与新读数自洽；
 3. `specs` 的「能力指标」行与 `benchmarks` 同源。
 
+第 2、3 条最容易因 apply_aa 的档位塌缩而失真，别只靠眼。落一个断言：取每条 `#R/T（S）` 形态，若 T 是当期五个分母之一
+且该串前 26 字里没有档位词（Pro/Fast/Max/Lite/Turbo/Mini/Flash/Highspeed/Dev/Silent/档/支/行），它就必须等于该条主行——
+不等才是真错。剩下的「档位词命中」项要逐条对当日 TSV 复核，因为塌缩正好伪装成合法档位注记。
+
 ### 2.6 提交
 
 - 按模块分批，**单次 diff < 1000 行**：读数刷新和新增条目分成两个 commit（JSON 用 indent=1，一个条目约 55 行）。
@@ -336,7 +346,8 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 - `ego-browser` 不转发环境变量，URL 必须内联在脚本里；`taskSpace()` 返回 Promise，要 `await`。
 - `ego-browser` 把脚本的 `console.log` 转发到 **stderr**：`> /tmp/x.txt` 只会拿到空文件，必须 `> /tmp/x.txt 2>&1`。
 - ego 的 page **没有 `setViewport`**，调用即抛错；验收截图用默认视口即可。
-- LMArena 镜像的「最新期」可能是**残缺快照**，采用前必须验：数一下票数为 0 的行（正常期应为 0 行），并抽查榜首的价格/上下文列是否还在。2026-11-06 期就是 167 行里 71 行零票、价格与上下文列空掉，而 Elo 和置信区间与 10-19 期逐字相同（说明是沿用旧值，不是新测）——这种期一律不刷新。
+- LMArena 镜像的「最新期」可能是**残缺快照**，采用前必须验：数一下票数为 0 的行（正常期应为 0 行），并抽查榜首的价格/上下文列是否还在。2026-11-06 期就是 167 行里 71 行零票、价格与上下文列空掉，而 Elo 和置信区间与 10-19 期逐字相同（说明是沿用旧值，不是新测）——这种期一律不刷新。26-12-03 复核：最新期仍是 11-08（166 行、70 行零票），继续沿用 10-19。
+- `export.arxiv.org` **必须走 https**：`http://` 在本机静默返回空，看起来像「查不到这篇论文」，害得误判 benchmark 不存在。
 - 镜像各期是**独立 URL**：`select#date-select` 的 option value 就是路径（`./` = 最新，`./2026-10-19/` = 该期）。要复核库内旧读数，直接抓对应期的 URL，比切下拉框稳。
 - 站是 `base: "./"` 的纯静态产物，路由走 hash（`#/…`），不依赖服务端 rewrite；线上一切 404 先查 `dist/` 里的路径而不是本地 dev。
 - `yoyi.inon.space` 的解析记录在 Cloudflare 上（CNAME → `cname.vercel-dns.com`，仅 DNS），域名绑在 Vercel 项目 `yoyi` 上，项目又连着本仓的 main——所以日常只有 push 这一个动作。换项目发布只要在 Vercel 侧挪域名，不必改 DNS。
