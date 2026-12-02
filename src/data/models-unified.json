@@ -23654,5 +23654,194 @@
   ],
   "fetched": "2026-12-03",
   "assessed": true
+ },
+ {
+  "id": "tencent-hunyuan--hy-image-3-5-preview",
+  "name": "Hy Image 3.5 preview",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "image-gen",
+  "date": "26-09-22",
+  "released": "26-09-22",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "AA 编辑 #30/87（1092）、文生图 #77/118（971）；官方称盲测胜率比 3.0 高 30%",
+  "verdict": "两榜落差是这条最该说清的事：编辑榜进前三十（1092），文生图只在中游（971），别把「3.5 比 3.0 强」当成全面跃升。官方口径（数百名专业设计师 GSB 盲测，综合胜率比 Hy Image 3.0 高 30%、与 Seedream 5.0 Pro 持平、略优于 Nano Banana Pro 与 Qwen-Image-3.0 Pro）是厂商自评，未在第三方榜上复现。预览版但已可调用：腾讯云 TokenHub 参数 hy-image-v3.5-preview，元宝侧更早灰度。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 图像编辑 #30/87（1092）、文生图 #77/118（971），26-12-03 读数"
+   },
+   {
+    "label": "官方口径",
+    "value": "GSB 盲测综合胜率比 Hy Image 3.0 高 30%（厂商自评，未第三方复测）"
+   },
+   {
+    "label": "规格",
+    "value": "文生图 / 图生图 / 多轮编辑；单次最多 5 张参考图；最高 4K（4096×4096）；prompt 上限 100k tokens（官方文档）"
+   },
+   {
+    "label": "价格",
+    "value": "AA 记 $24.00 /1k imgs；官方 2K 0.15 元/张，国际版 $0.024/张"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 文生图",
+    "rank": 77,
+    "total": 118,
+    "score": "971",
+    "date": "26-12-03",
+    "note": "26-12-03 读数，AA 行名「HunyuanImage 3.5 (Preview)」"
+   },
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 图像编辑",
+    "rank": 30,
+    "total": 87,
+    "score": "1092",
+    "date": "26-12-03",
+    "note": "26-12-03 读数，AA 行名「HunyuanImage 3.5 (Preview)」"
+   },
+   {
+    "evalId": "",
+    "label": "GSB 盲测综合胜率（厂商自评）",
+    "metric": "GSB vs Hy Image 3.0",
+    "value": "+30%",
+    "date": "26-09-22",
+    "note": "数百名专业设计师盲测；无第三方复现"
+   }
+  ],
+  "note": "预览版，公布日 26-09-22（同日发布稿 + 官方 API 文档），AA 记 Sep 2026；同族 3.0 的 Instruct / Tencent Cloud / 无后缀三行各自分列，见 hunyuanimage-3-0 的档位注记。",
+  "availability": {
+   "weights": "closed",
+   "api": "腾讯云 TokenHub（model=hy-image-v3.5-preview）；元宝 App 灰度",
+   "price": "2K 0.15 元/张（国际版 $0.024），仅输出计费",
+   "note": "预览版已可调用，未见公开权重"
+  },
+  "links": [
+   {
+    "label": "AA 文生图榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   },
+   {
+    "label": "AA 图像编辑榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/editing"
+   },
+   {
+    "label": "官方 API 文档",
+    "url": "https://www.tencentcloud.com/document/product/1300/83708"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   },
+   {
+    "label": "Tencent Cloud 文档",
+    "url": "https://www.tencentcloud.com/document/product/1300/83708"
+   }
+  ],
+  "tags": [
+   "预览版",
+   "多轮编辑",
+   "4K",
+   "AA 编辑前三十"
+  ],
+  "fetched": "2026-12-03",
+  "assessed": true,
+  "baseline": false
+ },
+ {
+  "id": "hidream--hidream-o1-image-1-5",
+  "name": "HiDream-O1-Image-1.5",
+  "org": "HiDream",
+  "teamId": "hidream",
+  "category": "image-gen",
+  "date": "26-06-01",
+  "released": "26-06-01",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "6 月以 AA 文生图 1265 分列中国第一、全球第二；26-12-03 榜面 #46/118（1020）",
+  "verdict": "商用版图像生成模型，6 月发布时在 AA 文生图榜拿到 1265 分（超 4000 次样本对比），被表述为中国图像模型第一、仅次于 OpenAI。但 AA 在 2026-09 重新锚定，旧分不可跨期比较：当期它在 118 行榜里是 #46（1020），只能算中上游，「全球第二」是 6 月那一期榜面的当期名次，不是现在的位置。厂商侧强调电商海报、文字渲染、多宫格分镜与角色一致性。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 文生图 #46/118（1020），26-12-03 读数；26-06 榜面 1265（当期中国第 1 / 全球第 2）"
+   },
+   {
+    "label": "发布",
+    "value": "AA 记 Jun 2026；6 月 10–11 日官方与地方媒体稿"
+   },
+   {
+    "label": "价格",
+    "value": "AA 记 $80.00 /1k imgs"
+   },
+   {
+    "label": "官方口径",
+    "value": "主打高清细节、提示词还原与文字渲染；场景含电商海报 / IP 形象 / 多宫格分镜（厂商自评）"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 文生图",
+    "rank": 46,
+    "total": 118,
+    "score": "1020",
+    "date": "26-12-03",
+    "note": "26-12-03 读数；当期未上图像编辑榜"
+   },
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 文生图（26-06 期）",
+    "metric": "AA 文生图 Elo",
+    "value": "1265",
+    "date": "26-06-01",
+    "note": "官方与地方媒体稿转述 AA：超 4000 样本对比，当期中国第 1 / 全球第 2；AA 2026-09 重新锚定后不可与本期换算"
+   }
+  ],
+  "note": "日期为月精度（AA 记 Jun 2026，发布稿集中在 6 月 10–11 日）；1.5 与 O1-Image（26-05）是两代，AA 分行，本条取 1.5 行；同代 Dev 支 #114/118（805）见 O1-Image 条目注记。官网新闻区有「No.2 Globally」条目，未在榜外另核到技术报告。",
+  "availability": {
+   "weights": "closed",
+   "api": "官网 / 智象平台商用接口；未见该型号公开权重",
+   "price": "$80.00 /1k imgs（AA 口径）",
+   "note": "商用版；HiDream-I1 系列另有开源权重，不等同于本型号"
+  },
+  "links": [
+   {
+    "label": "AA 文生图榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   },
+   {
+    "label": "官网",
+    "url": "https://hidreamai.com/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   },
+   {
+    "label": "合肥市工信局（转载企业发布）",
+    "url": "https://gxj.hefei.gov.cn/gyjj/jscx/18953013.html"
+   }
+  ],
+  "tags": [
+   "商用版",
+   "文字渲染",
+   "26-06",
+   "旧分不可比"
+  ],
+  "fetched": "2026-12-03",
+  "assessed": true,
+  "baseline": false
  }
 ]

@@ -131,6 +131,11 @@ IMAGE_ROWS = {
     "minimax--h3-image": ("H3-Image", "H3-Image"),
     "canva--craft": ("Canva Craft", None),
     "kuaishou--kling-image-4-0": ("Kling Image 4.0", "Kling Image 4.0"),
+    "hidream--hidream-o1-image-1-5": ("HiDream-O1-Image-1.5", None),
+    "tencent-hunyuan--hy-image-3-5-preview": (
+        "HunyuanImage 3.5 (Preview)",
+        "HunyuanImage 3.5 (Preview)",
+    ),
 }
 IMAGE_NOTES = {
     "alibaba--qwen-image-2-1": "；Pro 档见榜上 Qwen-Image-2.1-Pro 行",
