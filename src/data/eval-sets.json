@@ -86,14 +86,14 @@
   ],
   "purpose": "盲评人偏好投票折算 Elo，是目前引用最多、更新最勤的视频横评",
   "metric": "Elo（锚点 Kling 3.0 1080p (Pro) = 1000）",
-  "baseline": "分榜+版本+日期记录：26-12-03 T2V 榜首 1175（Utopai X，与 Wan 3.0 同分并列）；I2V 榜首 1163（MAGI-2）；编辑榜首 1216（Wan 3.0）",
+  "baseline": "分榜+版本+日期记录：26-12-04 T2V 榜首 1175（Utopai X，与 Wan 3.0 同分并列）；I2V 榜首 1163（MAGI-2）；编辑榜首 1216（Wan 3.0）。本期三榜行数、名次与 Elo 与 26-12-03 逐行相同，未发生漂移。",
   "updated": "持续更新（分数每日变，引用须标日期与版本）",
   "doc": {
    "label": "视频榜",
    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
   },
   "note": "相邻名次的置信区间大量重叠，「第 2」和「第 5」经常统计上不可分；读数必须带日期。榜单按版本换代（T2V v2.1 / I2V v1.1），被取代或达不到标准的模型会被移出榜，旧分不可比。另注意两点：①榜上的 1000.0 是锚点常数（Kling 3.0 Pro、Wan 2.1 14B 被钉在 1000），不是实测值；②AA 只收录到「上一版」，新版常无读数（如 Vidu 只到 Q4 Preview、LTX 只到 2.5），引用必须标版本，不能把旧版分数张冠李戴给新版。",
-  "checkedAt": "26-12-03",
+  "checkedAt": "26-12-04",
   "teamId": "artificial-analysis"
  },
  {
@@ -101,7 +101,7 @@
   "name": "Artificial Analysis 图像榜",
   "modality": "image",
   "maintainer": "Artificial Analysis",
-  "size": "T2I 118 行 + 编辑 87 行（AA-Image-T2I v2.1 / AA-Image-Editing v2.1，26-12-03）",
+  "size": "T2I 118 行 + 编辑 87 行（AA-Image-T2I v2.1 / AA-Image-Editing v2.1，26-12-04）",
   "metrics": [
    "文生图 Elo",
    "图像编辑 Elo",
@@ -110,14 +110,14 @@
   ],
   "purpose": "图像侧同样用盲评 Elo，编辑榜对「改一张已有的图」更有参考价值",
   "metric": "Elo（锚点 FLUX.2 [dev] = 1000）",
-  "baseline": "编辑榜首 MAI Image 2.7（1,218，领先 Sunburst 6 分）；文生图榜首为 GPT Image 2.6 Sunburst（1,266）；FLUX.2 [dev] 为 1000 锚点",
+  "baseline": "编辑榜首 MAI Image 2.7（1,218，领先 Sunburst 6 分）；文生图榜首为 GPT Image 2.6 Sunburst（1,266）；26-12-04 只有编辑榜小幅重算：25 个条目 ±1–2 Elo，Wan 2.6 / Luma UNI 1、Wan 2.7 / Seedream 4.5 两处互换位次，文生图榜整体未动。",
   "updated": "持续更新",
   "doc": {
    "label": "文生图榜",
    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
   },
   "note": "优先纳入有可调用 API 的模型，纯研究模型可能不在榜上。榜单版本为 Image v2.1 / Editing v2.1，2026-09 重新锚定后旧分一律不可比。1000.0 是锚点常数（FLUX.2 [dev]），不是实测值。编辑榜 https://artificialanalysis.ai/image/leaderboard/editing",
-  "checkedAt": "26-12-03",
+  "checkedAt": "26-12-04",
   "teamId": "artificial-analysis"
  },
  {
@@ -596,14 +596,14 @@
   ],
   "purpose": "用一个独立复跑的专家级多学科视觉基准，替代厂商自报的 MMMU-Pro 数字",
   "metric": "准确率 %（越高越好）",
-  "baseline": "GPT-6.2 Astra 89%（第 1/27，与 Gemini 4 Carbon 89% 并列榜首，AA 按 x 轴排序取 1）；26-12-03 期名次与分数与上期一致",
+  "baseline": "GPT-6.2 Astra 89%（第 1/27，与 Gemini 4 Carbon 89% 同分，AA 按 x 轴排序取 1）；26-12-04 逐行比对：已入档的 25 行名次与分数全部未变。榜面另有「Qwen3.8 Max (0902)」#17（83%）与「Step 5」#27（76%）两行尚未接进条目。",
   "updated": "持续更新",
   "doc": {
    "label": "MMMU-Pro",
    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
   },
-  "note": "页面是图表，没有表格；数据从图表 <title> 与分数标签按 x 位置配对读出。27 名的分母只是这 27 个被 AA 实测的模型，不是它跟踪的 302 个。",
-  "checkedAt": "26-12-03",
+  "note": "页面是图表，没有表格；数据从图表 <title> 与分数标签按 x 位置配对读出。27 名的分母只是这 27 个被 AA 实测的模型，不是它跟踪的 302 个。 同一次评测会留下带日期的快照行（如 Qwen3.8 Max 与 Qwen3.8 Max (0902)），算作两个成绩会重复计分。26-12-04：榜面「Step 5」（#27，76%）与库内 Step 5 Preview 是否同一型号未核到官方发布物，暂不接读数。",
+  "checkedAt": "26-12-04",
   "teamId": "artificial-analysis"
  },
  {
@@ -625,8 +625,8 @@
    "label": "镜像视觉榜",
    "url": "https://aitntnews.com/arena/vision/"
   },
-  "note": "官方 arena.ai 被 Cloudflare 按 IP 拦截，条目读数取自 aitntnews 镜像（2026-10-19）。26-12-03 复核：镜像最新期仍是 2026-11-08，166 行里 70 行票数为 0、价格列整列为空，属沿用旧 Elo 的残缺快照，不采用；库内视觉 Elo 继续沿用 2026-10-19 期。同一模型的高低档在榜上分行，条目只记最好的一档并在 note 标明；分母 167 是 10-19 期行数。",
-  "checkedAt": "26-12-03",
+  "note": "官方 arena.ai 被 Cloudflare 按 IP 拦截，条目读数取自 aitntnews 镜像（2026-10-19）。26-12-03 / 26-12-04 连续两次复核：镜像最新期仍是 2026-11-08，166 行里 70 行票数为 0、价格列 166 行整列为空，属沿用旧 Elo 的残缺快照，不采用；榜首已挂出 Claude Fable 5 (High) 1309、Claude Opus 4.7 1300、Qwen3.8-Max 1299 等新款，但票数为 0，说明只是换了名单没重算；库内视觉 Elo 继续沿用 2026-10-19 期。同一模型的高低档在榜上分行，条目只记最好的一档并在 note 标明；分母 167 是 10-19 期行数。",
+  "checkedAt": "26-12-04",
   "teamId": "designarena"
  },
  {
@@ -792,5 +792,28 @@
   "teamId": "",
   "updated": "26-11-26 发布",
   "checkedAt": "26-12-03"
+ },
+ {
+  "id": "previsworld",
+  "name": "PrevisWorld",
+  "modality": "视频创作（多 level 3D 预演）",
+  "metrics": [
+   "3D 预演一致性",
+   "镜头与指令遵循",
+   "成片可用性",
+   "分层可编辑性"
+  ],
+  "purpose": "把「先搭 3D 预演再出片」的 agentic 视频创作拆成层级化任务，评的是从场景表征到成片的整条链路，不只是单帧画质。",
+  "size": "arXiv 2612.02018（26-12-01 挂出），22 位作者；样本数与分项权重未逐一复核",
+  "baseline": "",
+  "note": "当月第二个工作流向的视频评测：ReWorldBench 评静态 3D 场景的代码化重建/编辑，PrevisWorld 评带镜头与时间线的视频创作预演，两者都不能和 AA 的成片人偏好榜并成一列。维护方为论文作者团队，无单一机构归属，teamId 留空；读数尚未接入任何模型条目，先登记存在性与口径。",
+  "doc": {
+   "label": "arXiv",
+   "url": "https://arxiv.org/abs/2612.02018"
+  },
+  "maintainer": "论文作者（Chenxing Jiang 等 22 人），机构未逐一核实",
+  "teamId": "",
+  "updated": "26-12-01 发布",
+  "checkedAt": "26-12-04"
  }
 ]

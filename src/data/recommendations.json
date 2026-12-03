@@ -350,5 +350,44 @@
   "url": "https://arxiv.org/abs/2611.36206",
   "why": "把「代码搭 3D 场景」拆成可执行性、布局连贯性与物理合理性三层，正好是目前 three-d 方向最缺的第三方可复核口径。",
   "checkedAt": "26-12-03"
+ },
+ {
+  "id": "beers-paper",
+  "kind": "论文",
+  "title": "Beers：在预训练视觉语言模型里解锁像素空间生成",
+  "people": [
+   "Yiqian Zhang 等 10 人"
+  ],
+  "show": "统一多模态 / 像素空间生成",
+  "lang": "英文",
+  "url": "https://arxiv.org/abs/2612.03216",
+  "why": "不接扩散塔、直接让 VLM 在像素空间出图，是「理解与生成共用一套底座」这条路线目前最完整的一次公开论证，和我们记录 unified 模型时反复遇到的分叉点正好对上。HF Daily Papers 26-12-01 榜单 91 赞。",
+  "checkedAt": "26-12-04"
+ },
+ {
+  "id": "previsworld-paper",
+  "kind": "论文",
+  "title": "PrevisWorld：用多层 3D 预演评测 agentic 视频创作",
+  "people": [
+   "Chenxing Jiang 等 22 人"
+  ],
+  "show": "视频生成评测 / 3D 预演",
+  "lang": "英文",
+  "url": "https://arxiv.org/abs/2612.02018",
+  "why": "现成的视频榜几乎都只看成片好不好看，这套把「先搭场景与镜头，再出片」拆成可单独打分的层级，对判断 agentic 视频流水线（而不是单个生成模型）更有用。已同步登记为评测集。",
+  "checkedAt": "26-12-04"
+ },
+ {
+  "id": "wegen2-paper",
+  "kind": "论文",
+  "title": "WeGen2：面向统一多模态创作的原生像素空间建模",
+  "people": [
+   "Shaobin Zhuang 等 9 人"
+  ],
+  "show": "统一多模态创作",
+  "lang": "英文",
+  "url": "https://arxiv.org/abs/2612.01618",
+  "why": "与 Beers 同期、同一路线的工业界版本：把图片/视频创作收进原生像素空间而非离散 token，两条路线摆在一起读，更容易看清统一模型在画质与可控性上的取舍。",
+  "checkedAt": "26-12-04"
  }
 ]
