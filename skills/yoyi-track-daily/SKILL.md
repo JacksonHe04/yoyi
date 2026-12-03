@@ -198,6 +198,26 @@ python3 scripts/fix_stale_text.py --date YY-MM-DD --prev-date <上次刷新日>
 
 变体（4B / 9B、Ultra / Fast、Instruct / Tencent Cloud、max / high）在榜上分行，**按档位精确匹配**，不要合并。
 
+### 2.1.1 档位 prose 由 `aa_tiers.py` 负责（26-12-04 起）
+
+`apply_aa` / `fix_stale_text` 只认条目的**主行**。同族其它档位的读数写在 `note` prose 里，这两个脚本按「参评总数」反查替换时
+会把档位句一起塌成主行的数（26-12-03、26-12-04 连续两天踩到，每次 20–40 处）。现在三步固定为：
+
+```bash
+python3 scripts/apply_aa.py --date YY-MM-DD            # 主行读数
+python3 scripts/fix_stale_text.py --date YY-MM-DD --prev-date <上次刷新日>   # 文案残留（会打印 tier_skip）
+python3 scripts/aa_tiers.py --date YY-MM-DD --dry-run  # 先看改哪几处
+python3 scripts/aa_tiers.py --date YY-MM-DD
+```
+
+- 两个老脚本已 import `aa_tiers.is_tier_context`：**`#R/T（S）` 前面 48 字里出现档位词就跳过**，不再碰档位句。
+- `aa_tiers.py` 只在「同族 + 同档位」在当日 TSV 上**唯一命中**时才改写；命中多个（`Krea 2 Medium` 与 `Medium Turbo`、
+  `Recraft V4.1 Utility` 与 `Utility Pro`）或跨代同档（MAI-2.6 条目里引用 2.5 的行）一律打 `MISS` 交给人。
+  **MISS 不是失败**，是它拒绝猜；逐条看，写对的别乱改，然后确认第二次干跑 `tier_fixed=0`（幂等）。
+- 新条目的族名与榜面族名对不上（`Hy Image 3.5 preview` ↔ `HunyuanImage 3.5 (Preview)`）要补 `FAMILY_ALIAS`，
+  否则它会一直 MISS；别名只加到真的需要的那一代，别把 `image`、`video` 这种散词当族名（曾因此把 Nano Banana Pro 认成 Qwen 的 Pro 档）。
+
+
 视觉方向有两张第三方榜：AA 的 MMMU-Pro（客观准确率，27 个模型）和 LMArena 视觉（盲测 Elo，167 个模型）。
 
 LMArena 官方 `arena.ai` 被 Cloudflare 按 IP 拦截，走镜像 `https://aitntnews.com/arena/vision/`：
@@ -348,6 +368,16 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 - ego 的 page **没有 `setViewport`**，调用即抛错；验收截图用默认视口即可。
 - LMArena 镜像的「最新期」可能是**残缺快照**，采用前必须验：数一下票数为 0 的行（正常期应为 0 行），并抽查榜首的价格/上下文列是否还在。2026-11-06 期就是 167 行里 71 行零票、价格与上下文列空掉，而 Elo 和置信区间与 10-19 期逐字相同（说明是沿用旧值，不是新测）——这种期一律不刷新。26-12-03 复核：最新期仍是 11-08（166 行、70 行零票），继续沿用 10-19。
 - `export.arxiv.org` **必须走 https**：`http://` 在本机静默返回空，看起来像「查不到这篇论文」，害得误判 benchmark 不存在。
+- **合并抓榜脚本里，AA 页面的 `innerText` 末尾没有换行**：`all += "=== i2v ===\n"` 会让标记粘在上一榜的最后一行里，
+  `aa_parse.py` 的 `^=== (\w+) ===$` 只认第一个标记，结果三榜并成一榜（26-12-04 实跑：92 行全标 t2v）。
+  拼接时统一 `all += "\n=== " + name + " ===\n"`；事后补救是 `re.sub(r'(=== (?:i2v|edit) ===)', r'\n\1', t)`。
+- 图像榜 TSV 是 8 列（多一个 `range`），`aa_diff.py` 按视频 7 列解，会把档位行误报成 NEW/DRIFT。**图像侧别看 `aa_diff`**，
+  用 `apply_aa --dry-run` 的 `dirty` 计数判断有没有漂移，档位另走 `aa_tiers.py`（同族 + 同档位唯一命中）。
+- `curl … | python3 - <<'PY'` 拿不到数据：heredoc 会占掉 stdin，管道里的内容被丢掉。先 `curl -o /tmp/x.json`，再让脚本读文件。
+- MMMU-Pro 榜面上同一个模型可能占两行（`Qwen3.8 Max` 与 `Qwen3.8 Max (0902)`）：那是同一评测的先后快照，
+  只取无后缀行当主读数，另一行写进 `note`，**不要当成两个成绩相加**。
+- LMArena 镜像的残缺期会「换名单不换票」：26-12-03 / 26-12-04 两次复核，11-08 期榜首已挂出 Claude Fable 5、Claude Opus 4.7、
+  Qwen3.8-Max，但 166 行价格列整列为空、70 行零票——名字新不代表数据新，判据仍然是零票行与价格列。
 - 镜像各期是**独立 URL**：`select#date-select` 的 option value 就是路径（`./` = 最新，`./2026-10-19/` = 该期）。要复核库内旧读数，直接抓对应期的 URL，比切下拉框稳。
 - 站是 `base: "./"` 的纯静态产物，路由走 hash（`#/…`），不依赖服务端 rewrite；线上一切 404 先查 `dist/` 里的路径而不是本地 dev。
 - `yoyi.inon.space` 的解析记录在 Cloudflare 上（CNAME → `cname.vercel-dns.com`，仅 DNS），域名绑在 Vercel 项目 `yoyi` 上，项目又连着本仓的 main——所以日常只有 push 这一个动作。换项目发布只要在 Vercel 侧挪域名，不必改 DNS。

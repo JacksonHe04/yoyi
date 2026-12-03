@@ -26,6 +26,7 @@ from pathlib import Path
 SKILL = Path(__file__).resolve().parent
 sys.path.insert(0, str(SKILL))
 from aa_diff import build_index, find_entry  # noqa: E402
+from aa_tiers import is_tier_context  # noqa: E402
 
 DATA = str(Path(__file__).resolve().parents[3] / "src/data/models-unified.json")
 V_LABEL = {"t2v": "AA 文生视频", "i2v": "AA 图生视频", "edit": "AA 视频编辑"}
@@ -246,6 +247,9 @@ def patch_text(text, kw, orank, oelo, otot, nrank, nelo, ntot):
 
     def f5(m):
         nonlocal n
+        # 档位 prose 交给 aa_tiers.py，这里替换会把同族其它档塌成主行的数
+        if is_tier_context(text[max(0, m.start() - 48):m.start()]):
+            return m.group(0)
         if int(m.group(3)) == orank and str(m.group(5)) == str(oelo):
             total = ntot if int(m.group(4)) == otot else m.group(4)
             n += 1
@@ -258,6 +262,8 @@ def patch_text(text, kw, orank, oelo, otot, nrank, nelo, ntot):
 
     def f4(m):
         nonlocal n
+        if is_tier_context(text[max(0, m.start() - 48):m.start()]):
+            return m.group(0)
         if int(m.group(4)) == otot:
             n += 1
             return f"{m.group('k')}{m.group(2)}#{nrank}/{ntot}"

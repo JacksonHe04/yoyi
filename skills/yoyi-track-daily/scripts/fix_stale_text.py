@@ -19,7 +19,11 @@
 import argparse
 import json
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from aa_tiers import is_tier_context  # noqa: E402
 
 DATA = Path(__file__).resolve().parents[3] / "src/data/models-unified.json"
 
@@ -59,10 +63,15 @@ def fix_field(text, boards, date, prev, stats):
         return text
     out = text
     for pat, tpl in SHAPES:
-        def repl(m, _out=None):
+        def repl(m):
             tot = m.group("t")
             b = boards.get(tot)
             if not b:
+                return m.group(0)
+            # 档位 prose（同族的 Pro / Fast / Max…）不是主行，交给 aa_tiers.py 按榜面同族行重写；
+            # 在这里替换会把档位塌成主行的数（26-12-03 / 26-12-04 连续两天踩到）。
+            if is_tier_context(out[max(0, m.start() - 48):m.start()]):
+                stats["tier_skip"] += 1
                 return m.group(0)
             new = tpl.format(r=m.group("r"), t=tot, s=m.group("s"),
                              rank=b["rank"], score=b.get("score") or m.group("s"))
@@ -85,7 +94,7 @@ def main():
     args = ap.parse_args()
 
     data = json.load(open(args.data, encoding="utf-8"))
-    changed, stats = 0, {"num": 0, "date": 0}
+    changed, stats = 0, {"num": 0, "date": 0, "tier_skip": 0}
     for m in data:
         boards = bench_by_label(m)
         if not boards:
@@ -102,7 +111,7 @@ def main():
         if json.dumps(m, ensure_ascii=False) != before:
             changed += 1
             print("FIX", m["id"])
-    print(f"entries_changed={changed} num={stats['num']} date={stats['date']}")
+    print(f"entries_changed={changed} num={stats['num']} date={stats['date']} tier_skip={stats['tier_skip']}")
     if not args.dry_run:
         Path(args.data).write_text(
             json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8"
