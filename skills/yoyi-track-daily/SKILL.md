@@ -208,6 +208,7 @@ python3 scripts/apply_aa.py --date YY-MM-DD            # 主行读数
 python3 scripts/fix_stale_text.py --date YY-MM-DD --prev-date <上次刷新日>   # 文案残留（会打印 tier_skip）
 python3 scripts/aa_tiers.py --date YY-MM-DD --dry-run  # 先看改哪几处
 python3 scripts/aa_tiers.py --date YY-MM-DD
+python3 scripts/advance_spec_dates.py --dry-run && python3 scripts/advance_spec_dates.py   # 规格表读数日期
 ```
 
 - 两个老脚本已 import `aa_tiers.is_tier_context`：**`#R/T（S）` 前面 48 字里出现档位词就跳过**，不再碰档位句。
@@ -367,6 +368,12 @@ gh run list -R JacksonHe04/yoyi --limit 1     # gh 在 ~/.local/bin/gh
 - `ego-browser` 把脚本的 `console.log` 转发到 **stderr**：`> /tmp/x.txt` 只会拿到空文件，必须 `> /tmp/x.txt 2>&1`。
 - ego 的 page **没有 `setViewport`**，调用即抛错；验收截图用默认视口即可。
 - LMArena 镜像的「最新期」可能是**残缺快照**，采用前必须验：数一下票数为 0 的行（正常期应为 0 行），并抽查榜首的价格/上下文列是否还在。2026-11-06 期就是 167 行里 71 行零票、价格与上下文列空掉，而 Elo 和置信区间与 10-19 期逐字相同（说明是沿用旧值，不是新测）——这种期一律不刷新。26-12-03 复核：最新期仍是 11-08（166 行、70 行零票），继续沿用 10-19。
+- `ego-browser nodejs` **只能把代码从 stdin 喂进去**（`ego-browser nodejs <<'JS' … JS`）。传文件路径会把路径当源码解析，
+  报 `SyntaxError: Invalid regular expression flags`；同一个原因，**脚本里不要写带 flags 的正则字面量**（`/x/g`、`/x/i`），
+  用 `new RegExp("…", "g")` 或纯字符串操作。`page` 没有 `wait()`，等就 `await new Promise(r => setTimeout(r, 1200))`。
+- `advance_spec_dates.py`（26-12-04 起，紧跟 `aa_tiers` 跑）：把 `specs` / `evidence` / `verdict` 里的读数日期推进到当天，
+  只在「句内每个 (#名次（分数） 都能对上该条目已核验的 benchmarks」时改日期，档位行与别的模型对照一律 SKIP。
+  `apply_aa` 不看这些字段，所以没有它，规格表会常年挂着 `26-11-28` 这类过期读数日期（本轮清掉 23 处，SKIP 10 处留人判）。
 - `export.arxiv.org` **必须走 https**：`http://` 在本机静默返回空，看起来像「查不到这篇论文」，害得误判 benchmark 不存在。
 - **合并抓榜脚本里，AA 页面的 `innerText` 末尾没有换行**：`all += "=== i2v ===\n"` 会让标记粘在上一榜的最后一行里，
   `aa_parse.py` 的 `^=== (\w+) ===$` 只认第一个标记，结果三榜并成一榜（26-12-04 实跑：92 行全标 t2v）。
