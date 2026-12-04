@@ -303,6 +303,7 @@ corepack pnpm build 2>&1 | tail -n 25    # 必须成功（prebuild 会自动重�
 
 两个口径细节：**检测档位上下文的窗口要取 `#R` 匹配起点往前**（约 44 字），取档位关键词自己的起点会把整段档位 prose 误报成主行不自洽（26-12-05 误报 7 条）；
 「当期分母」集合要随换季更新（26-12-05 = {39, 41, 12, 120, 89}），漏了新分母等于整片档位句被当成主行误报。
+**扫描式必须同时吃 `#R/T（S）` 和 `第 R/T（S）` 两种写法**：只写 `#` 那条口径，26-12-05 有 5 个条目 9 处旧分母从头到尾被当成干净（`aa_tiers` 报 MISS、手工又按 `#` 找），线上都发了才发现。
 
 ### 2.6 提交
 
@@ -317,13 +318,14 @@ corepack pnpm build 2>&1 | tail -n 25    # 必须成功（prebuild 会自动重�
 git push origin main              # 就这一步：Vercel 连了本仓，push 自动构建上线
 ```
 
-没有 `deploy.sh` 这一步，也不需要本机有 Vercel 凭据。push 后 Vercel 会在 main 上起一个生产构建（约 30–90 秒），发布状态回写成 commit 的 check-run：
+没有 `deploy.sh` 这一步，也不需要本机有 Vercel 凭据。push 后 Vercel 会在 main 上起一个生产构建（实测 40–90 秒）。**判上线别只盯 commit 状态**：26-12-05 Vercel 既不回写 commit status（`commits/<sha>/statuses` 为空数组、`/status` 的 `contexts` 为 null），check-run 列表里也只有 Actions 那条 `build`，但站点其实已经发好了。所以最硬判据是**产物哈希对齐**：
 
 ```bash
-gh api repos/JacksonHe04/yoyi/commits/$(git rev-parse HEAD)/check-runs --jq '.check_runs[] | .name + " " + .status + " " + (.conclusion // "")'   # gh 在 ~/.local/bin/gh
+curl -sL https://yoyi.inon.space/ | grep -o 'assets/data-[A-Za-z0-9._-]*\.js'   # 线上
+ls dist/assets | grep '^data-'                                                 # 本地 corepack pnpm build 的产物
 ```
 
-看到 Vercel 那条 `completed success` 再往下；仍是 `in_progress` 就每 20 秒重查，最多等 5 分钟。5 分钟还没有成功（或失败），按 §3 的停止条件处理：提交保留，日志写「已 push <sha>；线上未更新（Vercel 构建未完成）」，**不要**改走 `deploy.sh` 硬发——那台机器没有凭据，绕过去只会造成两个产物漂移。
+两者同名即说明线上跑的就是这次的数据（`curl` 首页带 `must-revalidate`，一般 1 分钟内翻）。再加 `gh run list -R JacksonHe04/yoyi --limit 1` 的 `completed success` 兜底。两者都对上就往下走；40 秒后哈希仍是旧的、或 CI 失败，按 §3 的停止条件处理：提交保留，日志写「已 push <sha>；线上未更新（Vercel 构建未完成）」，**不要**改走 `deploy.sh` 硬发——那台机器没有凭据，绕过去只会造成两个产物漂移。
 
 `scripts/deploy.sh` 只在两种人手场景用：改了域名绑定/项目结构，或云端构建坏了需要立刻强发，且必须在有 vercel 登录态或 `VERCEL_TOKEN` 的机器上跑。
 
