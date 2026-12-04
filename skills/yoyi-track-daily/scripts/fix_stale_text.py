@@ -6,9 +6,12 @@
 也写进括号的写法会漏掉，于是同一页里 headline/specs 与榜行自相矛盾
 （SKILL.md §0 铁律 3）。
 
-键是**参评总数**：当期一个 total 唯一对应一张榜（39 文生视频 / 40 图生视频 /
-12 视频编辑 / 118 文生图 / 87 图像编辑），所以能从 `#R/T（S）` 反查该条目的新读数。
-榜单换季（行数变了）要同步改 TOTAL2LABEL，否则脚本会安静地不改。
+定位榜行**先看句内榜别词**（文生图 / 图像编辑 / 文生视频 / 图生视频 / 视频编辑），
+认不出榜别词时才退回按参评总数反查。分母只是线索、不是依据：换季时它会变（26-12-05
+文生图 118→120、图像编辑 87→89），而且旧文案里出现过用错分母的写法
+（`AA 文生视频 927（#35/40）`，那个 /40 是上一季图生视频的行数）。
+替换时名次、分数、分母三样一起取自该条目当期榜行，所以换季不再需要手改历史分母，
+`TOTAL2LABEL` 只作为兜底表存在。
 
 `26-11-28 读数` 这类日期只在同一串里出现「AA」时才跟着改，避免误伤 LMArena 的快照日期。
 
@@ -34,38 +37,80 @@ TOTAL2LABEL = {
     "41": "AA 图生视频",
     "12": "AA 视频编辑",
     "118": "AA 文生图",
+    "120": "AA 文生图",
     "87": "AA 图像编辑",
+    "89": "AA 图像编辑",
 }
 
-# (正则, 模板) —— 模板里 r/t/s 取自正则分组，rank/score 取自榜行
+# (正则, 模板) —— 模板里 r/t/s 取自正则分组，rank/score/bt 取自榜行。
+# 分母一律取榜行的 total（bt），所以上季写下的 /40、/118、/87 会自己换成本期分母。
 SHAPES = [
-    (re.compile(r"#(?P<r>\d+)/(?P<t>\d+)（(?P<s>\d+)"), "#{rank}/{t}（{score}"),
-    (re.compile(r"(?P<s>\d+)（#(?P<r>\d+)/(?P<t>\d+)）"), "{score}（#{rank}/{t}）"),
-    (re.compile(r"第\s*(?P<r>\d+)/(?P<t>\d+)（(?P<s>\d+)"), "第 {rank}/{t}（{score}"),
-    (re.compile(r"Elo\s*(?P<s>\d+)（第\s*(?P<r>\d+)/(?P<t>\d+)）"), "Elo {score}（第 {rank}/{t}）"),
+    (re.compile(r"#(?P<r>\d+)/(?P<t>\d+)（(?P<s>\d+)"), "#{rank}/{bt}（{score}"),
+    (re.compile(r"(?P<s>\d+)（#(?P<r>\d+)/(?P<t>\d+)）"), "{score}（#{rank}/{bt}）"),
+    (re.compile(r"第\s*(?P<r>\d+)/(?P<t>\d+)（(?P<s>\d+)"), "第 {rank}/{bt}（{score}"),
+    (re.compile(r"Elo\s*(?P<s>\d+)（第\s*(?P<r>\d+)/(?P<t>\d+)）"), "Elo {score}（第 {rank}/{bt}）"),
+]
+
+# 匹配点之前句内的榜别词 -> 榜标签。先认榜别词，认不出再按分母反查：
+# 分母会被换季改掉，而「这句说的是哪张榜」的真正依据是榜别词。
+# 26-12-05 实跑：`AA 文生视频 927（#35/40）` 里的 /40 是上一季图生视频的分母，
+# 纯按分母反查会把文生视频的句子改成图生视频的名次。
+BOARD_KW = [
+    ("文生图", "AA 文生图"),
+    ("图像编辑", "AA 图像编辑"),
+    ("文生视频", "AA 文生视频"),
+    ("图生视频", "AA 图生视频"),
+    ("视频编辑", "AA 视频编辑"),
 ]
 
 
-def bench_by_label(entry):
-    """按参评总数索引可用榜行；分数必须纯数字，否则不拿来替换文案。"""
-    out = {}
+def bench_maps(entry):
+    """返回 (按分母索引, 按榜标签索引) 两张榜行表；分数必须纯数字，否则不拿来替换文案。"""
+    by_total, by_lab = {}, {}
     for b in entry.get("benchmarks") or []:
         lab, rank, total, score = b.get("label"), b.get("rank"), b.get("total"), b.get("score")
         if not (lab and rank and total):
             continue
+        row = b if re.fullmatch(r"\d+", str(score) or "") else {**b, "score": None}
+        by_lab[str(lab)] = row
         if str(total) in TOTAL2LABEL and TOTAL2LABEL[str(total)] == lab:
-            out[str(total)] = b if re.fullmatch(r"\d+", str(score) or "") else {**b, "score": None}
-    return out
+            by_total[str(total)] = row
+    return by_total, by_lab
+
+
+def resolve(pre, tot, by_total, by_lab):
+    best, lab = -1, None
+    for kw, name in BOARD_KW:
+        i = pre.rfind(kw)
+        if i >= 0 and i > best:
+            best, lab = i, name
+    if lab and by_lab.get(lab) is not None:
+        return by_lab[lab]
+    return by_total.get(tot)
+
+
+def clause_start(text, pos):
+    """往前找本小句的起点：遇到 、；。，（ 就截断。
+    不截会出跨小句误判——`2.6 文生图 #12/120（1167）、2.6 编辑 #11/87（1152）` 里
+    第二个数最近榜别词是前一句的「文生图」，26-12-05 实跑被写成文生图那一行。"""
+    cut = 0
+    for sep in ("、", "；", "。", "，", "；"):
+        i = text.rfind(sep, 0, pos)
+        if i > cut:
+            cut = i + 1
+    return cut
 
 
 def fix_field(text, boards, date, prev, stats):
     if not text:
         return text
+    by_total, by_lab = boards
     out = text
     for pat, tpl in SHAPES:
         def repl(m):
             tot = m.group("t")
-            b = boards.get(tot)
+            pre = out[max(clause_start(out, m.start()), m.start() - 40):m.start()]
+            b = resolve(pre, tot, by_total, by_lab)
             if not b:
                 return m.group(0)
             # 档位 prose（同族的 Pro / Fast / Max…）不是主行，交给 aa_tiers.py 按榜面同族行重写；
@@ -73,8 +118,8 @@ def fix_field(text, boards, date, prev, stats):
             if is_tier_context(out[max(0, m.start() - 48):m.start()]):
                 stats["tier_skip"] += 1
                 return m.group(0)
-            new = tpl.format(r=m.group("r"), t=tot, s=m.group("s"),
-                             rank=b["rank"], score=b.get("score") or m.group("s"))
+            new = tpl.format(r=m.group("r"), t=tot, s=m.group("s"), rank=b["rank"],
+                             score=b.get("score") or m.group("s"), bt=b["total"])
             if new != m.group(0):
                 stats["num"] += 1
             return new
@@ -96,8 +141,8 @@ def main():
     data = json.load(open(args.data, encoding="utf-8"))
     changed, stats = 0, {"num": 0, "date": 0, "tier_skip": 0}
     for m in data:
-        boards = bench_by_label(m)
-        if not boards:
+        boards = bench_maps(m)
+        if not (boards[0] or boards[1]):
             continue
         before = json.dumps(m, ensure_ascii=False)
         for k in ("headline", "verdict", "note"):

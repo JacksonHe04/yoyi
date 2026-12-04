@@ -137,6 +137,8 @@ IMAGE_ROWS = {
         "HunyuanImage 3.5 (Preview)",
         "HunyuanImage 3.5 (Preview)",
     ),
+    "bfl--flux-3-1-image": ("FLUX 3.1 Image (Quality)", "FLUX 3.1 Image (Quality)"),
+    "bfl--flux-3-image": ("FLUX 3 Image", "FLUX 3 Image"),
 }
 IMAGE_NOTES = {
     "alibaba--qwen-image-2-1": "；Pro 档见榜上 Qwen-Image-2.1-Pro 行",
@@ -147,6 +149,8 @@ IMAGE_NOTES = {
     "krea--krea-3": "；Fast 档见榜上 Krea 3 (Fast) 行",
     "gpt-image-25": "；Flare 档见榜上 GPT Image 2.5 Flare 行",
     "openai--gpt-image-2-6": "；Flare 档见榜上 GPT Image 2.6 Flare 行",
+    "bfl--flux-3-1-image": "；Fast 档见榜上 FLUX 3.1 Image (Fast) 行",
+    "bfl--flux-3-image": "；同族 Klein 档见榜上 FLUX 3 Image Klein 行",
 }
 ANCHOR = {"bfl--flux-2-dev"}
 

@@ -23,16 +23,30 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[3] / "src/data/models-unified.json"
 
-# 当期分母 -> (TSV 里的 board 名, 榜标签)
+# 当期分母 -> (TSV 里的 board 名, 榜标签)。分母每换季都会变（26-12-05 文生图 118→120、
+# 图像编辑 87→89），所以它只当兜底：优先按句内榜别词认榜，分母一律取当日该榜的行数。
 TOT = {
     "39": ("t2v", "AA 文生视频"),
     "41": ("i2v", "AA 图生视频"),
     "12": ("edit", "AA 视频编辑"),
     "118": ("t2i", "AA 文生图"),
+    "120": ("t2i", "AA 文生图"),
     "87": ("imgedit", "AA 图像编辑"),
+    "89": ("imgedit", "AA 图像编辑"),
 }
 
-# 档位词：出现在 `#R/T（S）` 前面就认定这句在说变体，不是主行
+# 句内榜别词 -> board key（离匹配点最近的赢，且不得越过 、；。 这类子句边界）
+BOARD_KW = [
+    ("文生图", "t2i"),
+    ("图像编辑", "imgedit"),
+    ("文生视频", "t2v"),
+    ("图生视频", "i2v"),
+    ("视频编辑", "edit"),
+]
+
+# 档位词：出现在 `#R/T（S）` 前面就认定这句在说变体，不是主行。
+# 另外认「<版本/档位名> + 支/档」这种中文写法（`1.5 支 #46/118（1020）`、`Dev 支 …`）：
+# 26-12-05 它没有英文档位词，被 fix_stale_text 按条目的主行塌过一次。
 TIER_WORDS = [
     "Ultra", "Highspeed", "Instant", "Quality", "Utility", "Preview", "Standard",
     "Omni", "Turbo", "Flash", "Large", "Medium", "Kontext", "Base", "Mini", "Lite",
@@ -40,23 +54,22 @@ TIER_WORDS = [
     "4Step", "720p", "1080p", "Sunburst", "Flare", "Edit", "Image Edit",
 ]
 TIER_RE = re.compile("(" + "|".join(re.escape(w) for w in TIER_WORDS) + r")", re.I)
-CLAUSE = re.compile(r"(?P<ctx>[^；。]{0,48}?)#(?P<r>\d{1,3})/(?P<t>\d{2,3})[（(](?P<s>\d{3,4})[）)]")
+CN_TIER_RE = re.compile(r"(?:\d+(?:\.\d+)?|[A-Za-z][A-Za-z0-9.\-]*)\s*[支档](?!持|付|援)")
+CLAUSE = re.compile(r"(?P<ctx>[^；。，]{0,48}?)#(?P<r>\d{1,3})/(?P<t>\d{2,3})[（(](?P<s>\d{3,4})[）)]")
 
 # 条目名与榜面族名对不上时的别名（左边是条目 id 的关键词，右边是榜面上的族名前缀）
 FAMILY_ALIAS = {
     "alibaba--wan-2-7-image": ["wan 2.7"],
     "alibaba--wan-2-6-image": ["wan 2.6"],
     "minimax--h3-image": ["h3-image"],
+    "microsoft--mai-image-2-7": ["mai-image-2.7"],
     # MAI-2.6 的 note 故意引用上一代 2.5 的三行；不给它 2.5 别名，
     # 否则「Flash 档」会在 2.5-Flash 与 2.6-Flash 之间乱挑，把对的改成错的。
     "microsoft--mai-image-2-6": ["mai-image-2.6"],
     "hidream--hidream-o1-image": ["hidream-o1-image", "hidream-o1-edit"],
-    "hidream--hidream-o1-image-1-5": ["hidream-o1-image-1.5", "hidream-o1-image"],
-    "microsoft--mai-image-2-7": ["mai-image-2.7"],
+    "hidream--hidream-o1-image-1-5": ["hidream-o1-image-1.5"],
     "bytedance--seedance-2-5": ["seedance 2.5"],
     "aishi--pixverse-v6": ["pixverse v6"],
-    "hidream--hidream-o1-image": ["hidream-o1-image"],
-    "hidream--hidream-o1-image-1-5": ["hidream-o1-image-1.5"],
     "google-deepmind--nano-banana-2": ["nano banana 2"],
     "openai--gpt-image-1": ["gpt image 1"],
     "recraft--v4-1": ["recraft v4.1"],
@@ -77,8 +90,8 @@ def norm(s: str) -> str:
 
 
 def is_tier_context(ctx: str) -> bool:
-    """这段 `#R/T（S）` 之前是否出现档位词（含「X 档」「…Pro 行」这类写法）。"""
-    return bool(ctx) and bool(TIER_RE.search(ctx))
+    """这段 `#R/T（S）` 之前是否出现档位词（含「X 档」「X 支」「…Pro 行」这类写法）。"""
+    return bool(ctx) and bool(TIER_RE.search(ctx) or CN_TIER_RE.search(ctx))
 
 
 def load_rows(video: str, t2i: str, edit: str):
@@ -150,21 +163,37 @@ def main() -> int:
             def repl(mm):
                 nonlocal fixed, miss
                 ctx, r, t, s = mm.group("ctx"), mm.group("r"), mm.group("t"), mm.group("s")
-                if t not in TOT or not is_tier_context(ctx):
+                board_key = None
+                best = -1
+                for kw, key in BOARD_KW:
+                    i = ctx.rfind(kw)
+                    if i > best:
+                        best, board_key = i, key
+                if board_key is None:
+                    board_key = TOT.get(t, (None, None))[0]
+                if board_key is None:
                     return mm.group(0)
-                board_key, _label = TOT[t]
-                tier = TIER_RE.findall(ctx)[-1]
-                hits = find_row(boards.get(board_key, []), fams, tier, ctx, entry_ver)
+                rows = boards.get(board_key, [])
+                if not is_tier_context(ctx):
+                    return mm.group(0)
+                tiers_found = TIER_RE.findall(ctx)
+                if not tiers_found:  # 「1.5 支」「2.5 档」这类跨代引用没有英文档位词，交人判断
+                    miss += 1
+                    print(f"MISS {m['id']} {field}: 「{ctx[-14:]}」#{r}/{t}（{s}）句中无档位词")
+                    return mm.group(0)
+                tier = tiers_found[-1]
+                total_now = len(rows) or int(t)
+                hits = find_row(rows, fams, tier, ctx, entry_ver)
                 if not hits:
                     miss += 1
-                    cands = [x for x in boards.get(board_key, []) if any(f in norm(x["model"]) for f in fams) and tier.lower() in norm(x["model"])]
+                    cands = [x for x in rows if any(f in norm(x["model"]) for f in fams) and tier.lower() in norm(x["model"])]
                     print(f"MISS {m['id']} {field}: 「{tier}」#{r}/{t}（{s}）无唯一同族行；候选 " + (" / ".join(f"#{x['rank']}{x['elo']}{x['model']}" for x in cands[:3]) or "空"))
                     return mm.group(0)
                 hit = hits[0]
-                if (int(hit["rank"]), hit["elo"]) == (int(r), s):
+                if (int(hit["rank"]), hit["elo"], int(total_now)) == (int(r), s, int(t)):
                     return mm.group(0)
                 fixed += 1
-                return f"{ctx}#{hit['rank']}/{t}（{hit['elo']}）"
+                return f"{ctx}#{hit['rank']}/{total_now}（{hit['elo']}）"
 
             m[field] = CLAUSE.sub(repl, txt)
         if m.get("note") and f"{a.date} 读数" not in str(m["note"]) and "读数" in str(m["note"]):
