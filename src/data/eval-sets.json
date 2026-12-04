@@ -92,8 +92,8 @@
    "label": "视频榜",
    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
   },
-  "note": "相邻名次的置信区间大量重叠，「第 2」和「第 5」经常统计上不可分；读数必须带日期。榜单按版本换代（T2V v2.1 / I2V v1.1），被取代或达不到标准的模型会被移出榜，旧分不可比。另注意两点：①榜上的 1000.0 是锚点常数（Kling 3.0 Pro、Wan 2.1 14B 被钉在 1000），不是实测值；②AA 只收录到「上一版」，新版常无读数（如 Vidu 只到 Q4 Preview、LTX 只到 2.5），引用必须标版本，不能把旧版分数张冠李戴给新版。",
-  "checkedAt": "26-12-04",
+  "note": "相邻名次的置信区间大量重叠，「第 2」和「第 5」经常统计上不可分；读数必须带日期。榜单按版本换代（T2V v2.1 / I2V v1.1），被取代或达不到标准的模型会被移出榜，旧分不可比。另注意两点：①榜上的 1000.0 是锚点常数（Kling 3.0 Pro、Wan 2.1 14B 被钉在 1000），不是实测值；②AA 只收录到「上一版」，新版常无读数（如 Vidu 只到 Q4 Preview、LTX 只到 2.5），引用必须标版本，不能把旧版分数张冠李戴给新版。 26-12-05：三榜仍为 39 / 41 / 12 行，与上一日同季；名次变化都是 ±1–2 Elo 的日更抖动（文生视频榜首由 Wan 3.0 与 Utopai X 并列 1175 变成 Wan 3.0 1174 单独第一）。",
+  "checkedAt": "26-12-05",
   "teamId": "artificial-analysis"
  },
  {
@@ -101,7 +101,7 @@
   "name": "Artificial Analysis 图像榜",
   "modality": "image",
   "maintainer": "Artificial Analysis",
-  "size": "T2I 118 行 + 编辑 87 行（AA-Image-T2I v2.1 / AA-Image-Editing v2.1，26-12-04）",
+  "size": "T2I 120 行 + 编辑 89 行（AA-Image-T2I v2.1 / AA-Image-Editing v2.1，26-12-05）",
   "metrics": [
    "文生图 Elo",
    "图像编辑 Elo",
@@ -116,8 +116,8 @@
    "label": "文生图榜",
    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
   },
-  "note": "优先纳入有可调用 API 的模型，纯研究模型可能不在榜上。榜单版本为 Image v2.1 / Editing v2.1，2026-09 重新锚定后旧分一律不可比。1000.0 是锚点常数（FLUX.2 [dev]），不是实测值。编辑榜 https://artificialanalysis.ai/image/leaderboard/editing",
-  "checkedAt": "26-12-04",
+  "note": "优先纳入有可调用 API 的模型，纯研究模型可能不在榜上。榜单版本为 Image v2.1 / Editing v2.1，2026-09 重新锚定后旧分一律不可比。1000.0 是锚点常数（FLUX.2 [dev]），不是实测值。编辑榜 https://artificialanalysis.ai/image/leaderboard/editing 26-12-05 行数 118→120、87→89：多出来的两行是当天入榜的 FLUX 3.1 Image（Quality / Fast 两档），不是重算或换季，所以旧分仍可比；但引用名次必须标当期分母，跨日比较要认 120/89。",
+  "checkedAt": "26-12-05",
   "teamId": "artificial-analysis"
  },
  {
@@ -602,8 +602,8 @@
    "label": "MMMU-Pro",
    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
   },
-  "note": "页面是图表，没有表格；数据从图表 <title> 与分数标签按 x 位置配对读出。27 名的分母只是这 27 个被 AA 实测的模型，不是它跟踪的 302 个。 同一次评测会留下带日期的快照行（如 Qwen3.8 Max 与 Qwen3.8 Max (0902)），算作两个成绩会重复计分。26-12-04：榜面「Step 5」（#27，76%）与库内 Step 5 Preview 是否同一型号未核到官方发布物，暂不接读数。",
-  "checkedAt": "26-12-04",
+  "note": "页面是图表，没有表格；数据从图表 <title> 与分数标签按 x 位置配对读出。27 名的分母只是这 27 个被 AA 实测的模型，不是它跟踪的 302 个。 同一次评测会留下带日期的快照行（如 Qwen3.8 Max 与 Qwen3.8 Max (0902)），算作两个成绩会重复计分。26-12-04：榜面「Step 5」（#27，76%）与库内 Step 5 Preview 是否同一型号未核到官方发布物，暂不接读数。 26-12-05：榜面 27 行与库内 25 条读数逐条对上，无变化。榜上「Gemini 3.1 Pro Preview」（#18，82%）仍核不到官方发布物，「Step 5」（#27，76%）与库内 Step 5 Preview 的型号归属仍未定，两条都不接读数。",
+  "checkedAt": "26-12-05",
   "teamId": "artificial-analysis"
  },
  {
@@ -625,8 +625,8 @@
    "label": "镜像视觉榜",
    "url": "https://aitntnews.com/arena/vision/"
   },
-  "note": "官方 arena.ai 被 Cloudflare 按 IP 拦截，条目读数取自 aitntnews 镜像（2026-10-19）。26-12-03 / 26-12-04 连续两次复核：镜像最新期仍是 2026-11-08，166 行里 70 行票数为 0、价格列 166 行整列为空，属沿用旧 Elo 的残缺快照，不采用；榜首已挂出 Claude Fable 5 (High) 1309、Claude Opus 4.7 1300、Qwen3.8-Max 1299 等新款，但票数为 0，说明只是换了名单没重算；库内视觉 Elo 继续沿用 2026-10-19 期。同一模型的高低档在榜上分行，条目只记最好的一档并在 note 标明；分母 167 是 10-19 期行数。",
-  "checkedAt": "26-12-04",
+  "note": "官方 arena.ai 被 Cloudflare 按 IP 拦截，条目读数取自 aitntnews 镜像（2026-10-19）。26-12-03 / 26-12-04 连续两次复核：镜像最新期仍是 2026-11-08，166 行里 70 行票数为 0、价格列 166 行整列为空，属沿用旧 Elo 的残缺快照，不采用；榜首已挂出 Claude Fable 5 (High) 1309、Claude Opus 4.7 1300、Qwen3.8-Max 1299 等新款，但票数为 0，说明只是换了名单没重算；库内视觉 Elo 继续沿用 2026-10-19 期。同一模型的高低档在榜上分行，条目只记最好的一档并在 note 标明；分母 167 是 10-19 期行数。 26-12-05 第三次复核：镜像最新期仍是 2026-11-08，166 行里 70 行票数为 0、价格列整列为空，仍是「换名单不重算」的残缺快照，视觉 Elo 继续沿用 2026-10-19 期。",
+  "checkedAt": "26-12-05",
   "teamId": "designarena"
  },
  {
@@ -815,5 +815,29 @@
   "teamId": "",
   "updated": "26-12-01 发布",
   "checkedAt": "26-12-04"
+ },
+ {
+  "id": "wbench-long",
+  "name": "WBench-Long",
+  "modality": "interactive",
+  "metrics": [
+   "长会话导航指令遵循",
+   "回访成功率（空间记忆）",
+   "同等指令的旋转误差",
+   "累积位姿漂移",
+   "原生生成长度上限"
+  ],
+  "purpose": "把交互式世界模型的评测从「几分钟」拉到「一小时」：840 段第一人称导航、120 个场景，用共享等时长反动作脚本 + 局部运动估计压漂移，再用带门槛的回访校验剔掉静止或崩掉的 rollout。",
+  "size": "arXiv 2612.05396（26-12-03 挂出）；840 sessions / 120 environments / 17 个开源权重模型参评，6 位作者",
+  "baseline": "",
+  "note": "评的是长时程一致性，和 AA 视频榜的成片人偏好不是同一把尺，不能并列。与 WorldArena / WorldScore 的差别在会话时长与「重启后能否回到旧地点」这类记忆指标；论文报的 82.52% 两分钟内回访率是参评模型的最佳值，属作者自建口径（厂商/作者自评），未经第三方复测。维护方为论文作者团队，无单一机构归属，teamId 留空；读数尚未接入任何模型条目，先登记存在性与口径。",
+  "doc": {
+   "label": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05396"
+  },
+  "maintainer": "论文作者（Kaining Ying 等 6 人），机构未逐一核实",
+  "teamId": "",
+  "updated": "26-12-03 发布",
+  "checkedAt": "26-12-05"
  }
 ]

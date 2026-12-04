@@ -857,14 +857,18 @@
    "图片生成",
    "视频生成"
   ],
-  "note": "FLUX 系列的开发方；FLUX 3 是一个多模态模型，统一覆盖图像、视频、音频与动作预测（官方页面口径）。",
+  "note": "FLUX 系列的开发方。FLUX 3 是一个多模态模型，官方称统一覆盖图像、视频、音频与动作预测（官方页面口径）；图像线现在的主行是 26-12-03 的 FLUX 3.1 Image（fast / quality 两档，同一端点做生成与编辑），上一代 FLUX 3 Image 与 Klein 档仍在榜上，已分条登记。",
   "links": [
    {
     "label": "官网",
     "url": "https://bfl.ai/"
+   },
+   {
+    "label": "FLUX 3.1 Image 发布",
+    "url": "https://bfl.ai/blog/flux-3-1"
    }
   ],
-  "checkedAt": "26-10-28",
+  "checkedAt": "26-12-05",
   "region": "国外"
  },
  {
