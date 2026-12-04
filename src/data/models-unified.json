@@ -23844,5 +23844,192 @@
   "fetched": "2026-12-05",
   "assessed": true,
   "baseline": false
+ },
+ {
+  "id": "bfl--flux-3-1-image",
+  "name": "FLUX 3.1 Image",
+  "org": "bfl",
+  "teamId": "bfl",
+  "category": "image-gen",
+  "date": "26-12-03",
+  "released": "26-12-03",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "AA 文生图第 7（1185）、图像编辑第 8（1171）；官方主打 3 秒级生成与编辑",
+  "verdict": "BFL 这一代把卖点放在速度×量产成本：官方称它是「全球最快的前沿图像模型」，1MP 约 3 秒、16MP 15 秒内（厂商自评，fast 2.7s / quality 3.2s 是 blog 图表口径）。第三方侧 AA 当天即收录：文生图 Quality 档 #7/120（1185）、图像编辑 #8/89（1171），比自家 FLUX 3 Image（#23 / #24）高出约 70 分，官方转述的「较上一代前进 14 位、高于 Nano Banana 2.1」与榜面方向一致，但「快过任何模型」仍是厂商口径，AA 榜只给质量分、不给时延排名。引用时把它当 BFL 当前主力图像模型，别再用 FLUX 3 Image 当代次。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 文生图 Quality 档榜上第 7、图像编辑第 8；Fast 档两榜各低一位"
+   },
+   {
+    "label": "规格",
+    "value": "生成与编辑同一端点；1–16 MP（原生 2K/4K）；mask/框选局部编辑，其余像素不动；多参考一致性"
+   },
+   {
+    "label": "价格",
+    "value": "1MP：fast $0.015/张、quality $0.030/张（含输入图）；AA 列价 $15.00 / $30.00 每千张"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 文生图",
+    "rank": 7,
+    "total": 120,
+    "score": "1185",
+    "date": "26-12-05",
+    "note": "26-12-05 读数；6,106 票；Fast 档见榜上 FLUX 3.1 Image (Fast) 行"
+   },
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 图像编辑",
+    "rank": 8,
+    "total": 89,
+    "score": "1171",
+    "date": "26-12-05",
+    "note": "26-12-05 读数；6,266 票；Fast 档见榜上 FLUX 3.1 Image (Fast) 行"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "Image Studio；BFL API（POST https://api.bfl.ai/v1/flux-3-1-image）",
+   "price": "fast $0.015 / quality $0.030 每张（1MP）",
+   "note": "26-12-03 起 Image Studio 与 API 即可调用；权重不开源，走商用授权 + 官方驻场微调（厂商口径）"
+  },
+  "tags": [
+   "AA 文生图第 7（1185）",
+   "AA 编辑第 8（1171）",
+   "3 秒级",
+   "fast/quality 两档"
+  ],
+  "note": "AA 榜面 Quality 与 Fast 分行：Fast 档文生图 #8（1184）、编辑 #9（1163），$15.00 /1k；本条取 Quality 主行。官方 blog 称「third-party Elo 上较 FLUX 3 Image 前进 14 位」，属厂商转述第三方，榜面名次以 AA 当日读数为准。",
+  "sources": [
+   {
+    "label": "BFL 官方博客",
+    "url": "https://bfl.ai/blog/flux-3-1"
+   },
+   {
+    "label": "AA 文生图榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   },
+   {
+    "label": "AA 图像编辑榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/editing"
+   }
+  ],
+  "links": [
+   {
+    "label": "BFL 官方博客",
+    "url": "https://bfl.ai/blog/flux-3-1"
+   },
+   {
+    "label": "模型页",
+    "url": "https://bfl.ai/models/flux-3-1-image"
+   }
+  ],
+  "fetched": "2026-12-05",
+  "assessed": true,
+  "baseline": false,
+  "repo": null,
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "kind": null
+ },
+ {
+  "id": "bfl--flux-3-image",
+  "name": "FLUX 3 Image",
+  "org": "bfl",
+  "teamId": "bfl",
+  "category": "image-gen",
+  "date": "26-10-01",
+  "released": "26-10-01",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "AA 文生图 #23/120（1114）、图像编辑 #24/89（1121）；BFL 上一代图像主力",
+  "verdict": "补记条目：它一直在两张图像主榜上，此前库里只有 Klein 档。官方 FLUX 3 blog（2026-07-23）里图像部分还写着「初步结果、未来几周开早期访问」，AA 榜标注发布月 Oct 2026，故日期取月精度。榜面上文生图 #23/120（1114）、编辑 #24/89（1121），单档无 Quality/Fast 分行；26-12-03 FLUX 3.1 Image 上线后一次拉开约 70 分，代次已让位，引用「BFL 最新图像模型」应指向 3.1。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 文生图第 23、图像编辑第 24；同族 Klein 档两榜都在其后十几位"
+   },
+   {
+    "label": "规格",
+    "value": "文生图 + 编辑；原生 2K/4K，多参考图（ref_image_1…5），像素级局部修改"
+   },
+   {
+    "label": "价格",
+    "value": "AA 列价 $48.00 每千张"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 文生图",
+    "rank": 23,
+    "total": 120,
+    "score": "1114",
+    "date": "26-12-05",
+    "note": "26-12-05 读数；7,135 票；同族 Klein 档见榜上 FLUX 3 Image Klein 行"
+   },
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 图像编辑",
+    "rank": 24,
+    "total": 89,
+    "score": "1121",
+    "date": "26-12-05",
+    "note": "26-12-05 读数；6,086 票；同族 Klein 档见榜上 FLUX 3 Image Klein 行"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "Image Studio；BFL API",
+   "price": "$48.00 / 千张（AA 列价）",
+   "note": "模型页提供「commercial weights license + 自有基础设施部署」，需联系销售；不开源"
+  },
+  "tags": [
+   "AA 文生图第 23",
+   "上一代",
+   "月精度日期"
+  ],
+  "note": "日期为月精度（AA 标 Oct 2026；官方 FLUX 3 blog 2026-07-23 首发时图像仍是 early access），待官方 GA 日确认。同族 Klein 档另有条目 bfl--flux-3-image-klein-comfy。",
+  "sources": [
+   {
+    "label": "BFL FLUX 3 Image 模型页",
+    "url": "https://bfl.ai/models/flux-3-image"
+   },
+   {
+    "label": "AA 文生图榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   },
+   {
+    "label": "AA 图像编辑榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/editing"
+   }
+  ],
+  "links": [
+   {
+    "label": "模型页",
+    "url": "https://bfl.ai/models/flux-3-image"
+   },
+   {
+    "label": "BFL FLUX 3 发布",
+    "url": "https://bfl.ai/blog/flux-3"
+   }
+  ],
+  "fetched": "2026-12-05",
+  "assessed": true,
+  "baseline": false,
+  "repo": null,
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "kind": null
  }
 ]
