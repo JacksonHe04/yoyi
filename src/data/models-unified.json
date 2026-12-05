@@ -24033,5 +24033,446 @@
   "likes": null,
   "license": null,
   "kind": null
+ },
+ {
+  "id": "stepfun--step-5",
+  "name": "Step 5",
+  "org": "StepFun",
+  "teamId": "stepfun",
+  "category": "vision",
+  "date": "26-12-01",
+  "released": "26-12-01",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "阶跃旗舰正式版：AA 综合智能指数 40（Preview 29），视觉榜尾第 27/27",
+  "verdict": "12-01 从 Preview 转正，官方口径是「延续 Preview 架构」，所以智能指数与效率跳了一档（40 vs 29、整套评测输出 token -38%）；但视觉不是它的强项——AA 独立 MMMU-Pro 只给到 76%，在当期 27 行实测里排最后。别把 AA 指数 40 当视觉能力引用，那是通用榜，站内不进视觉排名。",
+  "specs": [
+   {
+    "label": "视觉（AA）",
+    "value": "MMMU-Pro 76%（第 27/27，AA 独立评测）"
+   },
+   {
+    "label": "AA 综合智能指数",
+    "value": "40（官方公告转述 AA；同期 Step 5 Preview 29）"
+   },
+   {
+    "label": "效率（厂商自评）",
+    "value": "整套评测输出 token 较 Preview -38%；单任务加权平均输出 -53%、API 成本 -36%"
+   },
+   {
+    "label": "输入",
+    "value": "文本 / 图片 / 视频（承接 Preview 的旗舰基模定位）；输出文本"
+   },
+   {
+    "label": "接入",
+    "value": "12-01 起阶跃开放平台，另有阿里云百炼、OpenRouter、Qoder 等渠道"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-mmmu-pro",
+    "label": "MMMU-Pro（AA 独立评测）",
+    "rank": 27,
+    "total": 27,
+    "score": "76%",
+    "date": "26-12-06",
+    "note": "26-12-06 榜面「Step 5」行；AA 独立评测，当期 27 个模型实测。与 Step 5 Preview 是两代，榜上分列"
+   },
+   {
+    "label": "AA Intelligence Index v5.0（通用榜）",
+    "metric": "AA Intelligence Index",
+    "value": "40",
+    "date": "26-12-01",
+    "note": "厂商公告转述 AA 的通用智力指数，只作读数，不进视觉排名"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "阶跃开放平台 / 阿里云百炼 / OpenRouter 等",
+   "note": "12-01 正式开放使用；权重未开源"
+  },
+  "tags": [
+   "旗舰正式版",
+   "AA 指数 40",
+   "MMMU-Pro 76%"
+  ],
+  "note": "站内与 step-5-preview（26-09-20）分列两条：架构同源但榜面是两个型号行、读数各一份。AA 榜面当日另有「Gemini 3.1 Pro Preview」「MiniMax-M4」「GLM-5.4 (max)」「Qwen4 35B A3B (xhigh)」三行同期入档。",
+  "sources": [
+   {
+    "label": "阶跃官方发布页",
+    "url": "https://www.stepfun.com/news/step-5"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "links": [
+   {
+    "label": "阶跃官方发布页",
+    "url": "https://www.stepfun.com/news/step-5"
+   },
+   {
+    "label": "Step 5 平台文档",
+    "url": "https://platform.stepfun.com/docs/zh/guides/models/step-5"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "fetched": "2026-12-06",
+  "assessed": true
+ },
+ {
+  "id": "zhipu--glm-5-4",
+  "name": "GLM-5.4",
+  "org": "智谱",
+  "teamId": "zhipu",
+  "category": "vision",
+  "date": "26-11-23",
+  "released": "26-11-23",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "智谱首款 Loop Transformer 旗舰，这一代才补上视觉输入；MMMU-Pro 79%（第 25/27）",
+  "verdict": "官方把 5.4 说成第一代采用 Loop Transformer（一组共享权重层循环执行）的旗舰，并首次把视觉理解纳入产品口径——所以它是「主力模型顺带会看」，不是视觉专模：AA 独立 MMMU-Pro 79% 排在 25/27。官方「智能水平相当于 2–3T 级模型」属厂商自评，不能拿来和第三方榜名次并列。公布日 11-23、国内 API 上线 12-02 是两个日子。",
+  "specs": [
+   {
+    "label": "视觉（AA）",
+    "value": "MMMU-Pro 79%（第 25/27，AA 独立评测，max 档）"
+   },
+   {
+    "label": "架构（厂商自评）",
+    "value": "Loop Transformer：共享权重层循环执行，官方称智能水平达 2–3T 级模型"
+   },
+   {
+    "label": "输入",
+    "value": "视频 / 图像 / 文本 / 文件；输出文本"
+   },
+   {
+    "label": "上下文",
+    "value": "1M tokens，最大输出 128K"
+   },
+   {
+    "label": "接入",
+    "value": "OpenAI Chat Completion / Response 与 Anthropic Messages 协议；标准端点默认开启保留式思考"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-mmmu-pro",
+    "label": "MMMU-Pro（AA 独立评测）",
+    "rank": 25,
+    "total": 27,
+    "score": "79%",
+    "date": "26-12-06",
+    "note": "26-12-06 榜面「GLM-5.4 (max)」行，取 max 档；AA 独立评测，当期 27 个模型实测"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "bigmodel / z.ai（26-12-02 上线）",
+   "note": "官方发布记录只给 API，未见权重"
+  },
+  "tags": [
+   "Loop Transformer",
+   "首次带视觉输入",
+   "MMMU-Pro 79%"
+  ],
+  "note": "日期口径：11-23 公布（z.ai 研究页 / 官方博客），12-02 国内 API 上线（docs.bigmodel.cn 发布记录），本条 date 取公布日。官方另称「200 个真实编程场景内部实战评测国产模型前列」，是自建口径，未收进 specs 数字。",
+  "sources": [
+   {
+    "label": "GLM-5.4 官方模型文档",
+    "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4"
+   },
+   {
+    "label": "智谱发布记录",
+    "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "links": [
+   {
+    "label": "GLM-5.4 官方模型文档",
+    "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4"
+   },
+   {
+    "label": "智谱研究页",
+    "url": "https://www.zhipuai.cn/zh/research"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "fetched": "2026-12-06",
+  "assessed": true
+ },
+ {
+  "id": "minimax--minimax-m4",
+  "name": "MiniMax-M4",
+  "org": "MiniMax",
+  "teamId": "minimax",
+  "category": "vision",
+  "date": "26-12-03",
+  "released": "26-12-03",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "MiniMax 原生多模态旗舰：2.74T 总参 / 激活 660B，权重仍未开放",
+  "verdict": "M4 是 MiniMax 迄今最智能的一代，官方口径总参数 2.74 万亿、单 token 激活 660 亿、1M 上下文，输入含文本/图片/视频；AA 独立 MMMU-Pro 给 81%（第 22/27），在榜上属中下游，说明它的主力仍是编码与 agent，不是视觉。要留意两处口径：官方宣称的评测名次全部来自自建集合，且发布说明自述公开版本限制了部分高危能力（漏洞利用/密码类），「开源」目前只是承诺。",
+  "specs": [
+   {
+    "label": "视觉（AA）",
+    "value": "MMMU-Pro 81%（第 22/27，AA 独立评测）"
+   },
+   {
+    "label": "参数或规模（官方口径）",
+    "value": "总参数 2.74 万亿 / 单 token 激活 660 亿（MoE）"
+   },
+   {
+    "label": "上下文",
+    "value": "1M tokens"
+   },
+   {
+    "label": "输入",
+    "value": "文本 / 图片 / 视频"
+   },
+   {
+    "label": "厂商自评",
+    "value": "官方称 30 项评测中 27 项开源模型第一、编程类 11 项 10 项第一（自建评测集合）"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-mmmu-pro",
+    "label": "MMMU-Pro（AA 独立评测）",
+    "rank": 22,
+    "total": 27,
+    "score": "81%",
+    "date": "26-12-06",
+    "note": "26-12-06 榜面「MiniMax-M4」行；AA 独立评测，当期 27 个模型实测"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "MiniMax 开放平台 / MiniMax Code（12-03 首发）",
+   "note": "官方称完成内部及第三方安全评测后再开放权重，截至 26-12-06 未见权重放出；引用别写成「开源模型」"
+  },
+  "tags": [
+   "原生多模态",
+   "2.74T / 660B 激活",
+   "权重待开放"
+  ],
+  "note": "一手依据是公司 IR 页（把 M4 与 H3、H3 Image 并列为自研模型）与 12-04 的官方研究文；发布日的具体参数由媒体转述官方介绍，按官方口径记。公开版限制能力的说法出自发布说明本身（二手转述），只作提示不作结论。",
+  "sources": [
+   {
+    "label": "MiniMax IR",
+    "url": "https://ir.minimax.io/zh-HK"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "links": [
+   {
+    "label": "MiniMax 新闻",
+    "url": "https://www.minimax.io/news"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "fetched": "2026-12-06",
+  "assessed": true
+ },
+ {
+  "id": "alibaba--qwen4-35b-a3b",
+  "name": "Qwen4-35B-A3B",
+  "org": "Alibaba",
+  "teamId": "alibaba",
+  "category": "vision",
+  "date": "26-12-04",
+  "released": "26-12-04",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "Qwen4 首款中小尺寸开源权重：35B / 激活 3B，Apache-2.0，可跑单卡",
+  "verdict": "Qwen4 架构（线性注意力 + 稀疏注意力混合、n-gram embedding）第一次落到开源中小尺寸：模型卡给 35B 总参 / 3B 激活，另加 20B n-gram embedding 与 2B MTP，原生 1M 上下文，带视觉编码器（文本/图像/视频输入）。AA 独立 MMMU-Pro 76%（第 26/27，xhigh 档）——在 27 行榜里偏后，但它真正的位置是「同期开源小模型里少见的长程 agent + 单卡可部署」。激活参数有两种官方口径（模型卡 3B / HF 博客约 3.8B），引用时注明来源。",
+  "specs": [
+   {
+    "label": "视觉（AA）",
+    "value": "MMMU-Pro 76%（第 26/27，AA 独立评测，xhigh 档）"
+   },
+   {
+    "label": "参数或规模",
+    "value": "35B 总参 / 3B 激活（MoE 256 专家，8 路由 + 1 共享），另 20B n-gram embedding + 2B MTP；权重文件 57B"
+   },
+   {
+    "label": "上下文",
+    "value": "1,048,576 tokens 原生"
+   },
+   {
+    "label": "输入",
+    "value": "文本 / 图像 / 视频（Causal LM with Vision Encoder）"
+   },
+   {
+    "label": "推理档位",
+    "value": "reasoning_effort：xhigh / high / low / off，默认 high 且保留思考"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-mmmu-pro",
+    "label": "MMMU-Pro（AA 独立评测）",
+    "rank": 26,
+    "total": 27,
+    "score": "76%",
+    "date": "26-12-06",
+    "note": "26-12-06 榜面「Qwen4 35B A3B (xhigh)」行，取 xhigh 档；AA 独立评测，当期 27 个模型实测"
+   }
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "license": "apache-2.0",
+   "api": "Qwen Cloud / 千问 AI 平台（平头哥真武芯片）",
+   "note": "12-04 权重同步上 Hugging Face 与魔搭，可免费下载、部署、商用"
+  },
+  "tags": [
+   "开源权重",
+   "Apache-2.0",
+   "1M 上下文",
+   "MMMU-Pro 76%"
+  ],
+  "note": "与 alibaba--qwen4-max（26-11-16，闭源旗舰）是同一代的两条产品线，榜面行名也不同，分列。国内通稿口径「激活 3B」与 HF 博客「约 3.8B 激活 + 20.5B PLE（合计约 56B）」并存，本条取模型卡口径。",
+  "sources": [
+   {
+    "label": "Qwen4-35B-A3B 模型卡",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "links": [
+   {
+    "label": "Qwen4-35B-A3B 模型卡",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   },
+   {
+    "label": "Qwen 博客",
+    "url": "https://qwen.ai/blog"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "repo": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "license": "apache-2.0",
+  "fetched": "2026-12-06",
+  "assessed": true
+ },
+ {
+  "id": "google-deepmind--gemini-3-1-pro-preview",
+  "name": "Gemini 3.1 Pro Preview",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "category": "vision",
+  "date": "26-02-19",
+  "released": "26-02-19",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "3 系列的 3.1 迭代（Preview）：MMMU-Pro 82%（第 18/27），补上站内 Pro 线缺口",
+  "verdict": "官方定位是 Gemini 3 系列的下一代核心智能，2-19 以 preview 形态分批开放，3 月初 gemini-3-pro-preview 端点直接改指 3.1 pro preview。AA 独立 MMMU-Pro 82% 排 18/27——比同期 Flash 线（3.6/3.7/3.8 Flash 83–86%）略低，比新一代 Carbon/Argon 差 6–7 个点；换句话说它现在在榜上是「上一代主力」，引用别当最新旗舰。官方 ARC-AGI-2 77.1%、SWE-bench Verified 80.6% 属厂商自评。",
+  "specs": [
+   {
+    "label": "视觉（AA）",
+    "value": "MMMU-Pro 82%（第 18/27，AA 独立评测）"
+   },
+   {
+    "label": "状态",
+    "value": "Preview（DeepMind 模型页明确标注，非 GA）"
+   },
+   {
+    "label": "输入",
+    "value": "文本 / 图像 / 视频 / 音频 / PDF"
+   },
+   {
+    "label": "知识截止",
+    "value": "2025-01（模型页）"
+   },
+   {
+    "label": "厂商自评",
+    "value": "ARC-AGI-2 77.1%；SWE-bench Verified 80.6%（官方发布口径）"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-mmmu-pro",
+    "label": "MMMU-Pro（AA 独立评测）",
+    "rank": 18,
+    "total": 27,
+    "score": "82%",
+    "date": "26-12-06",
+    "note": "26-12-06 榜面「Gemini 3.1 Pro Preview」行；AA 独立评测，当期 27 个模型实测"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "Gemini API / AI Studio / Vertex AI / Gemini app / NotebookLM",
+   "note": "26-02-19 起分批开放：开发者 preview，企业与消费者渠道随后；3-03 起 3-pro-preview 端点指向本型号"
+  },
+  "tags": [
+   "上一代主力",
+   "Preview",
+   "MMMU-Pro 82%"
+  ],
+  "note": "站内此前只收了 Gemini 3 的 Flash 线（3.5/3.6/3.7/3.8 Flash）与 3 Pro，3.1 Pro 这条主力线漏了，按 §1.1.1 覆盖义务补录。榜面行名带 Preview 后缀，与官方 status 一致。",
+  "sources": [
+   {
+    "label": "Google 官方公告",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/"
+   },
+   {
+    "label": "Gemini 3.1 Pro 模型卡",
+    "url": "https://deepmind.google/models/model-cards/gemini-3-1-pro/"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "links": [
+   {
+    "label": "Gemini Pro 模型页",
+    "url": "https://deepmind.google/models/gemini/pro/"
+   },
+   {
+    "label": "Gemini API 版本说明",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "fetched": "2026-12-06",
+  "assessed": true
  }
 ]
