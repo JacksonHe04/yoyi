@@ -331,14 +331,18 @@
    "图像编辑",
    "3D 生成"
   ],
-  "note": "Step 系列基座 + Step1X 视觉线（Edit/3D），是国内少有的同时覆盖图像编辑与 3D 资产的团队。",
+  "note": "Step 系列基座 + Step1X 视觉线（Edit/3D），是国内少有的同时覆盖图像编辑与 3D 资产的团队。Step 5 于 26-12-01 从 Preview 转正，官方称 AA 综合智能指数 40（Preview 29）。",
   "links": [
    {
     "label": "HuggingFace 组织",
     "url": "https://huggingface.co/stepfun-ai"
+   },
+   {
+    "label": "Step 5 发布页",
+    "url": "https://www.stepfun.com/news/step-5"
    }
   ],
-  "checkedAt": "26-10-28",
+  "checkedAt": "26-12-06",
   "region": "国内"
  },
  {
@@ -346,16 +350,25 @@
   "name": "MiniMax",
   "nameEn": "MiniMax",
   "kind": "大厂",
-  "focus": [],
-  "note": "海螺（Hailuo）系列视频模型，H3 是当前少数开源且能与 Seedance 2.0 相比的视频底座，也是不少实时世界模型创业公司的后训练起点。",
+  "focus": [
+   "视觉理解",
+   "原生多模态",
+   "视频生成",
+   "图片生成"
+  ],
+  "note": "文本/多模态底座 M 系列 + 海螺（Hailuo）视频线：H3 是当前少数开源且能与 Seedance 2.0 相比的视频底座，也是不少实时世界模型创业公司的后训练起点。M4（26-12-03）是原生多模态旗舰，官方称 2.74T 总参 / 单 token 激活 660B、1M 上下文，但权重只承诺安全评测后开放——引用别写成开源模型。",
   "links": [
    {
     "label": "官网",
     "url": "https://www.minimax.io/"
+   },
+   {
+    "label": "IR（模型与新闻）",
+    "url": "https://ir.minimax.io/zh-HK"
    }
   ],
   "auto": true,
-  "checkedAt": "26-10-28",
+  "checkedAt": "26-12-06",
   "region": "国内"
  },
  {
@@ -481,15 +494,20 @@
    "图片生成",
    "视觉理解"
   ],
-  "note": "GLM 系列，含视觉与图像生成",
+  "note": "GLM 系列，含视觉与图像生成。GLM-5.4（26-11-23 公布、12-02 国内 API 上线）是首款 Loop Transformer 旗舰，这一代才把视频/图像/文件输入并进主力模型；开源线走 GLM-4.5V / 5V-Turbo。",
   "links": [
    {
     "label": "官网",
     "url": "https://zhipuai.cn/"
+   },
+   {
+    "label": "GLM-5.4 模型文档",
+    "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4"
    }
   ],
   "auto": true,
-  "region": "国内"
+  "region": "国内",
+  "checkedAt": "26-12-06"
  },
  {
   "id": "baidu",
@@ -682,7 +700,7 @@
    "视觉理解",
    "视频生成"
   ],
-  "note": "通义千问（Qwen）视觉语言线 + 通义万相（Wan）图像/视频线，另有 HappyHorse / HappyOyster 实时生成产品。",
+  "note": "通义千问（Qwen）视觉语言线 + 通义万相（Wan）图像/视频线，另有 HappyHorse / HappyOyster 实时生成产品。Qwen4 架构先落闭源旗舰 Qwen4-Max（26-11-16），12-04 起以 Qwen4-35B-A3B 开出首个中小尺寸开源权重（Apache-2.0）。",
   "links": [
    {
     "label": "Qwen",
@@ -697,7 +715,7 @@
     "url": "https://huggingface.co/Qwen"
    }
   ],
-  "checkedAt": "26-10-28",
+  "checkedAt": "26-12-06",
   "region": "国内"
  },
  {
@@ -1436,14 +1454,14 @@
    "图片生成",
    "多模态理解"
   ],
-  "note": "Genie 系列 + Veo + Nano Banana + Gemini Omni；Gemini 4（Carbon / Argon）与 3.8 Flash 是视觉理解的主力入口——Carbon 原生吃视频与语音，Argon 只吃文本+图像。",
+  "note": "Genie 系列 + Veo + Nano Banana + Gemini Omni；Gemini 4（Carbon / Argon）与 3.8 Flash 是视觉理解的主力入口——Carbon 原生吃视频与语音，Argon 只吃文本+图像。3 系的 Pro 主力线（3.1 Pro Preview，26-02-19）此前站内漏收，26-12-06 补齐。",
   "links": [
    {
     "label": "博客",
     "url": "https://deepmind.google/blog/"
    }
   ],
-  "checkedAt": "26-11-04",
+  "checkedAt": "26-12-06",
   "region": "国外"
  },
  {
