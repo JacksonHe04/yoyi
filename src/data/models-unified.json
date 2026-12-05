@@ -9140,7 +9140,7 @@
   "evidence": [
    "②"
   ],
-  "note": "官方表刻意不报 MMMU；且 MathVision/CharXiv 标了「修正标注 + 固定 prompt」的口径（脚注 1/2），与别家表的同名字段不完全可比。 AA 独立评测给了 76%（第 26/27，27B xhigh 档），与官方表不报 MMMU 不冲突。",
+  "note": "官方表刻意不报 MMMU；且 MathVision/CharXiv 标了「修正标注 + 固定 prompt」的口径（脚注 1/2），与别家表的同名字段不完全可比。 AA 独立评测给了 76%（第 26/27，27B xhigh 档），与官方表不报 MMMU 不冲突。 26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，Qwen3.8（无后缀行） 一行退出实测集。",
   "availability": null,
   "links": [
    {
@@ -9176,7 +9176,7 @@
     "total": 27,
     "score": "76%",
     "date": "26-12-02",
-    "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测"
+    "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测；26-12-06 复核：当期 27 行榜面已无「Qwen3.8（无后缀行）」行，故保留该次读数不刷新"
    }
   ]
  },
@@ -9958,7 +9958,7 @@
   "specs": [
    {
     "label": "视觉（AA）",
-    "value": "MMMU-Pro 81%（第 24/27，AA 独立评测，max 档）"
+    "value": "MMMU-Pro 81%（第 23/27，AA 独立评测，max 档）"
    },
    {
     "label": "视觉",
@@ -10001,11 +10001,11 @@
    {
     "evalId": "aa-mmmu-pro",
     "label": "MMMU-Pro（AA 独立评测）",
-    "rank": 24,
+    "rank": 23,
     "total": 27,
     "score": "81%",
-    "date": "26-12-02",
-    "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测"
+    "date": "26-12-06",
+    "note": "26-12-06 读数；AA 榜面「DeepSeek V4.1 Flash 1017 (max)」行，max 档，当期 27 个模型实测"
    }
   ]
  },
@@ -15392,7 +15392,7 @@
    "①",
    "②"
   ],
-  "note": "权重公开、可自托管，许可为 Muse Model License（允许商用但有限制），AA 归类「Open Weights (Commercial Use Restricted)」。未核到公开仓库地址，不臆造链接。同门闭源 Muse Wonder 无视觉读数，所以 Meta 侧能拿来比的只有这一条。",
+  "note": "权重公开、可自托管，许可为 Muse Model License（允许商用但有限制），AA 归类「Open Weights (Commercial Use Restricted)」。未核到公开仓库地址，不臆造链接。同门闭源 Muse Wonder 无视觉读数，所以 Meta 侧能拿来比的只有这一条。 26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，Muse Spark Open 一行退出实测集。",
   "benchmarks": [
    {
     "label": "AA Intelligence Index v5.0.1",
@@ -15408,7 +15408,7 @@
     "total": 27,
     "score": "81%",
     "date": "26-12-02",
-    "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测"
+    "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测；26-12-06 复核：当期 27 行榜面已无「Muse Spark Open」行，故保留该次读数不刷新"
    }
   ],
   "availability": {
@@ -17571,12 +17571,12 @@
   "evidence": [
    "①"
   ],
-  "headline": "MMMU-Pro 80%（第 25/27，AA 独立评测）",
-  "verdict": "AA 独立评测读数条目：MMMU-Pro 80%（第 25/27，max 档）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "MMMU-Pro 80%（第 24/27，AA 独立评测）",
+  "verdict": "AA 独立评测读数条目：MMMU-Pro 80%（第 24/27，max 档）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "视觉（AA）",
-    "value": "MMMU-Pro 80%（第 25/27，独立评测）"
+    "value": "MMMU-Pro 80%（第 24/27，独立评测）"
    },
    {
     "label": "发布",
@@ -17596,11 +17596,11 @@
    {
     "evalId": "aa-mmmu-pro",
     "label": "MMMU-Pro（AA 独立评测）",
-    "rank": 25,
+    "rank": 24,
     "total": 27,
     "score": "80%",
-    "date": "26-12-02",
-    "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测"
+    "date": "26-12-06",
+    "note": "26-12-06 读数；AA 榜面「GPT-6 Luna (max)」行，max 档，当期 27 个模型实测"
    }
   ],
   "links": [
@@ -17732,7 +17732,7 @@
     "total": 27,
     "score": "81%",
     "date": "26-11-19",
-    "note": "26-11-19 读数；AA 独立评测，当期 27 个模型"
+    "note": "26-11-19 读数；AA 独立评测，当期 27 个模型；26-12-06 复核：当期 27 行榜面已无「GPT-5.6 Terra」行，故保留该次读数不刷新"
    }
   ],
   "links": [
@@ -17756,7 +17756,8 @@
   "baseline": false,
   "kind": null,
   "availability": null,
-  "tags": []
+  "tags": [],
+  "note": "26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，GPT-5.6 Terra 一行退出实测集。"
  },
  {
   "id": "openai--gpt-5-5",
@@ -17798,7 +17799,7 @@
     "total": 27,
     "score": "81%",
     "date": "26-12-02",
-    "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测"
+    "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测；26-12-06 复核：当期 27 行榜面已无「GPT-5.5」行，故保留该次读数不刷新"
    }
   ],
   "links": [
@@ -17822,7 +17823,8 @@
   "baseline": false,
   "kind": null,
   "availability": null,
-  "tags": []
+  "tags": [],
+  "note": "26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，GPT-5.5 一行退出实测集。"
  },
  {
   "id": "anthropic--claude-opus-5",
@@ -18100,7 +18102,7 @@
    "①"
   ],
   "headline": "MMMU-Pro 82%（第 19/27，AA 独立评测）",
-  "verdict": "AA 独立评测读数条目：MMMU-Pro 82%（第 19/27，无后缀主行；AA 另列 0902 快照档 #17（83%，26-12-04 复核）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "verdict": "AA 独立评测读数条目：MMMU-Pro 82%（第 19/27，无后缀主行；AA 另列 0902 快照档 #17（83%，26-12-06 复核）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "视觉（AA）",
@@ -18127,8 +18129,8 @@
     "rank": 19,
     "total": 27,
     "score": "82%",
-    "date": "26-12-02",
-    "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测"
+    "date": "26-12-06",
+    "note": "26-12-06 读数（名次与分数与 26-12-02 一致）；AA 独立评测，当期 27 个模型实测"
    }
   ],
   "links": [
@@ -18153,7 +18155,7 @@
   "kind": null,
   "availability": null,
   "tags": [],
-  "note": "AA MMMU-Pro 榜面同模型占两行：无后缀行 #19/27（82%）与带日期的 (0902) 快照行 #17/27（83%）；本条取无后缀行，两行是同一评测的先后快照，不可相加或当成两个成绩。26-12-04 复核名次未变。"
+  "note": "AA MMMU-Pro 榜面同模型占两行：无后缀行 #19/27（82%）与带日期的 (0902) 快照行 #17/27（83%）；本条取无后缀行，两行是同一评测的先后快照，不可相加或当成两个成绩。26-12-06 复核名次未变。"
  },
  {
   "id": "meta--muse-spark-1-3",

@@ -86,7 +86,7 @@
   ],
   "purpose": "盲评人偏好投票折算 Elo，是目前引用最多、更新最勤的视频横评",
   "metric": "Elo（锚点 Kling 3.0 1080p (Pro) = 1000）",
-  "baseline": "分榜+版本+日期记录：26-12-04 T2V 榜首 1175（Utopai X，与 Wan 3.0 同分并列）；I2V 榜首 1163（MAGI-2）；编辑榜首 1216（Wan 3.0）。本期三榜行数、名次与 Elo 与 26-12-03 逐行相同，未发生漂移。",
+  "baseline": "分榜+版本+日期记录：26-12-04 T2V 榜首 1175（Utopai X，与 Wan 3.0 同分并列）；I2V 榜首 1163（MAGI-2）；编辑榜首 1216（Wan 3.0）。26-12-06 复跑三榜（39 / 41 / 12 行）：行数、名次、Elo 与 26-12-05 逐行一致，apply_aa dirty 0/177，T2V 榜首 Wan 3.0 1174、I2V MAGI-2 1163、编辑 Wan 3.0 1216。",
   "updated": "持续更新（分数每日变，引用须标日期与版本）",
   "doc": {
    "label": "视频榜",
@@ -110,7 +110,7 @@
   ],
   "purpose": "图像侧同样用盲评 Elo，编辑榜对「改一张已有的图」更有参考价值",
   "metric": "Elo（锚点 FLUX.2 [dev] = 1000）",
-  "baseline": "编辑榜首 MAI Image 2.7（1,218，领先 Sunburst 6 分）；文生图榜首为 GPT Image 2.6 Sunburst（1,266）；26-12-04 只有编辑榜小幅重算：25 个条目 ±1–2 Elo，Wan 2.6 / Luma UNI 1、Wan 2.7 / Seedream 4.5 两处互换位次，文生图榜整体未动。",
+  "baseline": "编辑榜首 MAI Image 2.7（1,218，领先 Sunburst 6 分）；文生图榜首为 GPT Image 2.6 Sunburst（1,266）；26-12-04 只有编辑榜小幅重算：25 个条目 ±1–2 Elo，Wan 2.6 / Luma UNI 1、Wan 2.7 / Seedream 4.5 两处互换位次，文生图榜整体未动。26-12-06 复跑两张图像主榜（120 / 89 行）：行数与逐行名次、Elo 均与 26-12-05 相同，零漂移；榜首仍是 GPT Image 2.6 Sunburst (max) 1266 与 MAI-Image-2.7 1218。",
   "updated": "持续更新",
   "doc": {
    "label": "文生图榜",
@@ -596,7 +596,7 @@
   ],
   "purpose": "用一个独立复跑的专家级多学科视觉基准，替代厂商自报的 MMMU-Pro 数字",
   "metric": "准确率 %（越高越好）",
-  "baseline": "GPT-6.2 Astra 89%（第 1/27，与 Gemini 4 Carbon 89% 同分，AA 按 x 轴排序取 1）；26-12-04 逐行比对：已入档的 25 行名次与分数全部未变。榜面另有「Qwen3.8 Max (0902)」#17（83%）与「Step 5」#27（76%）两行尚未接进条目。",
+  "baseline": "GPT-6.2 Astra 89%（第 1/27，与 Gemini 4 Carbon 89% 同分，AA 按 x 轴排序取 1）。26-12-06 逐行复核：当期仍是 27 行，但换血 5 行——新进榜 MiniMax-M4 #22（81%）、Gemini 3.1 Pro Preview #18（82%）、GLM-5.4 (max) #25（79%）、Qwen4 35B A3B (xhigh) #26（76%）、Step 5 #27（76%），均已建条目接上读数；同时退出实测集的有 Muse Spark Open、GPT-5.5、GPT-5.6 Terra、Qwen3.8（无后缀行）四行，它们保留 26-12-02 / 26-11-19 的历史读数不刷新。DeepSeek V4.1 Flash 24→23、GPT-6 Luna 25→24（分数不变，只因上方新增行整体上移）。「Qwen3.8 Max (0902)」#17（83%）仍是同评测的带日期快照行，不另计成绩。",
   "updated": "持续更新",
   "doc": {
    "label": "MMMU-Pro",
@@ -619,7 +619,7 @@
   ],
   "purpose": "盲测偏好的视觉 Elo，与 MMMU-Pro 的客观准确率互为补充",
   "metric": "Arena Elo（越高越好）",
-  "baseline": "当期第 1：Claude Fable 5 (High) 1309",
+  "baseline": "当期第 1：Claude Fable 5 (High) 1309（站内采用 2026-10-19 期）。26-12-06 第四次复核最新期仍为 11-08（166 行 / 70 行零票 / 价格列整列空），属残缺快照，站内视觉 Elo 继续沿用 2026-10-19 期。",
   "updated": "官方持续更新；镜像按日快照",
   "doc": {
    "label": "镜像视觉榜",
