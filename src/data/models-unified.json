@@ -24511,6 +24511,14 @@
    {
     "label": "arXiv：SenseNova-U1.5（2609.11929）",
     "url": "https://arxiv.org/abs/2609.11929"
+   },
+   {
+    "label": "Comfy-Org 重打包（26-11-18，189,806 downloads）",
+    "url": "https://huggingface.co/Comfy-Org/SenseNova-U1"
+   },
+   {
+    "label": "ModelScope 镜像",
+    "url": "https://modelscope.cn/models/SenseNova/SenseNova-U1.6-8B-MoT"
    }
   ],
   "fetched": "2026-12-07",
@@ -24557,6 +24565,10 @@
    {
     "label": "GitHub",
     "url": "https://github.com/OpenSenseNova/SenseNova-U1"
+   },
+   {
+    "label": "Comfy-Org 重打包",
+    "url": "https://huggingface.co/Comfy-Org/SenseNova-U1"
    }
   ]
  }
