@@ -24474,5 +24474,90 @@
   ],
   "fetched": "2026-12-06",
   "assessed": true
+ },
+ {
+  "id": "sensetime--sensenova-u1-6",
+  "name": "SenseNova U1.6",
+  "org": "商汤",
+  "teamId": "sensetime",
+  "category": "image-gen",
+  "date": "26-11-16",
+  "released": "26-11-16",
+  "downloads": 2150,
+  "likes": 96,
+  "license": "apache-2.0",
+  "repo": "sensenova/SenseNova-U1.6-8B-MoT",
+  "tags": [
+   "开源",
+   "统一生成与编辑",
+   "文生图",
+   "原生自纠错"
+  ],
+  "variants": 3,
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT"
+   },
+   {
+    "label": "GitHub（OpenSenseNova/SenseNova-U1）",
+    "url": "https://github.com/OpenSenseNova/SenseNova-U1"
+   },
+   {
+    "label": "arXiv：SenseNova-U1（2605.12500）",
+    "url": "https://arxiv.org/abs/2605.12500"
+   },
+   {
+    "label": "arXiv：SenseNova-U1.5（2609.11929）",
+    "url": "https://arxiv.org/abs/2609.11929"
+   }
+  ],
+  "fetched": "2026-12-07",
+  "headline": "8B MoT 全开源统一图像模型：AA 图像两榜无行，美感「+10%」是厂商自评",
+  "verdict": "商汤 U1 线的当前一代：8B MoT，encoder-free / VAE-free 视觉通路，文生图、图生图、图文生图与图片编辑收在同一个模型里，Apache-2.0 全权重开放。**AA 图像两张主榜（文生图 120 行、编辑 89 行）当期都没有它的行**，所以站内不给名次、不进位次排序，只作已发布事实记录。官方主推两点：一是美感（人像、海报、插画），二是「原生自纠错」——生成信息图后对照提示词复查并改文字，官方自己给出的「主观用户评测整体美感较 U1.5 提升 10%」是厂商自评 ②，不能当第三方结论引用；卡片同时承认复杂版式、密集中文文本、小人脸细节，以及涉及长文本或多张参考图的编辑仍不稳。同日还有 -Native 与 -GGUF 两个仓库，是同一权重的不同打包，不算第二档位。（26-12-07 核：HF 模型卡与 GitHub、arXiv 三处对上）",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 / 图像 → 图像；生成与编辑同一模型（text-to-image、image-to-image、image-text-to-image）"
+   },
+   {
+    "label": "参数或规模",
+    "value": "8B，MoT（Mixture-of-Transformers），encoder-free / VAE-free 视觉通路"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA 图像两榜当期无该模型行；官方口径「主观评测美感较 U1.5 +10%」（厂商自评 ②）"
+   },
+   {
+    "label": "输出规格",
+    "value": "示例分桶 4MP、4:3、50 步；信息图与密集文本走原生自纠错"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "上一代 SenseNova-U1.5-8B-MoT 于 26-08-19 上 HF（arXiv 2609.11929，首次给出 encoder-free / VAE-free 视觉通路），U1（arXiv 2605.12500）提出这条路线；1.6 的增量是美感与自纠错。引用时别把 1.5 / 1.6 的数字混用，也别把 -Native、-GGUF 当成独立档位。站内未接任何第三方读数，等 AA 收录后再补。",
+  "availability": {
+   "weights": "open",
+   "repo": "https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT",
+   "license": "apache-2.0",
+   "downloads": 2150,
+   "api": null,
+   "price": null,
+   "note": "HF 权重 Apache-2.0，另有 ModelScope 镜像与 Comfy-Org 重打包（26-11-18）；商汤同时保留交付级 API 线。"
+  },
+  "baseline": false,
+  "assessed": true,
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/OpenSenseNova/SenseNova-U1"
+   }
+  ]
  }
 ]

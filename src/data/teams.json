@@ -422,14 +422,22 @@
    "图像生成",
    "统一多模态"
   ],
-  "note": "日日新 SenseNova 体系，2026 年同时推交付级 U1 Pro 与全开源 SenseNova-Vision，走「经典视觉并入大模型」路线。",
+  "note": "日日新 SenseNova 体系，2026 年同时推交付级 U1 Pro 与全开源 SenseNova-Vision，走「经典视觉并入大模型」路线。图像线 U1 已到 1.6（26-11-16 全开源，Apache-2.0，8B MoT，生成与编辑同一模型），站内此前只收了 SenseNova-Vision，U1 线整条漏收，26-12-07 补上；AA 图像两榜当期都还没有它的行，所以只有发布事实没有名次。",
   "links": [
    {
     "label": "官网",
     "url": "https://www.sensetime.com/"
+   },
+   {
+    "label": "SenseNova U1.6（HF）",
+    "url": "https://huggingface.co/sensenova/SenseNova-U1.6-8B-MoT"
+   },
+   {
+    "label": "SenseNova-U1 GitHub",
+    "url": "https://github.com/OpenSenseNova/SenseNova-U1"
    }
   ],
-  "checkedAt": "26-10-28",
+  "checkedAt": "26-12-07",
   "region": "国内"
  },
  {
