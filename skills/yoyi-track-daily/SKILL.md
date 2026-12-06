@@ -340,7 +340,7 @@ curl -sL https://yoyi.inon.space/ | grep -o 'assets/data-[A-Za-z0-9._-]*\.js'   
 ls dist/assets | grep '^data-'                                                 # 本地 corepack pnpm build 的产物
 ```
 
-两者同名即说明线上跑的就是这次的数据（`curl` 首页带 `must-revalidate`，一般 1 分钟内翻）。再加 `gh run list -R JacksonHe04/yoyi --limit 1` 的 `completed success` 兜底。两者都对上就往下走；40 秒后哈希仍是旧的、或 CI 失败，按 §3 的停止条件处理：提交保留，日志写「已 push <sha>；线上未更新（Vercel 构建未完成）」，**不要**改走 `deploy.sh` 硬发——那台机器没有凭据，绕过去只会造成两个产物漂移。
+两者同名即说明线上跑的就是这次的数据（`curl` 首页带 `must-revalidate`，一般 1 分钟内翻）。再加 `gh run list -R JacksonHe04/yoyi --limit 1` 的 `completed success` 兜底。26-12-07 实测 Vercel 的 commit status **又回写了**（两枚 commit 都拿到 `pending → success`，`context=Vercel`），所以判据顺序是：先 `gh api commits/<sha>/statuses` 看 Vercel state（有就用它，最直观），再用产物哈希兜底确认（状态位可能被项目设置弄丢，哈希不会）。两者都对上就往下走；40 秒后哈希仍是旧的、或 CI 失败，按 §3 的停止条件处理：提交保留，日志写「已 push <sha>；线上未更新（Vercel 构建未完成）」，**不要**改走 `deploy.sh` 硬发——那台机器没有凭据，绕过去只会造成两个产物漂移。
 
 `scripts/deploy.sh` 只在两种人手场景用：改了域名绑定/项目结构，或云端构建坏了需要立刻强发，且必须在有 vercel 登录态或 `VERCEL_TOKEN` 的机器上跑。
 
