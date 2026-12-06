@@ -86,14 +86,14 @@
   ],
   "purpose": "盲评人偏好投票折算 Elo，是目前引用最多、更新最勤的视频横评",
   "metric": "Elo（锚点 Kling 3.0 1080p (Pro) = 1000）",
-  "baseline": "分榜+版本+日期记录：26-12-04 T2V 榜首 1175（Utopai X，与 Wan 3.0 同分并列）；I2V 榜首 1163（MAGI-2）；编辑榜首 1216（Wan 3.0）。26-12-06 复跑三榜（39 / 41 / 12 行）：行数、名次、Elo 与 26-12-05 逐行一致，apply_aa dirty 0/177，T2V 榜首 Wan 3.0 1174、I2V MAGI-2 1163、编辑 Wan 3.0 1216。",
+  "baseline": "分榜+版本+日期记录：26-12-04 T2V 榜首 1175（Utopai X，与 Wan 3.0 同分并列）；I2V 榜首 1163（MAGI-2）；编辑榜首 1216（Wan 3.0）。26-12-06 复跑三榜（39 / 41 / 12 行）：行数、名次、Elo 与 26-12-05 逐行一致，apply_aa dirty 0/177，T2V 榜首 Wan 3.0 1174、I2V MAGI-2 1163、编辑 Wan 3.0 1216。 26-12-07 复跑三榜（39 / 41 / 12 行）：与 26-12-06 逐行一致，apply_aa --dry-run 报 dirty 0 / 177，榜面无进无出，故条目读数日期一律不推进。",
   "updated": "持续更新（分数每日变，引用须标日期与版本）",
   "doc": {
    "label": "视频榜",
    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
   },
   "note": "相邻名次的置信区间大量重叠，「第 2」和「第 5」经常统计上不可分；读数必须带日期。榜单按版本换代（T2V v2.1 / I2V v1.1），被取代或达不到标准的模型会被移出榜，旧分不可比。另注意两点：①榜上的 1000.0 是锚点常数（Kling 3.0 Pro、Wan 2.1 14B 被钉在 1000），不是实测值；②AA 只收录到「上一版」，新版常无读数（如 Vidu 只到 Q4 Preview、LTX 只到 2.5），引用必须标版本，不能把旧版分数张冠李戴给新版。 26-12-05：三榜仍为 39 / 41 / 12 行，与上一日同季；名次变化都是 ±1–2 Elo 的日更抖动（文生视频榜首由 Wan 3.0 与 Utopai X 并列 1175 变成 Wan 3.0 1174 单独第一）。",
-  "checkedAt": "26-12-05",
+  "checkedAt": "26-12-07",
   "teamId": "artificial-analysis"
  },
  {
@@ -110,14 +110,14 @@
   ],
   "purpose": "图像侧同样用盲评 Elo，编辑榜对「改一张已有的图」更有参考价值",
   "metric": "Elo（锚点 FLUX.2 [dev] = 1000）",
-  "baseline": "编辑榜首 MAI Image 2.7（1,218，领先 Sunburst 6 分）；文生图榜首为 GPT Image 2.6 Sunburst（1,266）；26-12-04 只有编辑榜小幅重算：25 个条目 ±1–2 Elo，Wan 2.6 / Luma UNI 1、Wan 2.7 / Seedream 4.5 两处互换位次，文生图榜整体未动。26-12-06 复跑两张图像主榜（120 / 89 行）：行数与逐行名次、Elo 均与 26-12-05 相同，零漂移；榜首仍是 GPT Image 2.6 Sunburst (max) 1266 与 MAI-Image-2.7 1218。",
+  "baseline": "编辑榜首 MAI Image 2.7（1,218，领先 Sunburst 6 分）；文生图榜首为 GPT Image 2.6 Sunburst（1,266）；26-12-04 只有编辑榜小幅重算：25 个条目 ±1–2 Elo，Wan 2.6 / Luma UNI 1、Wan 2.7 / Seedream 4.5 两处互换位次，文生图榜整体未动。26-12-06 复跑两张图像主榜（120 / 89 行）：行数与逐行名次、Elo 均与 26-12-05 相同，零漂移；榜首仍是 GPT Image 2.6 Sunburst (max) 1266 与 MAI-Image-2.7 1218。 26-12-07 复跑两张图像主榜（120 / 89 行）：行数、名次、Elo 与 26-12-06 逐行相同，零漂移。榜首仍为 GPT Image 2.6 Sunburst (max) 1266 与 MAI-Image-2.7 1218。",
   "updated": "持续更新",
   "doc": {
    "label": "文生图榜",
    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
   },
   "note": "优先纳入有可调用 API 的模型，纯研究模型可能不在榜上。榜单版本为 Image v2.1 / Editing v2.1，2026-09 重新锚定后旧分一律不可比。1000.0 是锚点常数（FLUX.2 [dev]），不是实测值。编辑榜 https://artificialanalysis.ai/image/leaderboard/editing 26-12-05 行数 118→120、87→89：多出来的两行是当天入榜的 FLUX 3.1 Image（Quality / Fast 两档），不是重算或换季，所以旧分仍可比；但引用名次必须标当期分母，跨日比较要认 120/89。",
-  "checkedAt": "26-12-05",
+  "checkedAt": "26-12-07",
   "teamId": "artificial-analysis"
  },
  {
@@ -596,14 +596,14 @@
   ],
   "purpose": "用一个独立复跑的专家级多学科视觉基准，替代厂商自报的 MMMU-Pro 数字",
   "metric": "准确率 %（越高越好）",
-  "baseline": "GPT-6.2 Astra 89%（第 1/27，与 Gemini 4 Carbon 89% 同分，AA 按 x 轴排序取 1）。26-12-06 逐行复核：当期仍是 27 行，但换血 5 行——新进榜 MiniMax-M4 #22（81%）、Gemini 3.1 Pro Preview #18（82%）、GLM-5.4 (max) #25（79%）、Qwen4 35B A3B (xhigh) #26（76%）、Step 5 #27（76%），均已建条目接上读数；同时退出实测集的有 Muse Spark Open、GPT-5.5、GPT-5.6 Terra、Qwen3.8（无后缀行）四行，它们保留 26-12-02 / 26-11-19 的历史读数不刷新。DeepSeek V4.1 Flash 24→23、GPT-6 Luna 25→24（分数不变，只因上方新增行整体上移）。「Qwen3.8 Max (0902)」#17（83%）仍是同评测的带日期快照行，不另计成绩。",
+  "baseline": "GPT-6.2 Astra 89%（第 1/27，与 Gemini 4 Carbon 89% 同分，AA 按 x 轴排序取 1）。26-12-06 逐行复核：当期仍是 27 行，但换血 5 行——新进榜 MiniMax-M4 #22（81%）、Gemini 3.1 Pro Preview #18（82%）、GLM-5.4 (max) #25（79%）、Qwen4 35B A3B (xhigh) #26（76%）、Step 5 #27（76%），均已建条目接上读数；同时退出实测集的有 Muse Spark Open、GPT-5.5、GPT-5.6 Terra、Qwen3.8（无后缀行）四行，它们保留 26-12-02 / 26-11-19 的历史读数不刷新。DeepSeek V4.1 Flash 24→23、GPT-6 Luna 25→24（分数不变，只因上方新增行整体上移）。「Qwen3.8 Max (0902)」#17（83%）仍是同评测的带日期快照行，不另计成绩。 26-12-07 按榜名逐行复核：当期仍是 27 行，且 27 行名单与分数与 26-12-06 完全相同——无新进、无退出、无名次移动，所以读数日期停在 26-12-06 不推进。「Qwen3.8 Max (0902)」#17（83%）仍按带日期快照行处理。",
   "updated": "持续更新",
   "doc": {
    "label": "MMMU-Pro",
    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
   },
   "note": "页面是图表，没有表格；数据从图表 <title> 与分数标签按 x 位置配对读出。27 名的分母只是这 27 个被 AA 实测的模型，不是它跟踪的 302 个。 同一次评测会留下带日期的快照行（如 Qwen3.8 Max 与 Qwen3.8 Max (0902)），算作两个成绩会重复计分。26-12-04：榜面「Step 5」（#27，76%）与库内 Step 5 Preview 是否同一型号未核到官方发布物，暂不接读数。 26-12-05：榜面 27 行与库内 25 条读数逐条对上，无变化。榜上「Gemini 3.1 Pro Preview」（#18，82%）仍核不到官方发布物，「Step 5」（#27，76%）与库内 Step 5 Preview 的型号归属仍未定，两条都不接读数。",
-  "checkedAt": "26-12-05",
+  "checkedAt": "26-12-07",
   "teamId": "artificial-analysis"
  },
  {
@@ -619,14 +619,14 @@
   ],
   "purpose": "盲测偏好的视觉 Elo，与 MMMU-Pro 的客观准确率互为补充",
   "metric": "Arena Elo（越高越好）",
-  "baseline": "当期第 1：Claude Fable 5 (High) 1309（站内采用 2026-10-19 期）。26-12-06 第四次复核最新期仍为 11-08（166 行 / 70 行零票 / 价格列整列空），属残缺快照，站内视觉 Elo 继续沿用 2026-10-19 期。",
+  "baseline": "当期第 1：Claude Fable 5 (High) 1309（站内采用 2026-10-19 期）。26-12-06 第四次复核最新期仍为 11-08（166 行 / 70 行零票 / 价格列整列空），属残缺快照，站内视觉 Elo 继续沿用 2026-10-19 期。 26-12-07 第五次复核：镜像最新期仍是 2026-11-08，166 行里 70 行票数为 0、价格列整列为空，仍是「换名单不重算」的残缺快照，站内视觉 Elo 继续沿用 2026-10-19 期。",
   "updated": "官方持续更新；镜像按日快照",
   "doc": {
    "label": "镜像视觉榜",
    "url": "https://aitntnews.com/arena/vision/"
   },
   "note": "官方 arena.ai 被 Cloudflare 按 IP 拦截，条目读数取自 aitntnews 镜像（2026-10-19）。26-12-03 / 26-12-04 连续两次复核：镜像最新期仍是 2026-11-08，166 行里 70 行票数为 0、价格列 166 行整列为空，属沿用旧 Elo 的残缺快照，不采用；榜首已挂出 Claude Fable 5 (High) 1309、Claude Opus 4.7 1300、Qwen3.8-Max 1299 等新款，但票数为 0，说明只是换了名单没重算；库内视觉 Elo 继续沿用 2026-10-19 期。同一模型的高低档在榜上分行，条目只记最好的一档并在 note 标明；分母 167 是 10-19 期行数。 26-12-05 第三次复核：镜像最新期仍是 2026-11-08，166 行里 70 行票数为 0、价格列整列为空，仍是「换名单不重算」的残缺快照，视觉 Elo 继续沿用 2026-10-19 期。",
-  "checkedAt": "26-12-05",
+  "checkedAt": "26-12-07",
   "teamId": "designarena"
  },
  {
