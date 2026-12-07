@@ -9,18 +9,28 @@ import { CAREER_CHANNEL_LABELS, type FundingRound, type LinkRef } from "../types
 type CareerTeam = (typeof CAREER_TEAMS)[number];
 
 const order = ["创业", "上市 AI 公司", "大厂", "高校"];
+const recruitingLabels = {
+  open: "有公开投递入口",
+  unverified: "国内入口待核实",
+  merged: "已并入其他团队",
+} as const;
+const recruitingOrder = Object.keys(recruitingLabels);
 const byName = (a: CareerTeam, b: CareerTeam) => a.team.name.localeCompare(b.team.name, "zh");
 const config: ListConfig<CareerTeam> = {
-  searchOf: ({ team, profile }) => [
+  searchOf: ({ team, profile, channels }) => [
     team.name, team.nameEn, team.note, ...team.focus,
-    ...profile.channels.map(({ label, note }) => `${label} ${note ?? ""}`),
+    profile.recruiting?.note,
+    ...channels.map(({ label, note }) => `${label} ${note ?? ""}`),
   ].join(" "),
   searchPlaceholder: "搜索团队、产品或研究方向",
   sorts: [
     {
       id: "kind",
       label: "按团队类型",
-      cmp: (a, b) => order.indexOf(a.kind) - order.indexOf(b.kind) || byName(a, b),
+      cmp: (a, b) =>
+        order.indexOf(a.kind) - order.indexOf(b.kind)
+        || recruitingOrder.indexOf(a.recruitingState) - recruitingOrder.indexOf(b.recruitingState)
+        || byName(a, b),
     },
     { id: "name", label: "按名称", cmp: byName },
   ],
@@ -36,7 +46,13 @@ const config: ListConfig<CareerTeam> = {
       id: "channel",
       label: "投递渠道",
       options: Object.entries(CAREER_CHANNEL_LABELS).map(([value, label]) => ({ value, label })),
-      test: (entry, values) => entry.profile.channels.some(({ kind }) => values.includes(kind)),
+      test: (entry, values) => entry.channels.some(({ kind }) => values.includes(kind)),
+    },
+    {
+      id: "recruiting",
+      label: "招聘状态",
+      options: Object.entries(recruitingLabels).map(([value, label]) => ({ value, label })),
+      test: (entry, values) => values.includes(entry.recruitingState),
     },
   ],
 };
@@ -65,9 +81,9 @@ function Round({ round }: { round: FundingRound }) {
 }
 
 function CareerRow({ entry }: { entry: CareerTeam }) {
-  const { team, profile, kind } = entry;
+  const { team, profile, kind, channels } = entry;
   const [latest, ...previous] = profile.funding ?? [];
-  const { valuation } = profile;
+  const { valuation, recruiting } = profile;
   const showFinance = kind === "创业" || latest || valuation;
 
   return (
@@ -103,23 +119,32 @@ function CareerRow({ entry }: { entry: CareerTeam }) {
           </>
         ) : null}
         <section aria-label="投递渠道" className="min-w-0 xl:col-start-4">
-          <ul className="m-0 p-0 list-none space-y-2">
-            {profile.channels.map((channel) => (
-              <li key={channel.url}>
-                <a
-                  href={channel.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`${team.name} · ${channel.label}`}
-                  className="inline-flex max-w-full gap-2 items-center border border-rule bg-surface px-2.5 py-1 text-[12.5px] leading-[1.6] font-semibold hover:border-seal hover:text-seal"
-                >
-                  {channel.label}
-                  <ArrowUpRight className="size-3.5 shrink-0" aria-hidden />
-                </a>
-                {channel.note && <p className={`${metaStyle} mt-1`}>{channel.note}</p>}
-              </li>
-            ))}
-          </ul>
+          {recruiting && (
+            <div className="mb-2">
+              <p className="m-0 text-[13px] font-semibold leading-[1.5]">{recruitingLabels[recruiting.state]}</p>
+              <p className={`${metaStyle} mt-1`}>{recruiting.note}</p>
+              {recruiting.source && <p className={metaStyle}><SourceLink link={recruiting.source} /></p>}
+            </div>
+          )}
+          {channels.length > 0 && (
+            <ul className="m-0 p-0 list-none space-y-2">
+              {channels.map((channel) => (
+                <li key={channel.url}>
+                  <a
+                    href={channel.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${team.name} · ${channel.label}`}
+                    className="inline-flex max-w-full gap-2 items-center border border-rule bg-surface px-2.5 py-1 text-[12.5px] leading-[1.6] font-semibold hover:border-seal hover:text-seal"
+                  >
+                    {channel.label}
+                    <ArrowUpRight className="size-3.5 shrink-0" aria-hidden />
+                  </a>
+                  {channel.note && <p className={`${metaStyle} mt-1`}>{channel.note}</p>}
+                </li>
+              ))}
+            </ul>
+          )}
           <p className={`${metaStyle} mt-2 tabular-nums`}>核对于 <time dateTime={profile.checkedAt}>{profile.checkedAt}</time></p>
         </section>
         {previous.length > 0 && (
@@ -146,7 +171,7 @@ export default function Careers() {
       <header className="mb-6">
         <h1>{titleOf({ name: "careers" })}</h1>
         <p className="m-0 mt-2 max-w-[52em] text-ink-2 text-[13.5px] leading-[1.7]">
-          查找在中国招聘的 AI 团队，比较公开融资与估值，直接前往官方招聘站或 BOSS 直聘。岗位状态以投递页为准。
+          查找中国 AI 求职团队，比较公开融资与估值。已核实的入口可直接投递，也可筛选国内入口待核实的团队。
         </p>
       </header>
       <ListControls state={list} />

@@ -1,5 +1,202 @@
 [
  {
+  "id": "lightyear-beyond",
+  "name": "光年之外",
+  "nameEn": "Light Year Beyond (GAIR)",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "通用大模型"
+  ],
+  "note": "原大模型创业团队，美团于 2023 年公告收购其全部权益。",
+  "links": [
+   {
+    "label": "美团港交所公告",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0629/2023062900829_c.pdf"
+   }
+  ]
+ },
+ {
+  "id": "baichuan",
+  "name": "百川智能",
+  "nameEn": "Baichuan AI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "医疗大模型",
+   "医疗智能体"
+  ],
+  "note": "研发百川大模型及医疗智能体产品。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.baichuan-inc.com/"
+   }
+  ]
+ },
+ {
+  "id": "01-ai",
+  "name": "零一万物",
+  "nameEn": "01.AI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "企业智能体",
+   "大模型应用"
+  ],
+  "note": "Yi 系列模型开发者，面向企业提供智能体和 AI 决策工具。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.01.ai/"
+   }
+  ]
+ },
+ {
+  "id": "united-imaging-intelligence",
+  "name": "联影智能",
+  "nameEn": "United Imaging Intelligence",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "医疗影像",
+   "临床智能体"
+  ],
+  "note": "联影集团旗下的医疗 AI 公司，产品覆盖影像分析和临床工作流。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.uii-ai.com/"
+   }
+  ]
+ },
+ {
+  "id": "pragmatik",
+  "name": "语用科技",
+  "nameEn": "Pragmatik Labs (p7k)",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "智能体",
+   "具身智能"
+  ],
+  "note": "在上海研发面向数字和物理环境的下一代智能体。",
+  "links": [
+   {
+    "label": "公司报道",
+    "url": "https://www.thepaper.cn/newsDetail_forward_33769319"
+   }
+  ]
+ },
+ {
+  "id": "naive-ai",
+  "name": "智衍慧生",
+  "nameEn": "Naive AI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "基础模型",
+   "多模态理解"
+  ],
+  "note": "北京的大模型研发团队，发布 Naive 系列模型。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://naive.ai/"
+   }
+  ]
+ },
+ {
+  "id": "kokoni",
+  "name": "魔芯科技",
+  "nameEn": "KOKONI / MoWorld",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "空间智能",
+   "4D 世界模型"
+  ],
+  "note": "杭州团队，研发 MoWorld 世界模型，旗下有 KOKONI 品牌。",
+  "links": [
+   {
+    "label": "KOKONI 官网",
+    "url": "https://www.kokoni3d.com/"
+   }
+  ]
+ },
+ {
+  "id": "sensecare",
+  "name": "商汤医疗",
+  "nameEn": "SenseCare",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "医疗世界模型",
+   "智慧诊疗"
+  ],
+  "note": "从商汤科技体系孵化的医疗 AI 团队，研发 SenseCare。",
+  "links": [
+   {
+    "label": "公司介绍",
+    "url": "https://www.zc.gov.cn/zx/bmdt/qwsjkj/content/post_11082690.html"
+   }
+  ]
+ },
+ {
+  "id": "evoken",
+  "name": "演语科技（LiblibAI）",
+  "nameEn": "Evoken / LiblibAI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "创意工具",
+   "视频智能体"
+  ],
+  "note": "运营 LiblibAI、星流与 LibTV 等多模态创作产品。",
+  "links": [
+   {
+    "label": "LiblibAI",
+    "url": "https://www.liblib.art/"
+   }
+  ]
+ },
+ {
+  "id": "manus",
+  "name": "Manus（蝴蝶效应）",
+  "nameEn": "Manus / Butterfly Effect",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "通用智能体",
+   "任务自动化"
+  ],
+  "note": "研发通用智能体 Manus，在官网公布国内招聘岗位。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://manus.im/zh-cn"
+   }
+  ]
+ },
+ {
+  "id": "unipat",
+  "name": "UniPat AI（模式星河）",
+  "nameEn": "UniPat AI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "训练数据",
+   "模型评测"
+  ],
+  "note": "构建智能体与多模态模型的训练数据和评测基准。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://unipat.ai/"
+   }
+  ]
+ },
+ {
   "id": "modelbest",
   "name": "面壁智能",
   "nameEn": "ModelBest",
@@ -119,7 +316,7 @@
  },
  {
   "id": "sandai",
-  "name": "Sand.ai",
+  "name": "三呆科技（Sand.ai）",
   "nameEn": "Sand.ai",
   "kind": "创业",
   "focus": [
@@ -1884,7 +2081,7 @@
  },
  {
   "id": "hidream",
-  "name": "智象未来",
+  "name": "智象元一（智象未来）",
   "nameEn": "HiDream.ai",
   "kind": "创业",
   "region": "国内",

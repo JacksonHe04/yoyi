@@ -152,6 +152,7 @@ export interface Team {
 export const CAREER_CHANNEL_LABELS = {
   official: "官方招聘",
   boss: "BOSS 直聘",
+  platform: "其他招聘平台",
 } as const;
 
 export type CareerChannelKind = keyof typeof CAREER_CHANNEL_LABELS;
@@ -179,9 +180,14 @@ export interface FundingValuation {
   note?: string;
 }
 
+export type RecruitingStatus =
+  | { state: "unverified"; note: string; source?: LinkRef }
+  | { state: "merged"; note: string; source: LinkRef; successorTeamId: string };
+
 export interface CareerProfile {
   channels: CareerChannel[];
   checkedAt: string;
+  recruiting?: RecruitingStatus;
   funding?: FundingRound[];
   valuation?: FundingValuation;
   listing?: LinkRef;

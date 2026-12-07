@@ -500,5 +500,548 @@
       }
     ],
     "checkedAt": "2026-12-07"
+  },
+  "lightyear-beyond": {
+    "channels": [],
+    "checkedAt": "2026-12-07",
+    "recruiting": {
+      "state": "merged",
+      "note": "美团于 2023-06 公告收购光年之外全部权益。相关方向可查看美团 LongCat 岗位。",
+      "source": {
+        "label": "美团港交所公告",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0629/2023062900829_c.pdf"
+      },
+      "successorTeamId": "meituan-longcat"
+    }
+  },
+  "baichuan": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "百川官方招聘",
+        "url": "https://cq6qe6bvfr6.jobs.feishu.cn/"
+      },
+      {
+        "kind": "official",
+        "label": "百川官方校招",
+        "url": "https://careers.baichuan-inc.com/"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "A 轮系列",
+        "date": "2024-07",
+        "amount": "合计 50 亿元人民币",
+        "investors": "北上深国资等参与。",
+        "status": "已完成",
+        "source": {
+          "label": "财新",
+          "url": "https://companies.caixin.com/2024-07-26/102220036.html"
+        },
+        "note": "为公司确认的 A 轮总额。"
+      },
+      {
+        "name": "A1 轮战略融资",
+        "date": "2023-10",
+        "amount": "3 亿美元",
+        "investors": "阿里巴巴、腾讯、小米等参与。",
+        "status": "已完成",
+        "source": {
+          "label": "财新",
+          "url": "https://companies.caixin.com/2024-07-26/102220036.html"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "200 亿元人民币",
+      "date": "2024-07",
+      "basis": "公司确认的 B 轮投前口径",
+      "source": {
+        "label": "财新",
+        "url": "https://companies.caixin.com/2024-07-26/102220036.html"
+      },
+      "note": "该口径为启动 B 轮时披露的估值。"
+    }
+  },
+  "01-ai": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://01ai.jobs.feishu.cn/index"
+      },
+      {
+        "kind": "boss",
+        "label": "BOSS 直聘",
+        "url": "https://m.zhipin.com/companys/b5860e18025848361H1z0tq5GFc~.html"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "股权融资",
+        "date": "2026-11",
+        "amount": "数亿元人民币",
+        "investors": "杭州市国资、临平区国资参投。",
+        "status": "已完成",
+        "source": {
+          "label": "科创板日报",
+          "url": "https://finance.eastmoney.com/a/202611023919046563.html"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "约 10 亿美元",
+      "date": "2023-11",
+      "basis": "媒体报道的早期融资估值",
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2023/11/05/valued-at-1b-kai-fu-lees-llm-startup-unveils-open-source-model/"
+      },
+      "note": "2026 年这轮未见可核实的估值。"
+    }
+  },
+  "united-imaging-intelligence": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "联影集团官方校招",
+        "url": "https://united-imaging.zhiye.com/campus",
+        "note": "联影智能官网所链接的集团网申门户，搜索「联影智能」"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "股权转让",
+        "date": "2025-07",
+        "investors": "领中资本参与。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "投资界",
+          "url": "https://vc.pedaily.cn/invest/412921.html"
+        },
+        "note": "股权转让属于老股交易。"
+      },
+      {
+        "name": "A 轮",
+        "date": "2025-06",
+        "amount": "10 亿元人民币",
+        "investors": "易方达私募基金和上国投资管共同领投，联影集团、联影医疗等参与。",
+        "status": "已完成",
+        "source": {
+          "label": "北京商报",
+          "url": "https://finance.sina.com.cn/jjxw/2025-06-20/doc-infatvry5997737.shtml"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "90 亿元人民币",
+      "date": "2025-03",
+      "basis": "联影医疗公告披露的投前估值",
+      "source": {
+        "label": "联影医疗公告",
+        "url": "https://static.cninfo.com.cn/finalpage/2025-03-19/1222835510.PDF"
+      },
+      "note": "为当次关联方增资定价，评估基准日为 2024-06-30。"
+    }
+  },
+  "pragmatik": {
+    "channels": [],
+    "checkedAt": "2026-12-07",
+    "recruiting": {
+      "state": "unverified",
+      "note": "尚未找到可核实的国内投递入口。"
+    },
+    "funding": [
+      {
+        "name": "新一轮",
+        "date": "2026-11",
+        "amount": "数千万美元",
+        "investors": "华业天成、鼎晖投资、吉利汽车等参与。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "36 氪转引彭博",
+          "url": "https://www.36kr.com/p/4078023821137542"
+        }
+      },
+      {
+        "name": "首轮",
+        "date": "2026-08",
+        "amount": "约 2.2 亿美元",
+        "investors": "高榕创投、红杉中国共同领投，腾讯、上海未来产业基金参与。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "36 氪转引彭博",
+          "url": "https://www.36kr.com/p/4078023821137542"
+        },
+        "note": "报道另引述了不同的工商推算口径。"
+      }
+    ],
+    "valuation": {
+      "amount": "约 50 亿美元",
+      "date": "2026-11",
+      "basis": "彭博报道的该轮估值",
+      "source": {
+        "label": "36 氪转引彭博",
+        "url": "https://www.36kr.com/p/4078023821137542"
+      }
+    }
+  },
+  "naive-ai": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘邮箱",
+        "url": "https://naive.ai/en/contact/",
+        "note": "官网 Join Us 页面提供简历邮箱"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "第三轮",
+        "date": "2026-09",
+        "amount": "约 1.2 亿美元",
+        "status": "据报道已完成",
+        "source": {
+          "label": "物界前沿",
+          "url": "https://www.physixfrontier.com/cn/company-profile.html?slug=naive-ai"
+        },
+        "note": "创投资料称三轮合计约 4 亿美元，腾讯、红杉中国、IDG、经纬等为累计投资方。"
+      }
+    ],
+    "valuation": {
+      "amount": "约 14.2 亿美元",
+      "date": "2026-09",
+      "basis": "第三方创投资料的投后估值",
+      "source": {
+        "label": "物界前沿",
+        "url": "https://www.physixfrontier.com/cn/company-profile.html?slug=naive-ai"
+      },
+      "note": "暂缺公司公告核对。"
+    }
+  },
+  "kokoni": {
+    "channels": [],
+    "checkedAt": "2026-12-07",
+    "recruiting": {
+      "state": "unverified",
+      "note": "尚未找到可核实的国内投递入口。",
+      "source": {
+        "label": "KOKONI 官网",
+        "url": "https://www.kokoni3d.com/"
+      }
+    },
+    "funding": [
+      {
+        "name": "2026 年已完成融资合计",
+        "date": "2026-11",
+        "amount": "20 亿元人民币",
+        "investors": "深创投、浙创投等参与已披露的多轮融资。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "泰伯网",
+          "url": "https://www.taibo.cn/p/99859"
+        },
+        "note": "报道披露五轮合计金额，并称另有新一轮推进中。"
+      },
+      {
+        "name": "新一轮",
+        "date": "2026-08",
+        "amount": "5 亿元人民币",
+        "status": "已完成",
+        "source": {
+          "label": "人民网",
+          "url": "https://finance.people.com.cn/n1/2026/0820/c1004-40783126.html"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "近 100 亿元人民币",
+      "date": "2026-11",
+      "basis": "媒体报道，投前投后未披露",
+      "source": {
+        "label": "泰伯网",
+        "url": "https://www.taibo.cn/p/99859"
+      }
+    }
+  },
+  "hidream": {
+    "channels": [],
+    "checkedAt": "2026-12-07",
+    "recruiting": {
+      "state": "unverified",
+      "note": "智象元一公开的 2027 届秋招已于 2026-11-30 截止，新的国内入口待核实。",
+      "source": {
+        "label": "秋招公告存档",
+        "url": "https://www.jobsco.de/schedule-7mUYNaCt5.html"
+      }
+    },
+    "funding": [
+      {
+        "name": "C+ 轮",
+        "date": "2026-09",
+        "investors": "新微资本、成都交子金控集团、工银资本参投。",
+        "status": "已完成",
+        "source": {
+          "label": "科创板日报",
+          "url": "https://finance.eastmoney.com/a/202609153874885555.html"
+        }
+      },
+      {
+        "name": "C 轮",
+        "date": "2026-07",
+        "amount": "15 亿元人民币",
+        "investors": "社保基金四川振兴科创基金、工银资本等联合领投。",
+        "status": "已完成",
+        "source": {
+          "label": "上海证券报",
+          "url": "https://finance.eastmoney.com/a/202609163875408923.html"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "超 10 亿美元",
+      "date": "2026-07",
+      "basis": "媒体报道投后",
+      "source": {
+        "label": "上海证券报",
+        "url": "https://finance.eastmoney.com/a/202609163875408923.html"
+      },
+      "note": "对应 C 轮阶段，C+ 轮估值未见公开披露。"
+    }
+  },
+  "meshy": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "Meshy 国内官方招聘",
+        "url": "https://o9ixctz0o7.jobs.feishu.cn/welcometomeshyai/m/position/list",
+        "note": "查看北京、上海和深圳的开放岗位"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "B 轮",
+        "date": "2026-07",
+        "amount": "近 4 亿美元",
+        "investors": "IDG 资本、经纬中国、砺思资本等投资，红杉中国、源码资本等跟投。",
+        "status": "已完成",
+        "source": {
+          "label": "新浪科技",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-07-20/doc-iniimkkq4888411.shtml"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "超 100 亿元人民币",
+      "date": "2026-07",
+      "basis": "公司公布的投后估值",
+      "source": {
+        "label": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/roll/2026-07-20/doc-iniimkkq4888411.shtml"
+      }
+    }
+  },
+  "sandai": {
+    "channels": [
+      {
+        "kind": "platform",
+        "label": "Offer 岛校招与实习",
+        "url": "https://offerdao.ai/j/agent_q09bfwqntpeg9d",
+        "note": "北京、上海岗位，按招聘页中的企业邮箱和格式投递"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "A+ 轮",
+        "date": "2026-11",
+        "amount": "2 亿美元",
+        "investors": "基石资本、网宿科技联合领投，时代资本、上海国方、磐霖资本等参与。",
+        "status": "已完成",
+        "source": {
+          "label": "科创板日报",
+          "url": "https://finance.eastmoney.com/a/202611053923900563.html"
+        },
+        "note": "公司宣布完成该轮。网宿后续公告披露仍有部分股东待完成交割。"
+      },
+      {
+        "name": "此前两轮",
+        "date": "2026-06",
+        "amount": "合计超 1 亿美元",
+        "investors": "Look Capital、经纬创投、和玉资本、创新工场等参与。",
+        "status": "已完成",
+        "source": {
+          "label": "大河财立方",
+          "url": "https://app.dahecube.com/nweb/news/20260622/277893n7211c6b630a.htm"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "十亿美元级",
+      "date": "2026-11",
+      "basis": "公司宣布达到独角兽门槛",
+      "source": {
+        "label": "科创板日报",
+        "url": "https://finance.eastmoney.com/a/202611053923900563.html"
+      },
+      "note": "精确投后估值未见公司披露。"
+    }
+  },
+  "sensecare": {
+    "channels": [
+      {
+        "kind": "boss",
+        "label": "BOSS 直聘",
+        "url": "https://m.zhipin.com/companys/ae108f87645320981Hx-2du1GVo~.html"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "B 轮",
+        "date": "2026-07",
+        "amount": "超 1 亿美元",
+        "investors": "中电健康基金领投，联创资本等参与。",
+        "status": "已完成",
+        "source": {
+          "label": "投资界",
+          "url": "https://vc.pedaily.cn/invest/439990.html"
+        }
+      },
+      {
+        "name": "A 轮",
+        "date": "2026-04",
+        "amount": "超 5 亿元人民币",
+        "status": "已完成",
+        "source": {
+          "label": "商汤科技公告",
+          "url": "https://finance.sina.com.cn/wm/2026-04-20/doc-inhvcvtz8539871.shtml"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "超 100 亿元人民币",
+      "date": "2026-07",
+      "basis": "媒体报道投后",
+      "source": {
+        "label": "新浪财经",
+        "url": "https://finance.sina.com.cn/roll/2026-07-30/doc-inikrfcx1129028.shtml"
+      }
+    }
+  },
+  "evoken": {
+    "channels": [
+      {
+        "kind": "platform",
+        "label": "Offer 岛岗位",
+        "url": "https://offerdao.ai/j/manual_i89p1r9gtoxvz9",
+        "note": "视频生成算法，北京或上海，登录平台后查看投递邮箱"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "新一轮股权融资",
+        "date": "2026-11",
+        "amount": "近 2 亿美元",
+        "status": "据报道已完成",
+        "source": {
+          "label": "财联社",
+          "url": "https://api3.cls.cn/share/article/2546928"
+        }
+      },
+      {
+        "name": "B+ 轮",
+        "date": "2026-06",
+        "amount": "近 3 亿美元",
+        "investors": "Granite Asia、腾讯、顺为资本联合领投。",
+        "status": "已完成",
+        "source": {
+          "label": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_33405935"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "约 32 亿美元",
+      "date": "2026-11",
+      "basis": "媒体报道投后",
+      "source": {
+        "label": "财联社",
+        "url": "https://api3.cls.cn/share/article/2546928"
+      }
+    }
+  },
+  "manus": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://careers.manus.im/cn/jobs",
+        "note": "在职位页查看北京等地点"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "独立运营后新一轮",
+        "date": "2026-10",
+        "amount": "超 5 亿美元",
+        "investors": "博裕投资、IDG 资本领投，腾讯、红杉中国、真格基金跟投。",
+        "status": "已完成",
+        "source": {
+          "label": "科创板日报",
+          "url": "https://api3.cls.cn/share/article/2499905"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "约 40 亿美元",
+      "date": "2026-10",
+      "basis": "媒体报道投后",
+      "source": {
+        "label": "科创板日报",
+        "url": "https://api3.cls.cn/share/article/2499905"
+      },
+      "note": "公司公告公布了融资额，估值来自媒体引述。"
+    }
+  },
+  "unipat": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方职位与投递邮箱",
+        "url": "https://unipat.ai/joinus",
+        "note": "官网列出职位及简历投递邮箱"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "新一轮",
+        "date": "2026-11",
+        "amount": "3 亿美元",
+        "investors": "阿里巴巴领投，腾讯和红杉中国参投。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "投中网",
+          "url": "https://www.chinaventure.com.cn/news/80-20261106-393945.html"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "25 亿美元",
+      "date": "2026-11",
+      "basis": "媒体报道投前",
+      "source": {
+        "label": "投中网",
+        "url": "https://www.chinaventure.com.cn/news/80-20261106-393945.html"
+      }
+    }
   }
 }

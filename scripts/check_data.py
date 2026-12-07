@@ -161,16 +161,30 @@ def valid_career_date(value, month_allowed=False):
 
 for team_id, profile in career_profiles.items():
     team = teams_by_id.get(team_id, {})
-    if team.get("region") != "国内" or team.get("aggregate"):
-        errors.append(f"[M] 求职条目必须关联真实的国内团队: {team_id}")
+    if not team or team.get("aggregate"):
+        errors.append(f"[M] 求职条目必须关联真实团队: {team_id}")
     if not valid_career_date(profile.get("checkedAt")):
         errors.append(f"[M] 求职条目缺少有效核对日期: {team_id}")
     channels = profile.get("channels") or []
-    if not channels or any(
-        not valid_career_link(channel) or channel.get("kind") not in ("official", "boss")
+    if any(
+        not valid_career_link(channel) or channel.get("kind") not in ("official", "boss", "platform")
         for channel in channels
     ):
-        errors.append(f"[M] 求职条目缺少有效投递渠道: {team_id}")
+        errors.append(f"[M] 求职条目有无效投递渠道: {team_id}")
+    recruiting = profile.get("recruiting")
+    if recruiting:
+        state = recruiting.get("state")
+        if channels or not recruiting.get("note") or state not in ("unverified", "merged"):
+            errors.append(f"[M] 待核实或并入的条目必须说明状态且无独立投递渠道: {team_id}")
+        if "source" in recruiting and not valid_career_link(recruiting["source"]):
+            errors.append(f"[M] 求职状态出处无效: {team_id}")
+        if state == "merged":
+            successor_id = recruiting.get("successorTeamId")
+            successor = career_profiles.get(successor_id, {})
+            if successor_id == team_id or not successor.get("channels") or not valid_career_link(recruiting.get("source")):
+                errors.append(f"[M] 并入条目必须有出处及可投递的接手团队: {team_id}")
+    elif not channels:
+        errors.append(f"[M] 缺少投递渠道或招聘状态: {team_id}")
     rounds = profile.get("funding") or []
     dates = [item.get("date", "") for item in rounds]
     if any(not valid_career_date(value, month_allowed=True) for value in dates) or dates != sorted(dates, reverse=True):
