@@ -108,7 +108,7 @@ def _parse(d):
     if len(pstr) != 3: return None
     try: return _dt.date(2000 + int(pstr[0]), int(pstr[1]), int(pstr[2]))
     except Exception: return None
-_today = _dt.date(2026, 12, 7)
+_today = _dt.date(2026, 12, 8)
 for m in models:
     if not m.get("date"):
         errors.append(f"[L] 缺 date（列表排序与读数日期都靠它）: {m['id']}")
