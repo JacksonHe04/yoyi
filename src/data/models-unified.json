@@ -24571,5 +24571,174 @@
     "url": "https://huggingface.co/Comfy-Org/SenseNova-U1"
    }
   ]
+ },
+ {
+  "id": "baai--omnigen-2",
+  "name": "OmniGen2",
+  "org": "智源（BAAI）",
+  "teamId": "baai",
+  "category": "image-gen",
+  "date": "25-06-06",
+  "released": "25-06-06",
+  "downloads": 5506,
+  "likes": 463,
+  "license": "apache-2.0",
+  "repo": "OmniGen2/OmniGen2",
+  "tags": [
+   "开源",
+   "统一生成与编辑",
+   "任意到任意",
+   "AA 两榜垫段位"
+  ],
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/OmniGen2/OmniGen2"
+   },
+   {
+    "label": "GitHub（VectorSpaceLab/OmniGen2，4119 stars）",
+    "url": "https://github.com/VectorSpaceLab/OmniGen2"
+   },
+   {
+    "label": "arXiv：OmniGen2（2506.18871）",
+    "url": "https://arxiv.org/abs/2506.18871"
+   }
+  ],
+  "fetched": "2026-12-08",
+  "headline": "BAAI 全开源统一图像模型：AA 两榜垫段位（文生 #119/120、编辑 #86/89）",
+  "verdict": "智源在图像生成/编辑上的开源主力线，2025-06-06 同日放权重（HF）与代码（GitHub），Apache-2.0、可商用，报告 2506.18871 把它定义成 any-to-any 的统一多模态生成。榜面上它属于被后续版本甩开的一档：26-12-08 期 AA 文生图 120 行里第 119（701）、图像编辑 89 行里第 86（780），与当期榜首（GPT Image 2.6 Sunburst 1265、MAI-Image-2.7 1217）差 500 分以上，引用时把它当「统一架构的开源样本」而不是能力候选。社区侧仍在用（月度下载 5506、463 likes），这也是它值得入档的理由；同族的 OmniGen（2024-11）发布月早于站内窗口，不另立条目。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 文生图 #119/120（701）、AA 图像编辑 #86/89（780），26-12-08 读数"
+   },
+   {
+    "label": "许可",
+    "value": "Apache-2.0（权重与代码同许可）"
+   },
+   {
+    "label": "发布时间",
+    "value": "2025-06-06（HF 仓库与 GitHub 同日创建；AA 榜记 Jun 2025）"
+   }
+  ],
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "note": "AA 榜上行名为「OmniGen V2」，与 OmniGen2 为同一模型（发布月与架构一致）。榜单靠后是当期位次，不代表许可或可用性受限。",
+  "availability": {
+   "weights": "open",
+   "license": "apache-2.0",
+   "downloads": 5506,
+   "note": "HuggingFace 全权重开放，GitHub 同许可；无 API 计价口径。"
+  },
+  "assessed": true,
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/OmniGen2/OmniGen2"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/VectorSpaceLab/OmniGen2"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 文生图",
+    "rank": 119,
+    "total": 120,
+    "score": "701",
+    "date": "26-12-08",
+    "note": "26-12-08 读数；3,180 票"
+   },
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 图像编辑",
+    "rank": 86,
+    "total": 89,
+    "score": "780",
+    "date": "26-12-08",
+    "note": "26-12-08 读数；3,963 票"
+   }
+  ]
+ },
+ {
+  "id": "baai--emu3-5",
+  "name": "Emu3.5",
+  "org": "智源（BAAI）",
+  "teamId": "baai",
+  "category": "realtime",
+  "date": "25-10-29",
+  "released": "25-10-29",
+  "downloads": 396,
+  "likes": 176,
+  "license": "apache-2.0",
+  "repo": "BAAI/Emu3.5",
+  "tags": [
+   "开源",
+   "世界模型",
+   "纯 next-token",
+   "具身操作"
+  ],
+  "api": null,
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/BAAI/Emu3.5"
+   },
+   {
+    "label": "GitHub（baaivision/Emu3.5，1570 stars）",
+    "url": "https://github.com/baaivision/Emu3.5"
+   },
+   {
+    "label": "arXiv：Emu3.5（2510.26583）",
+    "url": "https://arxiv.org/abs/2510.26583"
+   },
+   {
+    "label": "HuggingFace：Emu3.5-Image",
+    "url": "https://huggingface.co/BAAI/Emu3.5-Image"
+   }
+  ],
+  "fetched": "2026-12-08",
+  "headline": "10T token 纯 next-token 世界模型：AA 榜无行，「比肩 Nano Banana」是厂商自评",
+  "verdict": "智源把 Emu3.5 定义成「原生预测下一状态」的多模态世界模型：不用扩散，纯 next-token 在 10 万亿+ 图文交替序列上端到端预训练，再用大规模 RL 后训练，面向时空一致的世界探索与开放世界具身操作。**AA 视频/图像五榜当期都没有它的行**，所以站内不给名次、不进位次排序。模型卡宣称在图像生成与编辑上「与 Gemini 2.5 Flash Image（Nano Banana）持平、在交替生成上更好」，属厂商自评 ②，且卡片自承两个模型都是纯 next-token 预测、未加 DiDA 加速，单张图要数秒——**它是离线世界模型，不是实时交互渲染器**，归在 realtime 只代表路线，不代表能用它做实时生成。同族还有 Emu3.5-Image（单图质量更好）与 Emu3.5-VisionTokenizer，一族一条不另立。上一代 Emu3（2024-09）发布月早于站内窗口，不入档。",
+  "specs": [
+   {
+    "label": "路线",
+    "value": "统一 next-token 预测（无扩散），10T+ token 图文交替序列 + 大规模 RL 后训练"
+   },
+   {
+    "label": "第三方读数",
+    "value": "AA 五榜当期无行，无第三方榜位；能力数字全部来自厂商模型卡（②）"
+   },
+   {
+    "label": "许可",
+    "value": "Apache-2.0，权重开放"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "GitHub 仓库 2025-10-29 创建、arXiv 2025-10-30、HF 权重 2025-10-31，站内 released 取最早的公开发布日 10-29。榜单靠后与「无行」是两件事：本条是后者。",
+  "availability": {
+   "weights": "open",
+   "license": "apache-2.0",
+   "downloads": 396,
+   "note": "权重与代码 Apache-2.0 开放；官方口径为离线生成，未给实时帧率。"
+  },
+  "assessed": true,
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/BAAI/Emu3.5"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/baaivision/Emu3.5"
+   }
+  ]
  }
 ]

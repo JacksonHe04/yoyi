@@ -2267,14 +2267,22 @@
    "世界模型",
    "多模态基座"
   ],
-  "note": "研究机构（非高校，按可选项归入高校类）。Emu 系列、悟界 Physis、RoboBrain 等世界模型路线的主要定义者之一。",
+  "note": "研究机构（非高校，按可选项归入高校类）。Emu 系列（Emu3.5 世界模型）、OmniGen2 统一图像生成、悟界 Physis、RoboBrain 等世界模型路线的主要定义者之一。26-12-08 补入档：站内此前一条 BAAI 模型都没有，OmniGen2（AA 图像两榜有行）与 Emu3.5（榜面无行）现已建条目。",
   "links": [
    {
     "label": "官网",
     "url": "https://www.baai.ac.cn/"
+   },
+   {
+    "label": "Emu3.5（GitHub）",
+    "url": "https://github.com/baaivision/Emu3.5"
+   },
+   {
+    "label": "OmniGen2（GitHub）",
+    "url": "https://github.com/VectorSpaceLab/OmniGen2"
    }
   ],
-  "checkedAt": "26-11-18"
+  "checkedAt": "26-12-08"
  },
  {
   "id": "agibot",
