@@ -1,5 +1,35 @@
 [
  {
+  "id": "modelbest",
+  "name": "面壁智能",
+  "nameEn": "ModelBest",
+  "kind": "创业",
+  "region": "国内",
+  "focus": ["端侧大模型", "多模态理解"],
+  "note": "研发 MiniCPM 系列端侧模型，覆盖语言与多模态任务。",
+  "links": [{"label": "官网", "url": "https://modelbest.cn/"}]
+ },
+ {
+  "id": "infinigence",
+  "name": "无问芯穹",
+  "nameEn": "Infinigence AI",
+  "kind": "创业",
+  "region": "国内",
+  "focus": ["AI 基础设施", "异构算力", "模型服务"],
+  "note": "提供面向模型训练、推理与智能体应用的算力基础设施。",
+  "links": [{"label": "官网", "url": "https://www.infinigence-ai.com/"}]
+ },
+ {
+  "id": "siliconflow",
+  "name": "硅基流动",
+  "nameEn": "SiliconFlow",
+  "kind": "创业",
+  "region": "国内",
+  "focus": ["AI 基础设施", "大模型推理", "异构算力"],
+  "note": "研发推理引擎，为企业和开发者提供模型 API 与 AI 云服务。",
+  "links": [{"label": "官网", "url": "https://www.siliconflow.cn/"}]
+ },
+ {
   "id": "deepseek",
   "name": "DeepSeek",
   "nameEn": "DeepSeek",

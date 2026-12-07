@@ -6,6 +6,7 @@ import ModelPage from "./pages/ModelPage";
 // 关于页带着完整提交历史（几百条），首屏不该为它付下载成本
 const About = lazy(() => import("./pages/About"));
 import { Teams, TeamPage } from "./pages/Teams";
+import Careers from "./pages/Careers";
 import { Evals, EvalPage } from "./pages/Evals";
 import Readings from "./pages/Readings";
 import { ModelsHeader, TeamsHeader, EvalsHeader, ReadingsHeader } from "./pages/pageHeaders";
@@ -36,6 +37,7 @@ export default function App() {
   // 详情页不渲染右栏，列模板收成单列，否则右侧固定空 240px + gap。
   const detailPage =
     route.name === "model" || route.name === "team" || route.name === "eval";
+  const showTrackAside = !detailPage && route.name !== "about" && route.name !== "careers";
 
   // 标题一律「品牌 · 区域 · 页面」：品牌在最前，标签页挤到只剩十个字时
   // 先被截掉的是页面名，而不是「这是 YOYI」这件事。区域名与侧栏、底栏同一套中文。
@@ -72,9 +74,9 @@ export default function App() {
           <TopBar>
             <div
               className={
-                detailPage || route.name === "about"
-                  ? "block xl:grid xl:grid-cols-[minmax(0,1fr)] xl:gap-x-0 xl:content-start xl:[align-items:start]"
-                  : "block xl:grid xl:grid-cols-[minmax(0,1fr)_minmax(200px,240px)] xl:gap-x-10 xl:content-start xl:[align-items:start]"
+                showTrackAside
+                  ? "block xl:grid xl:grid-cols-[minmax(0,1fr)_minmax(200px,240px)] xl:gap-x-10 xl:content-start xl:[align-items:start]"
+                  : "block xl:grid xl:grid-cols-[minmax(0,1fr)] xl:gap-x-0 xl:content-start xl:[align-items:start]"
               }
             >
               <main className="max-w-none pt-5 px-8 pb-12 min-[761px]:max-[1080px]:pb-10 max-[760px]:px-[18px] max-[760px]:pt-4 max-[760px]:pb-[calc(84px+env(safe-area-inset-bottom))]">
@@ -83,6 +85,7 @@ export default function App() {
                 {route.name === "model" && <ModelPage id={route.id} />}
                 {route.name === "teams" && <Teams />}
                 {route.name === "team" && <TeamPage id={route.id} />}
+                {route.name === "careers" && <Careers />}
                 {route.name === "evals" && <Evals />}
                 {route.name === "readings" && <Readings />}
                 {route.name === "eval" && <EvalPage id={route.id} />}
@@ -94,7 +97,7 @@ export default function App() {
               </main>
 
               {/* 追踪子页面的标题区放在右栏，替掉原来的「追踪概览」；首页仍用概览。 */}
-              {!detailPage && route.name !== "about" && (
+              {showTrackAside && (
                 <aside
                   className="hidden xl:block xl:sticky xl:top-[var(--spacing-topbar)] xl:pt-5 xl:pr-8 [&_h1]:text-[24px] [&_h1]:leading-[1.2]"
                   aria-label={route.name === "track" ? "追踪概览" : "页面说明"}

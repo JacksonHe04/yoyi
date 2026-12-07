@@ -20,6 +20,7 @@ import json
 import pathlib
 import re
 import sys
+from urllib.parse import urlparse
 
 D = pathlib.Path(__file__).resolve().parent.parent / "src" / "data"
 errors, warns = [], []
@@ -134,6 +135,60 @@ for t in teams:
         errors.append(f"[I] 团队 kind 非法: {t['id']} = {t.get('kind')!r}")
     if t.get("region") not in ("国内", "国外"):
         errors.append(f"[I] 团队 region 非法: {t['id']} = {t.get('region')!r}")
+
+# M. 求职条目的团队、投递入口和融资出处
+career_profiles = load("careers.json")
+teams_by_id = {team["id"]: team for team in teams}
+
+
+def valid_career_link(link):
+    if not isinstance(link, dict) or not link.get("label"):
+        return False
+    url = urlparse(link.get("url", ""))
+    return url.scheme == "https" and bool(url.hostname) and not url.username
+
+
+def valid_career_date(value, month_allowed=False):
+    if not isinstance(value, str):
+        return False
+    if month_allowed and re.fullmatch(r"\d{4}-\d{2}", value):
+        value += "-01"
+    try:
+        return _dt.date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
+
+
+for team_id, profile in career_profiles.items():
+    team = teams_by_id.get(team_id, {})
+    if team.get("region") != "国内" or team.get("aggregate"):
+        errors.append(f"[M] 求职条目必须关联真实的国内团队: {team_id}")
+    if not valid_career_date(profile.get("checkedAt")):
+        errors.append(f"[M] 求职条目缺少有效核对日期: {team_id}")
+    channels = profile.get("channels") or []
+    if not channels or any(
+        not valid_career_link(channel) or channel.get("kind") not in ("official", "boss")
+        for channel in channels
+    ):
+        errors.append(f"[M] 求职条目缺少有效投递渠道: {team_id}")
+    rounds = profile.get("funding") or []
+    dates = [item.get("date", "") for item in rounds]
+    if any(not valid_career_date(value, month_allowed=True) for value in dates) or dates != sorted(dates, reverse=True):
+        errors.append(f"[M] 融资日期必须有效并按从新到旧排列: {team_id}")
+    for item in rounds:
+        if not item.get("name") or not valid_career_link(item.get("source")) or item.get("status") not in (
+            "已完成", "据报道已完成", "计划中"
+        ):
+            errors.append(f"[M] 融资缺少轮次、交割状态或出处: {team_id}")
+    valuation = profile.get("valuation")
+    if valuation is not None and (
+        not valuation.get("amount") or not valuation.get("basis")
+        or not valid_career_date(valuation.get("date"), month_allowed=True)
+        or not valid_career_link(valuation.get("source"))
+    ):
+        errors.append(f"[M] 估值缺少金额、时点、口径或出处: {team_id}")
+    if "listing" in profile and not valid_career_link(profile["listing"]):
+        errors.append(f"[M] 上市公司缺少上市出处: {team_id}")
 
 # 汇总
 print(f"检查：目录 {len(catalog)} / 评估 {len(models)} / 团队 {len(teams)} / 评测集 {len(evals)}")

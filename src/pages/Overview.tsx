@@ -1,7 +1,9 @@
 import { useState } from "react";
 import { EVAL_SETS, MODELS, RECOMMENDATIONS, TEAMS, modelsOfCategory } from "../data";
+import { CAREER_TEAMS } from "../data/careers";
 import { CATEGORIES } from "../types";
 import { href } from "../router";
+import { titleOf } from "../crumbs";
 
 /** 入档时间：老数据的 fetched 是 yy-mm-dd，新数据是 yyyy-mm-dd，先归一化再比较 */
 const addedAt = (m: { fetched?: string }) =>
@@ -20,10 +22,10 @@ const recent = <T extends { date: string }>(items: T[]): T[] =>
 const latestAdded = (items: { fetched?: string }[]) =>
   items.reduce((max, x) => (addedAt(x) > max ? addedAt(x) : max), "");
 
-/** 四类实体。首页就是一张索引，不再写导语 */
 const DIRECTORY = [
   { label: "模型", n: MODELS.length, route: { name: "models" } as const, updated: latestAdded(MODELS) },
   { label: "团队", n: TEAMS.length, route: { name: "teams" } as const, updated: latestOf(TEAMS) },
+  { label: titleOf({ name: "careers" }), n: CAREER_TEAMS.length, route: { name: "careers" } as const, updated: latestOf(CAREER_TEAMS.map(({ profile }) => profile)) },
   { label: "评测集", n: EVAL_SETS.length, route: { name: "evals" } as const, updated: latestOf(EVAL_SETS) },
   { label: "信息推荐", n: RECOMMENDATIONS.length, route: { name: "readings" } as const, updated: latestOf(RECOMMENDATIONS) },
 ];
@@ -96,7 +98,7 @@ export default function Overview() {
       </section>
 
       <section aria-label="入口">
-        <ul className="grid grid-cols-4 max-[900px]:grid-cols-2 max-[560px]:grid-cols-1 gap-3 m-0 p-0 list-none">
+        <ul className="grid grid-cols-[repeat(auto-fit,minmax(140px,1fr))] gap-3 m-0 p-0 list-none">
           {DIRECTORY.map((d) => (
             <li key={d.label}>
               <a

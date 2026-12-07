@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import {
   Boxes,
+  BriefcaseBusiness,
   ClipboardList,
   Info,
   LayoutGrid,
@@ -10,7 +11,9 @@ import {
   Users,
 } from "lucide-react";
 import { MODELS, TEAMS, EVAL_SETS, RECOMMENDATIONS } from "../data";
+import { CAREER_TEAMS } from "../data/careers";
 import { href, type Route } from "../router";
+import { titleOf } from "../crumbs";
 import Wordmark from "./Wordmark";
 
 /**
@@ -117,6 +120,9 @@ export default function Rail({
   onToggle: () => void;
 }) {
   const inTrack = route.name !== "about";
+  const careersRoute = { name: "careers" } as const;
+  const careersTitle = titleOf(careersRoute);
+  const careersActive = route.name === "careers";
 
   /** 方形图标按钮：与收起按钮同一套 */
   const squareBtn =
@@ -189,6 +195,18 @@ export default function Rail({
               {!collapsed && (
                 <ItemNum active={route.name === "teams" || route.name === "team"}>{TEAMS.length}</ItemNum>
               )}
+            </a>
+            <a
+              className={`${subItemClass(careersActive, collapsed)} ${collapsed ? "" : "justify-between"}`}
+              href={href(careersRoute)}
+              aria-current={careersActive ? "page" : undefined}
+              aria-label={collapsed ? careersTitle : undefined}
+              title={collapsed ? careersTitle : undefined}
+            >
+              <ItemLabel icon={BriefcaseBusiness} active={careersActive}>
+                {collapsed ? null : careersTitle}
+              </ItemLabel>
+              {!collapsed && <ItemNum active={careersActive}>{CAREER_TEAMS.length}</ItemNum>}
             </a>
             <a
               className={`${subItemClass(route.name === "evals" || route.name === "eval", collapsed)} ${collapsed ? "" : "justify-between"}`}

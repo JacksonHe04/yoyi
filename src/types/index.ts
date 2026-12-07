@@ -149,6 +149,44 @@ export interface Team {
   checkedAt?: string;
 }
 
+export const CAREER_CHANNEL_LABELS = {
+  official: "官方招聘",
+  boss: "BOSS 直聘",
+} as const;
+
+export type CareerChannelKind = keyof typeof CAREER_CHANNEL_LABELS;
+
+export interface CareerChannel extends LinkRef {
+  kind: CareerChannelKind;
+  note?: string;
+}
+
+export interface FundingRound {
+  name: string;
+  date: string;
+  amount?: string;
+  investors?: string;
+  status: "已完成" | "据报道已完成" | "计划中";
+  source: LinkRef;
+  note?: string;
+}
+
+export interface FundingValuation {
+  amount: string;
+  date: string;
+  basis: string;
+  source: LinkRef;
+  note?: string;
+}
+
+export interface CareerProfile {
+  channels: CareerChannel[];
+  checkedAt: string;
+  funding?: FundingRound[];
+  valuation?: FundingValuation;
+  listing?: LinkRef;
+}
+
 export type EvalModality = "video" | "image" | "3d" | "interactive" | "multi";
 
 export interface EvalSet {

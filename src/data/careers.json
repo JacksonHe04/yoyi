@@ -1,0 +1,504 @@
+{
+  "deepseek": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://talent.deepseek.com/"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "第二轮",
+        "date": "2026-10",
+        "amount": "1055 亿元人民币",
+        "investors": "腾讯、宁德时代体系为主要投资方。长鑫存储、中芯国际、vivo、美团等参投。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "东方财富转载报道",
+          "url": "https://finance.eastmoney.com/a/202610303916652935.html"
+        },
+        "note": "The Information 报道约 1060 亿元，口径略有差异。"
+      },
+      {
+        "name": "首轮外部融资",
+        "date": "2026-06",
+        "amount": "510 亿元人民币",
+        "investors": "梁文锋、腾讯、宁德时代、网易、京东、IDG 资本等参投。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "IT 之家",
+          "url": "https://www.ithome.com/0/965/686.htm"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "6155 亿元人民币",
+      "date": "2026-10",
+      "basis": "媒体报道投后",
+      "source": {
+        "label": "东方财富转载报道",
+        "url": "https://finance.eastmoney.com/a/202610303916652935.html"
+      }
+    }
+  },
+  "moonshot": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "Kimi 官方招聘",
+        "url": "https://careers.kimi.com/"
+      },
+      {
+        "kind": "boss",
+        "label": "BOSS 直聘",
+        "url": "https://m.zhipin.com/companys/89f959974af368f703R40tq1F1A~.html"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "Pre-IPO 轮",
+        "date": "2026-10",
+        "status": "据报道已完成",
+        "source": {
+          "label": "联合早报转引彭博",
+          "url": "https://www.zaobao.com.sg/news/china/story20261006-9790662"
+        },
+        "note": "报道未披露本轮实募金额。"
+      },
+      {
+        "name": "F 轮",
+        "date": "2026-07",
+        "amount": "超 35 亿美元",
+        "investors": "据报道由国家级基金领投。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "证券时报",
+          "url": "https://finance.eastmoney.com/a/202607303827114440.html"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "约 500 亿美元",
+      "date": "2026-10",
+      "basis": "媒体报道的该轮估值",
+      "source": {
+        "label": "联合早报转引彭博",
+        "url": "https://www.zaobao.com.sg/news/china/story20261006-9790662"
+      },
+      "note": "公开报道未明确投前或投后。"
+    }
+  },
+  "stepfun": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方社招",
+        "url": "https://app.mokahr.com/social-recruitment/step/94904#/"
+      },
+      {
+        "kind": "official",
+        "label": "官方校招",
+        "url": "https://app.mokahr.com/campus-recruitment/step/94905#/",
+        "note": "校招与实习"
+      },
+      {
+        "kind": "boss",
+        "label": "BOSS 直聘",
+        "url": "https://m.zhipin.com/companys/6e2b0bf029c8178303R_3t27EFQ~.html"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "Pre-IPO 轮",
+        "date": "2026-05",
+        "amount": "约 25 亿美元",
+        "investors": "华勤技术等参与。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "财新",
+          "url": "https://www.caixin.com/2026-05-08/102442074.html"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "约 100 亿美元",
+      "date": "2026-05",
+      "basis": "媒体报道投后",
+      "source": {
+        "label": "财新国际",
+        "url": "https://www.caixinglobal.com/2026-12-03/exclusive-ex-stepfun-employees-sue-over-stock-options-102511434.html"
+      }
+    }
+  },
+  "aishi": {
+    "channels": [
+      {
+        "kind": "boss",
+        "label": "BOSS 直聘",
+        "url": "https://m.zhipin.com/companys/627effd5d645feae1H1539m0GFc~.html"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "C 轮系列",
+        "date": "2026-07-14",
+        "amount": "合计 4.39 亿美元",
+        "investors": "阿里巴巴参与扩展轮，其他投资方包括钟鼎资本、韩国未来资产、蓝色光标等。",
+        "status": "已完成",
+        "source": {
+          "label": "PixVerse 公告",
+          "url": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment"
+        },
+        "note": "含 3 月首批与 7 月扩展轮。财新报道人民币口径为 29.8 亿元。"
+      }
+    ],
+    "valuation": {
+      "amount": "超 20 亿美元",
+      "date": "2026-07",
+      "basis": "公司向媒体确认的投后估值",
+      "source": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/"
+      }
+    }
+  },
+  "shengshu": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://shengshu.jobs.feishu.cn/index/"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "新一轮",
+        "date": "2026-07-06",
+        "amount": "5 亿美元",
+        "investors": "阿里云领投，惠远资本等参投。",
+        "status": "已完成",
+        "source": {
+          "label": "参投方惠远资本",
+          "url": "https://grandmountcapital.com/index.php?a=shows&catid=4&id=223"
+        },
+        "note": "投资机构公告未披露轮次名称。"
+      },
+      {
+        "name": "B 轮",
+        "date": "2026-04",
+        "amount": "近 20 亿元人民币",
+        "investors": "阿里云领投，中网投、九安海棠、好未来等参投。",
+        "status": "已完成",
+        "source": {
+          "label": "新浪财经",
+          "url": "https://finance.sina.com.cn/stock/newstock/2026-08-19/doc-ininvwqt9411260.shtml"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "超 20 亿美元",
+      "date": "2026-07",
+      "basis": "媒体报道投后",
+      "source": {
+        "label": "新浪财经",
+        "url": "https://finance.sina.com.cn/stock/newstock/2026-08-19/doc-ininvwqt9411260.shtml"
+      }
+    }
+  },
+  "vast-ai": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://a9ihi0un9c.jobs.feishu.cn/",
+        "note": "在职位页选择中国城市"
+      },
+      {
+        "kind": "boss",
+        "label": "BOSS 直聘",
+        "url": "https://m.zhipin.com/companys/1bf0279d0cad9e4503F53Ni7GFQ~.html"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "B 轮及 B+ 轮",
+        "date": "2026-09-01",
+        "amount": "合计约 30 亿元人民币",
+        "investors": "经纬创投领投。",
+        "status": "已完成",
+        "source": {
+          "label": "VAST 公开披露",
+          "url": "https://garden.tripolabs.com/seed/vast-candidate-intro/?lang=zh"
+        }
+      },
+      {
+        "name": "A3 战略轮",
+        "date": "2026-07-02",
+        "amount": "超 10 亿元人民币",
+        "status": "已完成",
+        "source": {
+          "label": "VAST 公开披露",
+          "url": "https://garden.tripolabs.com/seed/vast-candidate-intro/?lang=zh"
+        }
+      },
+      {
+        "name": "A+ 轮及 A++ 轮",
+        "date": "2026-06",
+        "amount": "合计近 2 亿美元",
+        "investors": "渶策资本与国寿系基金领投。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "El País 转引彭博",
+          "url": "https://cincodias.elpais.com/companias/2026-06-01/vast-la-startup-de-modelado-3d-fundada-por-un-joven-de-29-anos-se-convierte-en-el-ultimo-unicornio-de-ia-de-china.html"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "超 10 亿美元",
+      "date": "2026-06",
+      "basis": "公司对媒体披露的融资后估值下限",
+      "source": {
+        "label": "El País 转引彭博",
+        "url": "https://cincodias.elpais.com/companias/2026-06-01/vast-la-startup-de-modelado-3d-fundada-por-un-joven-de-29-anos-se-convierte-en-el-ultimo-unicornio-de-ia-de-china.html"
+      },
+      "note": "9 月 B 系列融资后估值未公开。"
+    }
+  },
+  "modelbest": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方社招",
+        "url": "https://modelbest.jobs.feishu.cn/career/",
+        "note": "公司公开招聘站"
+      },
+      {
+        "kind": "official",
+        "label": "官方校招",
+        "url": "https://modelbest.jobs.feishu.cn/campus"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "上半年已完成融资合计",
+        "date": "2026-06",
+        "amount": "超 50 亿元人民币",
+        "investors": "国家级产业基金、央企、整车厂商及一线投资机构参投。",
+        "status": "据报道已完成",
+        "source": {
+          "label": "科创板日报",
+          "url": "https://finance.eastmoney.com/a/202607163809318222.html"
+        },
+        "note": "为多轮合计，逐轮金额未见同口径披露。"
+      }
+    ],
+    "valuation": {
+      "amount": "超 200 亿元人民币",
+      "date": "2026-06",
+      "basis": "媒体报道投后",
+      "source": {
+        "label": "科创板日报",
+        "url": "https://finance.eastmoney.com/a/202607163809318222.html"
+      }
+    }
+  },
+  "infinigence": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://infinigence.jobs.feishu.cn/"
+      },
+      {
+        "kind": "boss",
+        "label": "BOSS 直聘",
+        "url": "https://m.zhipin.com/companys/3e95b3a38369e05b03R72Nq0FlA~.html"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "C 轮",
+        "date": "2026-10-12",
+        "amount": "23 亿元人民币",
+        "investors": "高新金投、君联资本、腾讯、百度、红杉中国、启明创投等参投。",
+        "status": "已完成",
+        "source": {
+          "label": "投资界",
+          "url": "https://vc.pedaily.cn/invest/427290.html"
+        },
+        "note": "公司累计融资 43 亿元人民币。"
+      }
+    ]
+  },
+  "siliconflow": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方校招与实习",
+        "url": "https://www.siliconflow.cn/news/56472fa4-aaf6-4bbe-8a1e-140fa2558b7f",
+        "note": "按公司公告中的邮箱及格式投递"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "B+ 轮二期及 C 轮",
+        "date": "2026-09",
+        "amount": "合计近 9 亿元人民币",
+        "investors": "中国互联网投资基金、国新基金、中国移动链长基金等参投。",
+        "status": "已完成",
+        "source": {
+          "label": "财新",
+          "url": "https://companies.caixin.com/m/2026-09-20/102486873.html"
+        },
+        "note": "投资方名单为两轮合并披露，见 21 世纪经济报道。"
+      },
+      {
+        "name": "B+ 轮首期",
+        "date": "2026-06",
+        "amount": "7.4 亿元人民币",
+        "status": "已完成",
+        "source": {
+          "label": "21 世纪经济报道",
+          "url": "https://finance.sina.com.cn/roll/2026-09-21/doc-inispynh5987083.shtml"
+        }
+      }
+    ],
+    "valuation": {
+      "amount": "77.4 亿元人民币",
+      "date": "2026-06",
+      "basis": "招股文件披露的投后估值",
+      "source": {
+        "label": "21 世纪经济报道",
+        "url": "https://finance.sina.com.cn/roll/2026-09-21/doc-inispynh5987083.shtml"
+      },
+      "note": "该估值对应 B+ 首期，后续两轮估值未见公开。"
+    }
+  },
+  "minimax": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://minimax.cn/careers"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "listing": {
+      "label": "港股 00100",
+      "url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=ZH&market=SEHK&stockId=1000286746"
+    }
+  },
+  "zhipu": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://www.zhipuai.cn/zh/joinus"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "listing": {
+      "label": "港股 02513",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0604/2026060400959.pdf"
+    }
+  },
+  "bytedance": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "Seed 官方招聘",
+        "url": "https://seed.bytedance.com/zh/career"
+      }
+    ],
+    "checkedAt": "2026-12-07"
+  },
+  "kuaishou": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://zhaopin.kuaishou.cn/",
+        "note": "集团招聘站，搜索「可灵 AI」"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "funding": [
+      {
+        "name": "可灵独立融资",
+        "date": "2026-10-30",
+        "amount": "约 198.02 亿元人民币",
+        "investors": "CPE 源峰、国方创投、BlueFive、腾讯、中信证券、中关村科学城基金等参与。",
+        "status": "已完成",
+        "source": {
+          "label": "快手港交所公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103002124_c.pdf"
+        },
+        "note": "实际交割金额，约 29.05 亿美元。融资主体为可灵业务。"
+      }
+    ],
+    "valuation": {
+      "amount": "约 150 亿美元",
+      "date": "2026-07",
+      "basis": "快手公告的投前估值",
+      "source": {
+        "label": "快手港交所公告",
+        "url": "https://ea-cdn.eurolandir.com/press-releases-attachments./4150664/HKEX-EPS_20260702_12230299_0.PDF"
+      },
+      "note": "公告曾给出约 180 亿美元的足额融资情景，实际交割金额低于该上限。"
+    }
+  },
+  "tencent-hunyuan": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://careers.tencent.com/",
+        "note": "集团招聘站，搜索「混元」"
+      }
+    ],
+    "checkedAt": "2026-12-07"
+  },
+  "alibaba": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://talent.alibaba.com/",
+        "note": "集团招聘站，搜索「通义」或「千问」"
+      }
+    ],
+    "checkedAt": "2026-12-07"
+  },
+  "baidu": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://talent.baidu.com/jobs/",
+        "note": "集团招聘站，搜索「文心」或「大模型」"
+      }
+    ],
+    "checkedAt": "2026-12-07"
+  },
+  "meituan-longcat": {
+    "channels": [
+      {
+        "kind": "official",
+        "label": "官方招聘",
+        "url": "https://zhaopin.meituan.com/",
+        "note": "集团招聘站，搜索「LongCat」"
+      }
+    ],
+    "checkedAt": "2026-12-07"
+  }
+}

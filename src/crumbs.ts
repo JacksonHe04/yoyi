@@ -17,6 +17,8 @@ export function titleOf(route: Route): string {
       return "团队";
     case "team":
       return getTeam(route.id)?.name ?? "团队";
+    case "careers":
+      return "中国 AI 求职";
     case "readings":
       return "信息推荐";
     case "evals":

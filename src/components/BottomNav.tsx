@@ -1,14 +1,13 @@
-import { Compass, Info } from "lucide-react";
+import { BriefcaseBusiness, Compass, Info } from "lucide-react";
 import { href, type Route } from "../router";
+import { titleOf } from "../crumbs";
 
 /**
- * 手机底栏。只有两个入口：行业追踪 / 关于。
- *
- * 追踪区其余页面（模型、团队、评测集、信息推荐）已经在总览页有目录，
- * 桌面的侧栏铺开全部子项，手机靠总览做二级分发，不在底栏堆图标。
+ * 手机底栏直达行业追踪、求职和关于，其余追踪页面从总览进入。
  */
 const TABS = [
   { id: "track", label: "行业追踪", icon: Compass },
+  { id: "careers", label: titleOf({ name: "careers" }), icon: BriefcaseBusiness },
   { id: "about", label: "关于", icon: Info },
 ] as const;
 
@@ -26,7 +25,7 @@ export default function BottomNav({ route }: { route: Route }) {
             className={`group flex flex-1 flex-col items-center gap-[5px] pt-[9px] pb-[8px] text-[11px] leading-none tracking-[0.02em] transition-colors duration-200 ease-paper ${
               active ? "text-ink font-semibold" : "text-ink-3"
             }`}
-            href={href(id === "track" ? { name: "track" } : { name: "about" })}
+            href={href({ name: id })}
             aria-current={active ? "page" : undefined}
           >
             <Icon
