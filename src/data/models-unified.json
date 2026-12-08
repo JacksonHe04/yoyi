@@ -24740,5 +24740,189 @@
     "url": "https://github.com/baaivision/Emu3.5"
    }
   ]
+ },
+ {
+  "id": "alibaba--happywan",
+  "name": "HappyWan",
+  "org": "alibaba",
+  "teamId": "alibaba",
+  "category": "video-gen",
+  "released": "26-12-08",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API",
+   "45s 单次",
+   "闭源云端"
+  ],
+  "variants": 2,
+  "variantNames": [
+   "HappyWan",
+   "HappyWan Prime"
+  ],
+  "variantRepos": [],
+  "api": "alibaba/happywan",
+  "pricePerSecond": null,
+  "sources": [
+   {
+    "label": "OpenRouter 视频模型目录",
+    "url": "https://openrouter.ai/alibaba/happywan"
+   },
+   {
+    "label": "OpenRouter 视频模型接口",
+    "url": "https://openrouter.ai/api/v1/videos/models"
+   }
+  ],
+  "fetched": "2026-12-08",
+  "checkedAt": "26-12-08",
+  "headline": "阿里新一代云端视频模型，单次直出 45s、最多 70 组全模态参考；当日 AA 五榜无行",
+  "verdict": "基于 Wan 与 HappyHorse 由 ATH 多模态生成实验室打造（官方口径），覆盖文生视频、首帧/尾帧图生视频与参考生视频：最长 45s，480p/720p/1080p，六种画幅。时长、参考组数与多语言字幕均为厂商口径；26-12-08 刷新的 AA 文生/图生/编辑三榜都没有它的行，尚无第三方读数可对照。Prime 是同代更快档，不是新一代。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文/图/参考 → 视频；首帧、尾帧或首尾帧；2–45s，480p/720p/1080p，画幅 16:9/4:3/1:1/3:4/9:16/21:9"
+   },
+   {
+    "label": "参考输入",
+    "value": "官方口径最多 70 组全模态参考（50 图 + 10 视频 + 10 音频，厂商自评）；目录页标注最多 50 张参考图"
+   },
+   {
+    "label": "开放度",
+    "value": "闭源，仅 Model Studio / OpenRouter API；HF Wan-AI 与 GitHub Wan-Video 均无权重"
+   },
+   {
+    "label": "能力指标",
+    "value": "26-12-08 AA 五榜无行，读数待下一轮核"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "官方通稿 26-12-08 凌晨发布；Model Studio 接口与 OpenRouter 目录 26-12-07 上线。与开放权重的 Wan 2.x 是两条线。",
+  "availability": {
+   "weights": "closed",
+   "api": "OpenRouter alibaba/happywan",
+   "note": "仅云端 API；Prime 为同能力更快变体，无开放权重"
+  },
+  "links": [
+   {
+    "label": "OpenRouter HappyWan",
+    "url": "https://openrouter.ai/alibaba/happywan"
+   },
+   {
+    "label": "OpenRouter HappyWan Prime",
+    "url": "https://openrouter.ai/alibaba/happywan-prime"
+   }
+  ],
+  "baseline": false,
+  "kind": null,
+  "assessed": true,
+  "date": "26-12-08",
+  "benchmarks": []
+ },
+ {
+  "id": "shengshu--vidu-s3",
+  "name": "Vidu S3",
+  "org": "生数科技",
+  "teamId": "shengshu",
+  "category": "realtime",
+  "released": "26-12-07",
+  "downloads": 0,
+  "likes": 157,
+  "license": "Vidu S3 Community Model License Agreement",
+  "repo": "shengshu-ai/Vidu-S3",
+  "tags": [
+   "实时视频",
+   "开源权重",
+   "数字人",
+   "实时编辑"
+  ],
+  "variants": 4,
+  "variantNames": [
+   "S3-Avatar Pro",
+   "S3-Avatar Mini",
+   "S3-Editing Pro",
+   "S3-Editing Mini"
+  ],
+  "variantRepos": [],
+  "sources": [
+   {
+    "label": "GitHub shengshu-ai/Vidu-S3",
+    "url": "https://github.com/shengshu-ai/Vidu-S3"
+   },
+   {
+    "label": "HuggingFace GensPI/Vidu-S3",
+    "url": "https://huggingface.co/GensPI/Vidu-S3"
+   },
+   {
+    "label": "arXiv 2612.05429",
+    "url": "https://arxiv.org/abs/2612.05429"
+   }
+  ],
+  "fetched": "2026-12-08",
+  "checkedAt": "26-12-08",
+  "headline": "生数实时交互与编辑开源全家桶：Avatar / Editing 各 Pro、Mini，消费级 GPU 跑 1080p 实时",
+  "verdict": "继 S2 之后实时视频方向的开源一代：Avatar 做可对话、可引导动作的数字人，Editing 在视频流上实时换装/换主体/换背景/加特效。Pro 为 MoE 骨干、Mini 为 Dense 小骨干。技术报告还描述了 S3-Game（代码驱动的可玩世界），但本次 HF 权重包只发 Avatar/Editing 四个骨干，Game 不在开放范围内。许可不是 Apache/MIT：地域排除加商业门槛，分发前必须读 LICENSE。「真人感与实时交互全面升级」「StreamEval 对话及表演双项第一」是厂商口径；26-12-08 AA 五榜无行，第三方对照待核。",
+  "specs": [
+   {
+    "label": "任务",
+    "value": "Avatar 实时数字人（口型/身体动作/对话引导，边走边聊、拿道具）；Editing 实时换穿搭/角色/背景/特效，保留原动作连贯"
+   },
+   {
+    "label": "骨干",
+    "value": "Avatar Pro MoE 132.8B 总参 / 23.6B 激活；Avatar Mini Dense 19.2B；Editing Pro MoE 125.0B / 15.8B 激活；Editing Mini Dense 12.8B"
+   },
+   {
+    "label": "规格",
+    "value": "实时 1080p 输出，多消费级 GPU 可跑；左右眼同步视图（面向头显）"
+   },
+   {
+    "label": "开放度",
+    "value": "权重在 HF（gated，需账号并接受条款），代码在 GitHub；自定义社区许可，排除欧盟/英国/美国/韩国（需书面授权），商业使用适用 100 万美元年收入门槛"
+   },
+   {
+    "label": "能力指标",
+    "value": "26-12-08 AA 五榜无行；StreamEval 对比 S2 的双项第一为厂商口径，待第三方核"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "arXiv 2612.05429（2026-12-03，38 作者）；LICENSE 日期 2026-12-06；GitHub 创建 2026-12-07；HF 组织名 GensPI。S3-Game 仅在技术报告与仓库描述中，未发权重。",
+  "availability": {
+   "weights": "open",
+   "repo": "shengshu-ai/Vidu-S3",
+   "license": "Vidu S3 Community Model License Agreement",
+   "note": "HF 权重 gated；社区许可排除欧盟/英国/美国/韩国（需书面授权），商业使用适用 100 万美元年收入门槛；Avatar/Editing 另有 Vidu Stream 官网与 API 托管版本"
+  },
+  "links": [
+   {
+    "label": "GitHub shengshu-ai/Vidu-S3",
+    "url": "https://github.com/shengshu-ai/Vidu-S3"
+   },
+   {
+    "label": "HuggingFace GensPI/Vidu-S3",
+    "url": "https://huggingface.co/GensPI/Vidu-S3"
+   },
+   {
+    "label": "arXiv 2612.05429",
+    "url": "https://arxiv.org/abs/2612.05429"
+   },
+   {
+    "label": "Vidu Stream Avatar",
+    "url": "https://www.vidu.com/vidu-stream/avatar"
+   },
+   {
+    "label": "Vidu Stream Editing",
+    "url": "https://www.vidu.com/vidu-stream/editing"
+   }
+  ],
+  "baseline": false,
+  "kind": null,
+  "assessed": true,
+  "date": "26-12-07",
+  "benchmarks": []
  }
 ]

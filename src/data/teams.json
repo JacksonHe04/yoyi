@@ -503,7 +503,7 @@
    "视频生成",
    "实时视频生成"
   ],
-  "note": "清华系，Vidu 系列。Vidu S2-Avatar 在 StreamEval 数字人对话与虚拟人表演两个任务上都排第一。",
+  "note": "清华系，Vidu 系列。Vidu S2-Avatar 在 StreamEval 数字人对话与虚拟人表演两个任务上都排第一。26-12-07 开放 Vidu S3（Avatar / Editing 各 Pro、Mini，实时 1080p，社区许可）。",
   "links": [
    {
     "label": "官网",
@@ -935,7 +935,7 @@
    "视觉理解",
    "视频生成"
   ],
-  "note": "通义千问（Qwen）视觉语言线 + 通义万相（Wan）图像/视频线，另有 HappyHorse / HappyOyster 实时生成产品。Qwen4 架构先落闭源旗舰 Qwen4-Max（26-11-16），12-04 起以 Qwen4-35B-A3B 开出首个中小尺寸开源权重（Apache-2.0）。",
+  "note": "通义千问（Qwen）视觉语言线 + 通义万相（Wan）图像/视频线，另有 HappyHorse / HappyOyster 实时生成产品；26-12-08 云端旗舰 HappyWan 发布（45s 直出，闭源 API）。Qwen4 架构先落闭源旗舰 Qwen4-Max（26-11-16），12-04 起以 Qwen4-35B-A3B 开出首个中小尺寸开源权重（Apache-2.0）。",
   "links": [
    {
     "label": "Qwen",
