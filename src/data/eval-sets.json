@@ -839,5 +839,29 @@
   "teamId": "",
   "updated": "26-12-03 发布",
   "checkedAt": "26-12-05"
+ },
+ {
+  "id": "worldground3d-bench",
+  "name": "WorldGround3D-Bench",
+  "modality": "3d",
+  "maintainer": "香港理工大学 VCLab",
+  "teamId": "polyu-vclab",
+  "purpose": "测视觉语言模型的任意提示单目 3D 定位：外观、空间关系、意图与组合查询下的目标度量 3D 框预测。",
+  "size": "17,371 条人工复核查询 / 9,262 帧留出集",
+  "metrics": [
+   "外观指代",
+   "空间关系",
+   "意图指代",
+   "组合推理"
+  ],
+  "metric": "ODS",
+  "baseline": "tech report 协议，无公开第三方榜；含 Omni3D、WildDet3D-Bench、Argoverse 2、ScanNet 同一 schema 复跑",
+  "updated": "26-12",
+  "doc": {
+   "label": "arXiv",
+   "url": "https://arxiv.org/abs/2612.11709"
+  },
+  "note": "WorldGround3D-2B 配套自建基准；26-12-09 入档。",
+  "checkedAt": "26-12-09"
  }
 ]

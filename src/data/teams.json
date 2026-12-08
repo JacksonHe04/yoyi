@@ -2437,5 +2437,27 @@
    }
   ],
   "checkedAt": "26-11-27"
+ },
+ {
+  "id": "polyu-vclab",
+  "name": "香港理工大学 VCLab",
+  "nameEn": "VCLab, The Hong Kong Polytechnic University",
+  "kind": "高校",
+  "region": "国内",
+  "focus": [
+   "3D 理解",
+   "视觉理解"
+  ],
+  "note": "香港理工大学视觉与计算智能实验室（VCLab），单目 3D 定位 / 指代检测方向；WorldGround3D-2B 出自该组。",
+  "links": [
+   {
+    "label": "项目页",
+    "url": "https://polyu-vclab.github.io/WorldGround3D-page/"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/VCLab-PolyU/WorldGround3D-2B"
+   }
+  ]
  }
 ]
