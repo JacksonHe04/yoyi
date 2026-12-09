@@ -34,6 +34,7 @@ I_LABEL = {"t2i": "AA 文生图", "edit": "AA 图像编辑"}
 
 # 榜名和条目名对不上、或同一条目在榜上有多档时，显式指定取哪一行
 VIDEO_ROWS = {
+    ("t2v", "Agnes Video 3.0 Preview"): "agnes--agnes-video-3-0-preview",
     ("t2v", "Kling 3.0 Omni 1080p (Pro)"): "kuaishou--kling-video-v3-0-omni",
     ("i2v", "Kling 3.0 Omni 1080p (Pro)"): "kuaishou--kling-video-v3-0-omni",
     ("edit", "Kling 3.0 Omni 1080p (Pro)"): "kuaishou--kling-video-v3-0-omni",

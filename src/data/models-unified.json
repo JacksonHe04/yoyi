@@ -25013,5 +25013,144 @@
   "note": "HF 权重 26-12-03 上线（README 标 12/2026 private preview）；tech report arXiv 26-12-08。对照基线含 Grounding DINO-Swin-T / Bagel / Qwen3-VL-8B / Qwen3.5-9B / LocateAnything / Rex-Omni。",
   "fetched": "2026-12-09",
   "assessed": true
+ },
+ {
+  "id": "agnes--agnes-video-3-0-preview",
+  "name": "Agnes Video 3.0 Preview",
+  "org": "Agnes AI",
+  "teamId": "agnes",
+  "category": "video-gen",
+  "released": "26-12-01",
+  "date": "26-12-01",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "AA 文生视频第 1（1178）；官方预览版，仅文生视频，¥0.50/秒",
+  "verdict": "Agnes AI 新一代文生视频模型，预览阶段经 Agent Plan 套餐调用；官方文档只开放文生视频（mode: text），480P/720P/1080P 三档刊例价统一 ¥0.50/秒。AA 文生视频榜当期第 1（1178，6,362 票），图生与视频编辑榜当期无该行；官方未写发布日期，按当月 1 日记月精度。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 → 视频；480P / 720P / 1080P，仅文生视频"
+   },
+   {
+    "label": "开放度",
+    "value": "闭源预览，POST https://api.agnes-ai.cn/v1/videos，Agent Plan 套餐 Credits 调用"
+   },
+   {
+    "label": "能力指标（厂商口径）",
+    "value": "AA 文生视频 #1/40（1178）；图生、编辑榜当期无行，尚无第三方对照读数"
+   }
+  ],
+  "tags": [
+   "视频生成 API",
+   "文生视频",
+   "预览版"
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 文生视频",
+    "rank": 1,
+    "total": 40,
+    "score": "1178",
+    "date": "26-12-10",
+    "note": "26-12-10 读数；6,362 票；主榜 40 个模型；图生/编辑榜无行"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "POST https://api.agnes-ai.cn/v1/videos",
+   "price": "¥0.50 / 秒（全分辨率统一）",
+   "note": "预览版，Agent Plan 套餐调用；无开放权重"
+  },
+  "repo": null,
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "sources": [
+   {
+    "label": "AA 文生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   },
+   {
+    "label": "官方 API 文档",
+    "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-video-30-preview"
+   }
+  ],
+  "fetched": "2026-12-10",
+  "checkedAt": "26-12-10",
+  "note": "官方文档未标发布日期，日期取月精度；AA 榜 released 列空。同门 2.5 仍在图生/文生榜。",
+  "baseline": false,
+  "kind": null,
+  "assessed": true
+ },
+ {
+  "id": "baidu--unlimited-svg",
+  "name": "Unlimited SVG",
+  "org": "百度",
+  "teamId": "baidu",
+  "category": "image-gen",
+  "released": "26-12-01",
+  "date": "26-12-01",
+  "evidence": [
+   "②"
+  ],
+  "headline": "图片转结构化可编辑 SVG，MoE 每 token 激活约 0.5B；MIT 开源",
+  "verdict": "百度开源的视觉语言模型，把任意图片重绘为结构化、可编辑的 SVG 矢量图；基座为 DeepSeek-OCR，DeepEncoder 把 2048×2048 图片压到 1024 个视觉 token，解码侧 MoE 每 token 激活约 0.5B 参数，可在本地紧凑部署、长上下文生成万字以上 SVG。当期 AA 文生图 / 图像编辑榜无该行，不进位次；README 未给第三方量化评测，所列能力为官方口径。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "图片 → SVG 矢量图；2048×2048 全局推理，输出可编辑 SVG"
+   },
+   {
+    "label": "架构",
+    "value": "DeepSeek-OCR 基座；DeepEncoder 视觉压缩 1024 token；MoE 每 token 激活约 0.5B"
+   },
+   {
+    "label": "开源",
+    "value": "代码 + 权重 MIT；HF baidu/Unlimited-SVG，GitHub baidu/Unlimited-SVG"
+   },
+   {
+    "label": "能力指标（厂商自评）",
+    "value": "26-12-10 AA 两榜无行；无第三方榜单读数，待下一轮核"
+   }
+  ],
+  "tags": [
+   "开源",
+   "SVG 矢量",
+   "图像转矢量"
+  ],
+  "benchmarks": [],
+  "availability": {
+   "weights": "open",
+   "repo": "baidu/Unlimited-SVG",
+   "license": "MIT",
+   "note": "HF 权重 11-25 上线，README 发布记录 12-01；本地部署需 x86-64 Linux + NVIDIA BF16 GPU"
+  },
+  "repo": "baidu/Unlimited-SVG",
+  "downloads": 33180,
+  "likes": 2929,
+  "license": "mit",
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/baidu/Unlimited-SVG"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/baidu/Unlimited-SVG"
+   },
+   {
+    "label": "项目页",
+    "url": "https://Unlimited-SVG.github.io"
+   }
+  ],
+  "fetched": "2026-12-10",
+  "checkedAt": "26-12-10",
+  "note": "视觉语言/矢量生成方向；AA 榜当期无行，无第三方读数。",
+  "baseline": false,
+  "kind": null,
+  "assessed": true
  }
 ]
