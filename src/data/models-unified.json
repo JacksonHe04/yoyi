@@ -25152,5 +25152,159 @@
   "baseline": false,
   "kind": null,
   "assessed": true
+ },
+ {
+  "id": "google-deepmind--nano-banana-3",
+  "name": "Nano Banana 3",
+  "org": "Google",
+  "teamId": "google-deepmind",
+  "category": "image-gen",
+  "released": "26-12-08",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "闭源",
+   "图像编辑",
+   "$0.034/张"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "Google 博客",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   }
+  ],
+  "fetched": "2026-12-11",
+  "checkedAt": "26-12-11",
+  "headline": "AA 文生图 1212（#4/121）、编辑 1189（#5/90），$33.6/千张",
+  "verdict": "Google 第三代 Nano Banana，主打对象级精准编辑：对象隔离、图层拆分、透明背景、多轮角色一致性，输出可上探 4K/8K 超分；生成图带 SynthID 水印与 C2PA 凭证。AA 两榜均处第一梯队。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA T2I #4/121（1212）；编辑 #5/90（1189），26-12-11 读数"
+   },
+   {
+    "label": "价格",
+    "value": "OpenRouter google/gemini-nano-banana-3：输入 $1.50/M、图像输出 $30/M；AA 刊例 $33.60/千张"
+   },
+   {
+    "label": "开放范围",
+    "value": "Gemini app、Google AI Studio / Gemini API 付费档、Flow、Adobe、Figma、Comfy 等；权重不开放"
+   }
+  ],
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "note": "API 名 gemini-nano-banana-3；131K 上下文（OpenRouter）。图层拆分、SVG 可编辑文本输出为 API / Flow 能力，各产品开放范围不同。",
+  "availability": {
+   "weights": "closed",
+   "api": "OpenRouter google/gemini-nano-banana-3",
+   "price": "$0.0336 / 张（image_output），context 131K"
+  },
+  "links": [
+   {
+    "label": "OpenRouter",
+    "url": "https://openrouter.ai/google/gemini-nano-banana-3"
+   },
+   {
+    "label": "Google 博客",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   }
+  ],
+  "baseline": false,
+  "kind": null,
+  "assessed": true,
+  "date": "26-12-08",
+  "benchmarks": [
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 文生图",
+    "rank": 4,
+    "total": 121,
+    "score": "1212",
+    "date": "26-12-11",
+    "note": "26-12-11 读数；5,035 票"
+   },
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 图像编辑",
+    "rank": 5,
+    "total": 90,
+    "score": "1189",
+    "date": "26-12-11",
+    "note": "26-12-11 读数；4,955 票"
+   }
+  ]
+ },
+ {
+  "id": "cactus-compute--mirage",
+  "name": "Mirage",
+  "org": "Cactus Compute",
+  "teamId": "cactus-compute",
+  "category": "vision",
+  "released": "26-11-05",
+  "downloads": 133492,
+  "likes": 782,
+  "license": "apache-2.0",
+  "repo": "Cactus-Compute/mirage",
+  "tags": [
+   "开源",
+   "端侧小模型",
+   "视觉理解"
+  ],
+  "variants": 1,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Cactus-Compute/mirage"
+   }
+  ],
+  "fetched": "2026-12-11",
+  "checkedAt": "26-12-11",
+  "headline": "51.3M 端侧视觉模型，22MB 2-bit 量化，本地完成描述/检测/OCR/分割（2026-11-05）",
+  "verdict": "面向手机、穿戴与机器人的单机 VLM，单趟完成场景描述、物体检测、文字读取、分割掩码与空间关系判断；卡片与官方博客均无第三方基准分，不能与主力 VLM 按分数横向比较。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "51.3M，2-bit Cactus Quants 后约 22MB"
+   },
+   {
+    "label": "延迟",
+    "value": "74ms（Galaxy S26 NPU）/ 107ms（CPU），厂商自测口径"
+   },
+   {
+    "label": "语言",
+    "value": "EN / DE / FR / ES / IT / NL / PL"
+   }
+  ],
+  "evidence": [
+   "③"
+  ],
+  "note": "无第三方 benchmark；延迟为厂商在 Samsung Galaxy S26 上的自测口径。Apache-2.0，权重与配置在 HF 仓库（mirage.cact / mirage.safetensors）。官方博客日期 2026-11-06，HF 卡片创建于 2026-11-05。",
+  "availability": {
+   "weights": "open",
+   "repo": "Cactus-Compute/mirage",
+   "license": "apache-2.0",
+   "downloads": 133492,
+   "note": "经 pip 包 cactus-compute 调用，首次运行下载引擎与权重，之后本地缓存复用。"
+  },
+  "links": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/Cactus-Compute/mirage"
+   },
+   {
+    "label": "官方博客",
+    "url": "https://cactuscompute.com/blog/mirage"
+   }
+  ],
+  "baseline": false,
+  "kind": null,
+  "assessed": true,
+  "date": "26-11-05",
+  "benchmarks": []
  }
 ]

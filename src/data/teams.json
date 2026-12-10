@@ -2460,4 +2460,29 @@
    }
   ]
  }
+,
+ {
+  "id": "cactus-compute",
+  "name": "Cactus Compute",
+  "nameEn": "Cactus Compute",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "端侧小模型",
+   "视觉理解",
+   "模型量化"
+  ],
+  "note": "小体积端侧模型与量化工具链团队（cactus / engine / Needle / Whistle / Mirage），模型可本地跑在手机、穿戴与机器人设备上。",
+  "links": [
+   {
+    "label": "官网博客",
+    "url": "https://cactuscompute.com/blog/mirage"
+   },
+   {
+    "label": "HuggingFace 组织",
+    "url": "https://huggingface.co/Cactus-Compute"
+   }
+  ],
+  "checkedAt": "26-12-11"
+ }
 ]

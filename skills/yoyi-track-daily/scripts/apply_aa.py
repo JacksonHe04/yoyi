@@ -85,6 +85,7 @@ IMAGE_ROWS = {
     ),
     "krea--krea-3": (None, "Krea 3 (Ultra)"),
     "krea--krea-2": ("Krea 2 Large", None),
+    "google-deepmind--nano-banana-3": ("Nano Banana 3", "Nano Banana 3"),
     "google-deepmind--nano-banana-2-1": ("Nano Banana 2.1", "Nano Banana 2.1"),
     "google-deepmind--nano-banana-2": (
         "Nano Banana 2 (Gemini 3.1 Flash Image)",
