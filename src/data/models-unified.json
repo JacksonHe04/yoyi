@@ -18246,6 +18246,13 @@
     "score": "82%",
     "date": "26-12-02",
     "note": "26-12-02 读数；AA 独立评测，当期 27 个模型实测"
+   },
+   {
+    "label": "MMMU-Pro（厂商自评，Mini 档）",
+    "metric": "MMMU-Pro",
+    "value": "74.9%",
+    "date": "26-11-17",
+    "note": "Mini 档厂商自测口径（Standard 10）；Small 档见 AA 独立评测行。"
    }
   ],
   "links": [
@@ -18269,7 +18276,8 @@
   "baseline": false,
   "kind": null,
   "availability": null,
-  "tags": []
+  "tags": [],
+  "note": "同族另有 Mini 档（本地小模型，HF 2026-11-17）；厂商自评 MMMU-Pro（Standard 10）74.9%，自测口径，未进 AA 榜。"
  },
  {
   "id": "minimax--minimax-m3-1-flash",
@@ -25288,5 +25296,222 @@
   "assessed": true,
   "date": "26-11-05",
   "benchmarks": []
+ },
+ {
+  "id": "inclusionai--ling-3-2-flash",
+  "name": "Ling-3.2-flash",
+  "org": "inclusionAI",
+  "teamId": "inclusionai",
+  "category": "vision",
+  "date": "26-11-06",
+  "released": "26-11-06",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "560B MoE 多模态 VLM，1M 上下文，文本/图像/视频输入；AA 通用指数 33（26-11-06）",
+  "verdict": "蚂蚁百灵原生多模态 MoE，图像/视频/文本输入走同一 VLM 骨干；卡片上的 OmniDocBench 92.1、DeepSWE 72.1% 等为厂商自评口径，AA 视觉榜当期无该行，不能与主力 VLM 按视觉分数横比。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "560B 总 / 25B 激活（512 专家，激活 8 + 共享 1）"
+   },
+   {
+    "label": "上下文",
+    "value": "1M tokens（YaRN）"
+   },
+   {
+    "label": "输入",
+    "value": "文本 / 图像 / 视频；输出文本"
+   },
+   {
+    "label": "厂商自评",
+    "value": "OmniDocBench 1.5 92.1；DeepSWE 72.1%；AA-Briefcase Elo 1534（厂商自测口径）"
+   },
+   {
+    "label": "许可",
+    "value": "MIT"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-intelligence-index",
+    "label": "AA Intelligence Index v5.0（通用，非视觉）",
+    "metric": "AA Intelligence Index",
+    "value": "33",
+    "date": "26-12-12",
+    "note": "第三方独立口径，通用指数，不参与视觉榜排名；非视觉专项。"
+   },
+   {
+    "label": "OmniDocBench 1.5（厂商自评）",
+    "metric": "OmniDocBench 1.5",
+    "value": "92.1",
+    "date": "26-11-06",
+    "note": "官方模型卡自评口径；AA 视觉榜当期无该模型行。"
+   }
+  ],
+  "note": "AA 视觉榜（MMMU-Pro）当期无该模型行；自评基准见官方模型卡。HF 仓创建于 2026-12-07，官方通稿 2026-11-06 公布。",
+  "availability": {
+   "weights": "open",
+   "repo": "inclusionAI/Ling-3.2-flash",
+   "license": "mit",
+   "downloads": 3114,
+   "note": "HF 权重开放；API 经蚂蚁百灵/开放平台。"
+  },
+  "tags": [
+   "开源",
+   "多模态理解",
+   "MoE",
+   "长上下文"
+  ],
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+   }
+  ],
+  "repo": "inclusionAI/Ling-3.2-flash",
+  "downloads": 3114,
+  "likes": 271,
+  "license": "mit",
+  "fetched": "2026-12-12",
+  "checkedAt": "26-12-12",
+  "baseline": false,
+  "kind": null,
+  "assessed": true
+ },
+ {
+  "id": "anthropic--claude-haiku-5-5",
+  "name": "Claude Haiku 5.5",
+  "org": "Anthropic",
+  "teamId": "anthropic",
+  "category": "vision",
+  "date": "26-10-07",
+  "released": "26-10-07",
+  "evidence": [
+   "③"
+  ],
+  "headline": "Anthropic 最轻量档 Claude，1M 上下文，文本+图像输入（26-10-07）",
+  "verdict": "定位高并发、低延迟的小档，可作 Opus/Sonnet 的子代理；官方未给 MMMU 之类视觉基准，AA/LMArena 视觉榜当期无该行，视觉能力无可核第三方读数。",
+  "specs": [
+   {
+    "label": "上下文",
+    "value": "1M tokens，最高 128K 输出"
+   },
+   {
+    "label": "输入",
+    "value": "文本 / 图像；输出文本"
+   },
+   {
+    "label": "价格",
+    "value": "$0.10 / $0.50 每百万 token（≤100K；超额 $0.50/$2.50）"
+   },
+   {
+    "label": "开放",
+    "value": "AWS / GCP / Azure 与 Claude 平台"
+   }
+  ],
+  "benchmarks": [],
+  "note": "无第三方视觉 benchmark；AA 视觉榜当期无该行。2026-10-07 发布。",
+  "availability": {
+   "weights": "closed",
+   "api": "Claude App / API / AWS / GCP / Azure",
+   "price": "$0.10 / $0.50 每百万 token（≤100K）",
+   "note": "全平台开放，闭源权重。"
+  },
+  "tags": [
+   "闭源",
+   "多模态理解",
+   "低延迟"
+  ],
+  "sources": [
+   {
+    "label": "Anthropic 官方页",
+    "url": "https://www.anthropic.com/claude-haiku-5-5"
+   },
+   {
+    "label": "Claude Platform 文档",
+    "url": "https://platform.claude.com/docs/models/haiku-5-5/overview"
+   }
+  ],
+  "fetched": "2026-12-12",
+  "checkedAt": "26-12-12",
+  "baseline": false,
+  "kind": null,
+  "assessed": true
+ },
+ {
+  "id": "lumine-research--lumine-2",
+  "name": "Lumine 2",
+  "org": "Lumine Research",
+  "teamId": "lumine-research",
+  "category": "vision",
+  "date": "26-12-01",
+  "released": "26-12-01",
+  "evidence": [
+   "③"
+  ],
+  "headline": "开源通用游戏智能体，Qwen3.5-9B 微调，720p 截图 5Hz 键鼠动作输出（26-12-01）",
+  "verdict": "看屏玩游戏的 VLA agent（NTU/NUS/Bristol/ETH/SMU/SJTU 合作），24 秒近期历史 + 多分钟情景记忆，单张 RTX 5090 实时运行；通关时长与表现为团队自测口径，AA 视觉榜当期无该行，不是图像/视频生成模型。",
+  "specs": [
+   {
+    "label": "骨干",
+    "value": "Qwen3.5-9B（Gated DeltaNet + full attention）"
+   },
+   {
+    "label": "输入",
+    "value": "720p 截图 5Hz + 系统提示 + 任务指令"
+   },
+   {
+    "label": "上下文",
+    "value": "128K（SASH 双时间尺度记忆）"
+   },
+   {
+    "label": "延迟",
+    "value": "136ms/step，峰值 14.1GB VRAM（RTX 5090 D v2，团队自测）"
+   },
+   {
+    "label": "许可",
+    "value": "Apache-2.0"
+   }
+  ],
+  "benchmarks": [],
+  "note": "游戏通用智能体（VLA），非生成模型；AA 视觉榜当期无该行。通关表现（Cyberpunk 2077 23.7h、Marvel's Spider-Man 2 约 23h、原神蒙德 14.3h）为团队自测口径。arXiv 2612.02332；HF 仓 2026-12-02。",
+  "availability": {
+   "weights": "open",
+   "repo": "LumineResearch/Lumine2",
+   "license": "apache-2.0",
+   "downloads": 9268,
+   "note": "权重、数据、训练配方与推理引擎在 GitHub/HF 开放。"
+  },
+  "tags": [
+   "开源",
+   "游戏智能体",
+   "VLA",
+   "多模态"
+  ],
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/LumineResearch/Lumine2"
+   },
+   {
+    "label": "GitHub 仓库",
+    "url": "https://github.com/LumineResearch/Lumine2"
+   },
+   {
+    "label": "arXiv 2612.02332",
+    "url": "https://arxiv.org/abs/2612.02332"
+   }
+  ],
+  "repo": "LumineResearch/Lumine2",
+  "downloads": 9268,
+  "likes": 831,
+  "license": "apache-2.0",
+  "fetched": "2026-12-12",
+  "checkedAt": "26-12-12",
+  "baseline": false,
+  "kind": null,
+  "assessed": true
  }
 ]

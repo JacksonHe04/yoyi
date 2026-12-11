@@ -2484,5 +2484,19 @@
    }
   ],
   "checkedAt": "26-12-11"
+ },
+ {
+  "id": "lumine-research",
+  "name": "Lumine Research",
+  "nameEn": "Lumine Research",
+  "kind": "高校",
+  "region": "国外",
+  "focus": ["游戏智能体", "具身/交互决策", "多模态"],
+  "note": "跨高校合作团队（NTU / NUS / University of Bristol / ETH Zurich / SMU / SJTU），首作者 Weihao Tan；Lumine 2 为开源通用游戏 VLA。",
+  "links": [
+   {"label": "HuggingFace 组织", "url": "https://huggingface.co/LumineResearch"},
+   {"label": "GitHub", "url": "https://github.com/LumineResearch/Lumine2"}
+  ],
+  "checkedAt": "26-12-12"
  }
 ]
