@@ -13,8 +13,8 @@ from datetime import date
 from pathlib import Path
 
 DRY = "--dry-run" in sys.argv
-TODAY = "26-12-11"
-LO, HI = date(2026, 11, 2), date(2026, 12, 10)
+TODAY = "26-12-12"
+LO, HI = date(2026, 11, 2), date(2026, 12, 11)
 P = Path(__file__).resolve().parents[3] / "src/data/models-unified.json"
 data = json.load(open(P, encoding="utf-8"))
 
