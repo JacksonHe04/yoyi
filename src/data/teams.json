@@ -202,9 +202,17 @@
   "nameEn": "ModelBest",
   "kind": "创业",
   "region": "国内",
-  "focus": ["端侧大模型", "多模态理解"],
+  "focus": [
+   "端侧大模型",
+   "多模态理解"
+  ],
   "note": "研发 MiniCPM 系列端侧模型，覆盖语言与多模态任务。",
-  "links": [{"label": "官网", "url": "https://modelbest.cn/"}]
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://modelbest.cn/"
+   }
+  ]
  },
  {
   "id": "infinigence",
@@ -212,9 +220,18 @@
   "nameEn": "Infinigence AI",
   "kind": "创业",
   "region": "国内",
-  "focus": ["AI 基础设施", "异构算力", "模型服务"],
+  "focus": [
+   "AI 基础设施",
+   "异构算力",
+   "模型服务"
+  ],
   "note": "提供面向模型训练、推理与智能体应用的算力基础设施。",
-  "links": [{"label": "官网", "url": "https://www.infinigence-ai.com/"}]
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.infinigence-ai.com/"
+   }
+  ]
  },
  {
   "id": "siliconflow",
@@ -222,9 +239,18 @@
   "nameEn": "SiliconFlow",
   "kind": "创业",
   "region": "国内",
-  "focus": ["AI 基础设施", "大模型推理", "异构算力"],
+  "focus": [
+   "AI 基础设施",
+   "大模型推理",
+   "异构算力"
+  ],
   "note": "研发推理引擎，为企业和开发者提供模型 API 与 AI 云服务。",
-  "links": [{"label": "官网", "url": "https://www.siliconflow.cn/"}]
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.siliconflow.cn/"
+   }
+  ]
  },
  {
   "id": "deepseek",
@@ -2459,8 +2485,7 @@
     "url": "https://huggingface.co/VCLab-PolyU/WorldGround3D-2B"
    }
   ]
- }
-,
+ },
  {
   "id": "cactus-compute",
   "name": "Cactus Compute",
@@ -2491,12 +2516,45 @@
   "nameEn": "Lumine Research",
   "kind": "高校",
   "region": "国外",
-  "focus": ["游戏智能体", "具身/交互决策", "多模态"],
+  "focus": [
+   "游戏智能体",
+   "具身/交互决策",
+   "多模态"
+  ],
   "note": "跨高校合作团队（NTU / NUS / University of Bristol / ETH Zurich / SMU / SJTU），首作者 Weihao Tan；Lumine 2 为开源通用游戏 VLA。",
   "links": [
-   {"label": "HuggingFace 组织", "url": "https://huggingface.co/LumineResearch"},
-   {"label": "GitHub", "url": "https://github.com/LumineResearch/Lumine2"}
+   {
+    "label": "HuggingFace 组织",
+    "url": "https://huggingface.co/LumineResearch"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/LumineResearch/Lumine2"
+   }
   ],
   "checkedAt": "26-12-12"
+ },
+ {
+  "id": "ibm-granite",
+  "name": "IBM Granite",
+  "nameEn": "IBM Granite",
+  "kind": "大厂",
+  "region": "国外",
+  "focus": [
+   "文档解析",
+   "多模态理解"
+  ],
+  "note": "IBM 开源 Granite 系列；Docling V2 为文档版面解析 VLM（arXiv 2611.37727）。",
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/ibm-granite"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/docling-project/docling"
+   }
+  ],
+  "checkedAt": "26-12-13"
  }
 ]
