@@ -25761,5 +25761,88 @@
   "assessed": true,
   "baseline": false,
   "kind": null
+ },
+ {
+  "id": "dreamtech--direct3d-v3",
+  "name": "Direct3D-V3",
+  "org": "DreamTech（Neural4D）",
+  "teamId": "dreamtech",
+  "category": "three-d",
+  "released": "26-11-19",
+  "date": "26-11-19",
+  "evidence": [
+   "③"
+  ],
+  "headline": "单图→三维网格，原生 SDF 体素域 latent-free DiT，最高 1536³",
+  "verdict": "学术开源线（SIGGRAPH Asia 2026 / ACM TOG）：直接在原始 SDF 体素网格上建模，去掉潜空间 VAE 瓶颈，级联 512/1024/1536 三档分辨率。不在 AA 任何榜单，没有第三方可复核名次；论文里的细节与盲测对比均为作者自测口径，强弱不能按对外 benchmark 引用。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "参考图 → 三维网格（mesh）；VecShape 先生成粗网格，再进 V3 级联细化"
+   },
+   {
+    "label": "方法",
+    "value": "原生体素域 latent-free 扩散 Transformer，DINOv3 作图像编码器"
+   },
+   {
+    "label": "分辨率",
+    "value": "512 / 1024 / 1536 三档体素级联"
+   },
+   {
+    "label": "获取",
+    "value": "推理代码 + 权重开源（MIT）；训练代码未放"
+   }
+  ],
+  "tags": [
+   "开源",
+   "3D 生成",
+   "体素扩散",
+   "待核"
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "wushuang98/Direct3D-V3",
+   "license": "MIT",
+   "downloads": 6573
+  },
+  "repo": "wushuang98/Direct3D-V3",
+  "license": "MIT",
+  "downloads": 6573,
+  "likes": 103,
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/wushuang98/Direct3D-V3"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/DreamTechAI/Direct3D-V3"
+   },
+   {
+    "label": "项目页",
+    "url": "https://dreamtechai.github.io/Direct3D-V3"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2611.26511"
+   }
+  ],
+  "links": [
+   {
+    "label": "项目页",
+    "url": "https://dreamtechai.github.io/Direct3D-V3"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/DreamTechAI/Direct3D-V3"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/wushuang98/Direct3D-V3"
+   }
+  ],
+  "note": "AA 榜当期无该行、不进位次排序；合作单位为南京大学 / DreamTech / 港大 / 牛津。初代 Direct3D（2024，NeurIPS）与 Direct3D-S2（2025-06）同系列，本轮未单独入档，记欠账待补。",
+  "fetched": "2026-12-15",
+  "assessed": true
  }
 ]

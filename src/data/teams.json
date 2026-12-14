@@ -2556,5 +2556,27 @@
    }
   ],
   "checkedAt": "26-12-13"
+ },
+ {
+  "id": "dreamtech",
+  "name": "DreamTech（Neural4D）",
+  "nameEn": "DreamTech / Neural4D",
+  "kind": "创业",
+  "region": "国内",
+  "focus": [
+   "3D 生成"
+  ],
+  "note": "3D 生成创业公司，产品 Neural4D；Direct3D 系列走原生 3D-DiT / 体素域扩散路线，联合南京大学、港大、牛津发布。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.neural4d.com/"
+   },
+   {
+    "label": "项目页",
+    "url": "https://dreamtechai.github.io/Direct3D-V3"
+   }
+  ],
+  "checkedAt": "26-12-15"
  }
 ]
