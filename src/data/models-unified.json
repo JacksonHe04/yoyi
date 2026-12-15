@@ -25872,5 +25872,98 @@
   "note": "AA 榜当期无该行、不进位次排序；合作单位为南京大学 / DreamTech / 港大 / 牛津。初代 Direct3D（2024，NeurIPS）与 Direct3D-S2（2025-06）同系列，本轮未单独入档，记欠账待补。",
   "fetched": "2026-12-15",
   "assessed": true
+ },
+ {
+  "id": "videorebirth--bach-1-0-pro",
+  "name": "Bach 1.0 Pro",
+  "org": "Video Rebirth",
+  "teamId": "videorebirth",
+  "category": "video-gen",
+  "released": "26-10-01",
+  "date": "26-10-01",
+  "tags": [
+   "多镜头 Montage",
+   "角色一致性",
+   "闭源 API",
+   "AA 图生第 5"
+  ],
+  "sources": [
+   {
+    "label": "Video Rebirth 官方 About",
+    "url": "https://www.videorebirth.com/about"
+   },
+   {
+    "label": "PR Newswire 发布通稿（26-05-07 Preview）",
+    "url": "https://www.prnewswire.com/news-releases/video-rebirth-launches-bach--an-ai-video-engine-turns-ideas-into-30-second-multi-shot-films-302765372.html"
+   }
+  ],
+  "links": [
+   {
+    "label": "Video Rebirth 官方 About",
+    "url": "https://www.videorebirth.com/about"
+   },
+   {
+    "label": "产品站 Bach.art",
+    "url": "https://www.bach.art"
+   },
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   }
+  ],
+  "fetched": "2026-12-16",
+  "headline": "Video Rebirth 闭源多镜头视频引擎，AA 图生第 5（1151）、视频编辑第 3（1210）",
+  "verdict": "AA 当期图生视频第 5（1151）、视频编辑第 3（1210），文生视频榜当期无该行；与同厂 Hyperflow H3（开源加速 adapter）是两条产品线，Bach 为闭源产品、经产品站与 API 提供。官方口径的原生 1080p 30fps、最长 30 秒多镜头、跨镜头角色一致性均为厂商自评，未在第三方榜逐项复现。",
+  "specs": [
+   {
+    "label": "方法",
+    "value": "PNA（Physics-Native Attention）+ Dual DiT（DDiT），厂商自评"
+   },
+   {
+    "label": "输出",
+    "value": "原生 1080p / 30fps，厂商自评；最长 30s 多镜头 Montage"
+   },
+   {
+    "label": "开放",
+    "value": "闭源，产品站 bach.art 与 API，未开放权重"
+   },
+   {
+    "label": "价格",
+    "value": "AA 列价：图生 $7.20/min、编辑 $14.40/min"
+   }
+  ],
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "note": "Pro 公布日只核到月（官方 About 里程碑 Oct 2026），按月精度记 26-10-01；前代 BACH 1.0 Preview 于 26-05-07 发布。AA 榜当期文生视频无该行，不进文生位次排序。",
+  "benchmarks": [
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 视频编辑",
+    "rank": 3,
+    "total": 15,
+    "score": "1210",
+    "date": "26-12-16",
+    "note": "26-12-16 读数；7,193 票；主榜 15 个模型"
+   },
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 图生视频",
+    "rank": 5,
+    "total": 45,
+    "score": "1151",
+    "date": "26-12-16",
+    "note": "26-12-16 读数；6,105 票；主榜 45 个模型"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "bach.art 产品站 / Video Rebirth API",
+   "price": "图生 $7.20/min、编辑 $14.40/min（AA 列价）",
+   "note": "闭源，未开放权重；无公开仓库"
+  },
+  "baseline": false,
+  "assessed": true
  }
 ]

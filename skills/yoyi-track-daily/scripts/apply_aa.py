@@ -50,6 +50,8 @@ VIDEO_ROWS = {
     ("i2v", "LTX-2.3 Pro"): "lightricks--ltx-2-3",
     ("i2v", "Vidu Q4 Preview"): "shengshu--vidu-q4",
     ("edit", "MiniMax H3 (768p)"): "minimax--h3",
+    ("i2v", "Bach 1.0 Pro"): "videorebirth--bach-1-0-pro",
+    ("edit", "Bach 1.0 Pro"): "videorebirth--bach-1-0-pro",
 }
 VIDEO_NOTES = {
     # 只放与读数无关的口径说明；带数字的变体读数由 VARIANT_ROWS 每轮生成
