@@ -8624,8 +8624,8 @@
   "category": "video-gen",
   "released": "26-09",
   "tags": [
-   "AA 文生第 22（1171）",
-   "AA 图生第 25（1152）",
+   "AA 文生第 4（1171）",
+   "AA 图生第 6（1149）",
    "无 API"
   ],
   "sources": [
@@ -8639,23 +8639,23 @@
   "license": null,
   "repo": null,
   "variants": 1,
-  "fetched": "2026-12-16",
-  "headline": "AA 文生第 22（1095）、图生第 25（1063），但无公开 API",
-  "verdict": "榜位在第一梯队，却没有可获取的入口——这类模型只能当参照，不能当选项。它的价值在于说明「榜首」不必然等于「能用到」。",
+  "fetched": "2026-12-17",
+  "headline": "AA 文生第 4（1171）、图生第 6（1149），但无公开 API",
+  "verdict": "榜位靠前，却没有可获取的入口——这类模型只能当参照，不能当选项。公开报道称其基于 MiniMax H3 定制后训练（影视制作场景专项优化）；AA 视频编辑榜当期无该行。它的价值在于说明「高榜位」不必然等于「能用到」。",
   "specs": [
    {
     "label": "能力指标",
-    "value": "AA 文生视频 Elo 1095（第 22/43）、图生视频 1152（第 2/40），26-12-05 读数"
+    "value": "AA 文生视频 #4/43（1171）、图生视频 #6/45（1149），26-12-17 读数"
    },
    {
     "label": "获取",
-    "value": "无公开 API、无开放权重"
+    "value": "无公开 API、无开放权重（AA 列 No API available）"
    }
   ],
   "evidence": [
    "①"
   ],
-  "note": "引用榜位时须注明「不可获取」，否则读者会以为可以直接调。",
+  "note": "Utopai Studios（加州山景城 AI 影视公司）；Utopai X 基于 MiniMax H3 定制后训练。引用榜位时须注明「不可获取」，否则读者会以为可以直接调。",
   "availability": null,
   "links": [
    {
@@ -8670,30 +8670,21 @@
   "benchmarks": [
    {
     "evalId": "aa-video-arena",
-    "label": "AA 视频编辑",
-    "rank": 5,
-    "total": 15,
-    "score": "1169",
-    "date": "26-12-16",
-    "note": "26-12-16 读数；3,642 票；主榜 15 个模型"
+    "label": "AA 文生视频",
+    "rank": 4,
+    "total": 43,
+    "score": "1171",
+    "date": "26-12-17",
+    "note": "26-12-17 读数；10,173 票；主榜 43 个模型；No API available"
    },
    {
     "evalId": "aa-video-arena",
     "label": "AA 图生视频",
-    "rank": 25,
+    "rank": 6,
     "total": 45,
-    "score": "1063",
-    "date": "26-12-16",
-    "note": "26-12-16 读数；3,410 票；主榜 45 个模型"
-   },
-   {
-    "evalId": "aa-video-arena",
-    "label": "AA 文生视频",
-    "rank": 22,
-    "total": 43,
-    "score": "1095",
-    "date": "26-12-16",
-    "note": "26-12-16 读数；3,680 票；主榜 43 个模型"
+    "score": "1149",
+    "date": "26-12-17",
+    "note": "26-12-17 读数；9,205 票；主榜 45 个模型；No API available"
    }
   ]
  },
