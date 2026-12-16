@@ -52,6 +52,13 @@ VIDEO_ROWS = {
     ("edit", "MiniMax H3 (768p)"): "minimax--h3",
     ("i2v", "Bach 1.0 Pro"): "videorebirth--bach-1-0-pro",
     ("edit", "Bach 1.0 Pro"): "videorebirth--bach-1-0-pro",
+    ("t2v", "PixVerse V7"): "aishi--pixverse-v7",
+    ("i2v", "PixVerse V7"): "aishi--pixverse-v7",
+    ("t2v", "FLUX 3.1 (Quality)"): "bfl--flux-3-1-video",
+    ("i2v", "FLUX 3.1 (Quality)"): "bfl--flux-3-1-video",
+    ("edit", "FLUX 3.1 (Quality)"): "bfl--flux-3-1-video",
+    ("t2v", "Utopai X"): "utopai--x",
+    ("i2v", "Utopai X"): "utopai--x",
 }
 VIDEO_NOTES = {
     # 只放与读数无关的口径说明；带数字的变体读数由 VARIANT_ROWS 每轮生成

@@ -25975,5 +25975,309 @@
   },
   "baseline": false,
   "assessed": true
+ },
+ {
+  "id": "aishi--pixverse-v7",
+  "name": "PixVerse V7",
+  "org": "爱诗科技 AIXE",
+  "teamId": "aishi",
+  "category": "video-gen",
+  "released": "26-12-15",
+  "date": "26-12-15",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "AA 文生第 1（1209）、图生并列第 1（1186）；60 秒长镜头 Beta",
+  "verdict": "AA 当期文生视频第 1（1209）、图生视频第 2（1186，与 HappyWan 同分并列第 1）。官方口径的最长 60 秒连续音视频（Beta）、40 镜头、2K、0.1 秒级时间戳编排、多参考编辑均为厂商发布口径，未在第三方逐项复现。闭源，经 PixVerse 网页版 / App / API 平台与部分第三方创作平台提供。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA T2V #1/43（1209）、I2V #2/45（1186），26-12-17 读数"
+   },
+   {
+    "label": "输出",
+    "value": "最长 60s 连续音视频（Beta）、最多 40 镜头、最高 2K；0.1s 粒度时间戳指令（厂商口径）"
+   },
+   {
+    "label": "参考",
+    "value": "文本 / 图片 / 音频 / 视频混合参考；一份简报最多 50 图、5 视频、5 音频（厂商口径）"
+   },
+   {
+    "label": "架构",
+    "value": "OmniCore 统一生成主干；自研稀疏注意力 + 混合专家（厂商口径）"
+   },
+   {
+    "label": "价格",
+    "value": "AA 列价 $8.45/min"
+   }
+  ],
+  "tags": [
+   "闭源 API",
+   "视频生成",
+   "长镜头 Beta",
+   "AA 文生第 1"
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 文生视频",
+    "rank": 1,
+    "total": 43,
+    "score": "1209",
+    "date": "26-12-17",
+    "note": "26-12-17 读数；5,755 票；主榜 43 个模型"
+   },
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 图生视频",
+    "rank": 2,
+    "total": 45,
+    "score": "1186",
+    "date": "26-12-17",
+    "note": "26-12-17 读数；6,137 票；与 HappyWan 1186 同分并列第 1；主榜 45 个模型"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "PixVerse 网页版 / 移动 App / API 平台 / 部分第三方创作平台",
+   "price": "AA 列价 $8.45/min",
+   "note": "闭源，未开放权重；26-12-15 已上线（非 waitlist）"
+  },
+  "sources": [
+   {
+    "label": "PixVerse 官方博客",
+    "url": "https://pixverse.ai/zh/blog/pixverse-unveils-v7"
+   },
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   }
+  ],
+  "links": [
+   {
+    "label": "PixVerse 官方博客",
+    "url": "https://pixverse.ai/zh/blog/pixverse-unveils-v7"
+   },
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   }
+  ],
+  "note": "前代 V6 / R2 已分条登记；V7 为新一代旗舰。AA 视频编辑榜当期无该行。官方自评「480p 15 秒中位约 70 秒、30 秒约 100 秒，成本较部分旗舰低约 75%」为内部测试条件下的厂商口径。",
+  "fetched": "2026-12-17",
+  "baseline": false,
+  "assessed": true
+ },
+ {
+  "id": "bfl--flux-3-1-video",
+  "name": "FLUX 3.1 Video",
+  "org": "Black Forest Labs",
+  "teamId": "bfl",
+  "category": "video-gen",
+  "released": "26-12-09",
+  "date": "26-12-09",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "FLUX 3.1 多参考视频模型：AA 编辑第 5（1169）、文生 #22（1095）、图生 #25（1063）",
+  "verdict": "BFL 新一代多参考视频模型，统一覆盖文生视频、首帧动画、多参考合成与视频编辑，带同步音频。AA 当期三榜均在中后段；榜单行为 Quality 档，Fast 档当期榜面无行。官方口径的 5–20 秒、720p→4K、8 种比例为发布口径，未在第三方逐项复现。闭源，经 BFL API / OpenRouter 及第三方托管提供。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA T2V #22/43（1095）、I2V #25/45（1063）、视频编辑 #5/15（1169），26-12-17 读数"
+   },
+   {
+    "label": "参考",
+    "value": "Omni Reference：1–8 个图 / 视频片段 / 音频轨道混合参考，角色与产品一致性（厂商口径）"
+   },
+   {
+    "label": "输出",
+    "value": "24fps，hd→uhd，8 种比例；Quality / Fast 两档（厂商口径）"
+   },
+   {
+    "label": "价格",
+    "value": "AA 列价 文生/图生 $13.20/min、编辑 $13.80/min"
+   }
+  ],
+  "tags": [
+   "闭源 API",
+   "视频生成",
+   "多参考",
+   "AA 编辑第 5"
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 文生视频",
+    "rank": 22,
+    "total": 43,
+    "score": "1095",
+    "date": "26-12-17",
+    "note": "26-12-17 读数；3,680 票；主榜 43 个模型；Quality 档"
+   },
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 图生视频",
+    "rank": 25,
+    "total": 45,
+    "score": "1063",
+    "date": "26-12-17",
+    "note": "26-12-17 读数；3,410 票；主榜 45 个模型；Quality 档"
+   },
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 视频编辑",
+    "rank": 5,
+    "total": 15,
+    "score": "1169",
+    "date": "26-12-17",
+    "note": "26-12-17 读数；3,642 票；主榜 15 个模型；Quality 档"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "BFL API / OpenRouter / 第三方托管",
+   "price": "AA 列价 $13.20/min（文生/图生）、$13.80/min（编辑）",
+   "note": "闭源，未开放权重；Quality / Fast 两档，Fast 当期榜面无行"
+  },
+  "sources": [
+   {
+    "label": "BFL Release Notes",
+    "url": "https://docs.bfl.ml/release-notes"
+   },
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   }
+  ],
+  "links": [
+   {
+    "label": "BFL Release Notes",
+    "url": "https://docs.bfl.ml/release-notes"
+   },
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   }
+  ],
+  "note": "与图像线 FLUX 3.1 Image 为同代不同模态；Fast 档见官方 mode=fast，AA 当期未单列行。",
+  "fetched": "2026-12-17",
+  "baseline": false,
+  "assessed": true
+ },
+ {
+  "id": "sandflow--dust-9b",
+  "name": "Dust 9B",
+  "org": "Sandflow",
+  "teamId": "sandflow",
+  "category": "three-d",
+  "released": "26-12-01",
+  "date": "26-12-01",
+  "evidence": [
+   "②"
+  ],
+  "headline": "图像/文本 → 可编辑 3D 程序（Sand3D 代码）；2B/4B/9B 开放权重，cc-by-nc-4.0",
+  "verdict": "3D-as-code 小模型：不直接输出 mesh，而是写出 Sand3D Python 程序（命名部件、真实尺寸），运行程序得到资产、改一个参数即出变体。覆盖硬表面物体、有机资产（植物 / 岩石 / 地形）与 CAD 零件，不生成人物与动物。所列 3DCodeBench / CADBench / Sand3D-Bench 分数为 Sandflow 自建 harness 自评（F-Score@2%，greedy 单跑），无第三方生成 / 视觉榜位次；AA 各榜当期无该行，不进位次排序。后训练自 Qwen3.5-9B。",
+  "specs": [
+   {
+    "label": "能力指标（厂商自评）",
+    "value": "3DCodeBench 0.475、CADBench 0.712、Sand3D-Bench 0.666（F-Score@2%，greedy 单跑，Sandflow 自跑 harness）"
+   },
+   {
+    "label": "输入 → 输出",
+    "value": "图像 / 文本 / 计划 → Sand3D Python 程序（命名部件、真实尺寸），运行得资产"
+   },
+   {
+    "label": "基座",
+    "value": "Qwen3.5-9B 后训练；2B / 4B / 9B 三档，主行 9B"
+   },
+   {
+    "label": "许可",
+    "value": "cc-by-nc-4.0（非商用）；Sand3D 库 Apache-2.0"
+   }
+  ],
+  "tags": [
+   "开源",
+   "3D 生成",
+   "3D-as-Code",
+   "CAD"
+  ],
+  "benchmarks": [
+   {
+    "label": "3DCodeBench（厂商自评）",
+    "metric": "F-Score@2%",
+    "value": "0.475",
+    "date": "26-12-13",
+    "note": "9B；F-Score@2%，greedy 单跑，Sandflow 自跑 harness；4B 0.467、2B 0.452"
+   },
+   {
+    "label": "CADBench（厂商自评）",
+    "metric": "F-Score@2%",
+    "value": "0.712",
+    "date": "26-12-13",
+    "note": "9B；4B 0.694、2B 0.686"
+   },
+   {
+    "label": "Sand3D-Bench（厂商自评）",
+    "metric": "F-Score@2%",
+    "value": "0.666",
+    "date": "26-12-13",
+    "note": "9B；4B 0.663、2B 0.627"
+   }
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "Sandflow/dust-research-v1-9b",
+   "license": "cc-by-nc-4.0",
+   "downloads": 584,
+   "likes": 185,
+   "note": "非商用许可；后训练自 Qwen3.5-9B；2B/4B/9B 同族。HF 2B 12-01、4B/9B 12-04 上线；arXiv 论文 26-12-13。"
+  },
+  "repo": "Sandflow/dust-research-v1-9b",
+  "downloads": 584,
+  "likes": 185,
+  "license": "cc-by-nc-4.0",
+  "sources": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.20963"
+   },
+   {
+    "label": "HuggingFace Collection",
+    "url": "https://huggingface.co/collections/Sandflow/dust-6b1bbe646519381be3a9e4d9"
+   },
+   {
+    "label": "GitHub Sand3D",
+    "url": "https://github.com/Sandflow-ai/sand3d"
+   },
+   {
+    "label": "项目页",
+    "url": "https://sandflow.ai/dust/"
+   }
+  ],
+  "links": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.20963"
+   },
+   {
+    "label": "HuggingFace Collection",
+    "url": "https://huggingface.co/collections/Sandflow/dust-6b1bbe646519381be3a9e4d9"
+   },
+   {
+    "label": "GitHub Sand3D",
+    "url": "https://github.com/Sandflow-ai/sand3d"
+   },
+   {
+    "label": "项目页",
+    "url": "https://sandflow.ai/dust/"
+   }
+  ],
+  "note": "对标基线含 Qwen3.8-27B、Qwen4-35B-A3B、GLM-5.3-Flash、Kimi K3.1 Pro、GPT / Claude / Gemini 系列（Sandflow 自跑对比）。",
+  "fetched": "2026-12-17",
+  "baseline": false,
+  "assessed": true
  }
 ]

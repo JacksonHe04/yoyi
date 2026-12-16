@@ -2578,5 +2578,27 @@
    }
   ],
   "checkedAt": "26-12-15"
+ },
+ {
+  "id": "sandflow",
+  "name": "Sandflow",
+  "nameEn": "Sandflow",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "3D 生成",
+   "3D-as-Code"
+  ],
+  "note": "法国团队（GitHub org 2026-09 创建）；Dust 系列开放权重 3D-as-code 模型，后训练自 Qwen3.5-9B，cc-by-nc-4.0 非商用。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://sandflow.ai/"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/collections/Sandflow/dust-6b1bbe646519381be3a9e4d9"
+   }
+  ]
  }
 ]
