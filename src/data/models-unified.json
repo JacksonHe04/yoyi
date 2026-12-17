@@ -26270,5 +26270,160 @@
   "fetched": "2026-12-17",
   "baseline": false,
   "assessed": true
+ },
+ {
+  "id": "meta--muse-video-2",
+  "name": "Muse Video 2",
+  "org": "Meta",
+  "teamId": "meta",
+  "category": "video-gen",
+  "date": "26-12-16",
+  "released": "26-12-16",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "AA 文生第 1（1260）、编辑第 1（1255）、图生第 3（1185）；30 秒音画同步",
+  "verdict": "AA 当期文生视频与视频编辑双榜第 1、图生视频第 3。官方口径的最长 30 秒音画同步、多场景拼接、参考续写为厂商发布口径，未在第三方逐项复现。闭源，经 Meta 应用与 Meta Model API 提供。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA T2V #1/44（1260）、I2V #3/46（1185）、视频编辑 #1/16（1255），26-12-18 读数"
+   },
+   {
+    "label": "输出",
+    "value": "单段最长 30 秒、音画同步；单指令可拆多场景拼接成长片（厂商口径）"
+   },
+   {
+    "label": "参考",
+    "value": "图片 / 视频参考保持角色与风格；可续写并延续动作、光影与音频（厂商口径）"
+   },
+   {
+    "label": "开放",
+    "value": "Muse app、Meta AI、Instagram、Edits、WhatsApp、Meta Model API"
+   },
+   {
+    "label": "价格",
+    "value": "AA 列价 $4.80/min（文生/图生）、$9.60/min（编辑）"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 视频编辑",
+    "rank": 1,
+    "total": 16,
+    "score": "1255",
+    "date": "26-12-18",
+    "note": "26-12-18 读数；6,429 票；主榜 16 个模型；720p 档"
+   },
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 图生视频",
+    "rank": 3,
+    "total": 46,
+    "score": "1185",
+    "date": "26-12-18",
+    "note": "26-12-18 读数；6,324 票；主榜 46 个模型；720p 档"
+   },
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 文生视频",
+    "rank": 1,
+    "total": 44,
+    "score": "1260",
+    "date": "26-12-18",
+    "note": "26-12-18 读数；6,090 票；主榜 44 个模型；720p 档"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "Muse app / Meta AI / Instagram / Edits / WhatsApp / Meta Model API",
+   "note": "闭源，未开放权重；26-12-16 起在 Meta 各应用逐步推送",
+   "price": "AA 列价 $4.80/min（文生/图生）、$9.60/min（编辑）"
+  },
+  "links": [
+   {
+    "label": "Meta 官方新闻稿",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+   },
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Meta 官方新闻稿",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+   },
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   }
+  ],
+  "tags": [
+   "闭源 API",
+   "视频生成",
+   "音画同步",
+   "AA 文生第 1",
+   "AA 编辑第 1"
+  ],
+  "note": "榜面行名 Muse Video 2 (720p)，本条取 720p 档；前代 Muse 视频线未单列条目。",
+  "fetched": "2026-12-18",
+  "assessed": true,
+  "baseline": false,
+  "kind": null
+ },
+ {
+  "id": "meta--muse-image-2",
+  "name": "Muse Image 2",
+  "org": "Meta",
+  "teamId": "meta",
+  "category": "image-gen",
+  "date": "26-12-16",
+  "released": "26-12-16",
+  "evidence": [
+   "②"
+  ],
+  "headline": "Meta 新一代图像生成模型；AA 图像两榜当期尚无行",
+  "verdict": "Meta 与 Muse Video 2 同批发布的新一代图像模型，官方称人像、产品、海报、场景、插画写实度提升。AA 图像两榜当期尚未收录，暂无第三方读数，不参与位次排序。闭源，经 Meta 应用与 Meta Model API 提供。",
+  "specs": [
+   {
+    "label": "能力指标",
+    "value": "AA 文生图 / 图像编辑榜当期无该行，不进位次排序"
+   },
+   {
+    "label": "输出",
+    "value": "人像、产品、海报、场景、插画，官方称写实度提升（厂商口径）"
+   }
+  ],
+  "benchmarks": [],
+  "availability": {
+   "weights": "closed",
+   "api": "Muse / Meta AI / WhatsApp / Meta Model API",
+   "note": "闭源，未开放权重；26-12-16 起在 Meta 各应用逐步推送"
+  },
+  "links": [
+   {
+    "label": "Meta 官方新闻稿",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Meta 官方新闻稿",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+   }
+  ],
+  "tags": [
+   "闭源 API",
+   "图像生成"
+  ],
+  "note": "前代 Muse Image 为独立条目（meta--muse-image）；AA 图像榜待后续期次收录后再补读数。",
+  "fetched": "2026-12-18",
+  "assessed": true,
+  "baseline": false,
+  "kind": null
  }
 ]

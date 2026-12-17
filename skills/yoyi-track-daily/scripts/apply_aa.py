@@ -59,6 +59,9 @@ VIDEO_ROWS = {
     ("edit", "FLUX 3.1 (Quality)"): "bfl--flux-3-1-video",
     ("t2v", "Utopai X"): "utopai--x",
     ("i2v", "Utopai X"): "utopai--x",
+    ("t2v", "Muse Video 2 (720p)"): "meta--muse-video-2",
+    ("i2v", "Muse Video 2 (720p)"): "meta--muse-video-2",
+    ("edit", "Muse Video 2 (720p)"): "meta--muse-video-2",
 }
 VIDEO_NOTES = {
     # 只放与读数无关的口径说明；带数字的变体读数由 VARIANT_ROWS 每轮生成
