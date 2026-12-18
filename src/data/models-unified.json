@@ -26173,5 +26173,204 @@
   "assessed": true,
   "baseline": false,
   "kind": null
+ },
+ {
+  "id": "mistral--mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "org": "Mistral",
+  "teamId": "mistral",
+  "category": "vision",
+  "date": "26-12-17",
+  "released": "26-12-17",
+  "evidence": [
+   "①②"
+  ],
+  "headline": "MMMU-Pro #22/27 82%；开放权重 MoE 422.1B/24.1B，与 NVIDIA 联合预训练",
+  "verdict": "Mistral 5 代 Flash 档（代号 NemoChonk），2026-12-17 以 preview 开放权重发布，与 NVIDIA 经 Nemotron coalition 联合预训练、Mistral 完成后训练。AA 独立评测 MMMU-Pro 27 行里排第 22（82%，max 档）；AA Intelligence Index 40.4（max）是通用智力口径，不参与视觉榜排名。官方称「pound-for-pound 最强开放模型之一」为厂商自评，不写成第三方结论。同族 Mistral 5 Nano（95.2B/6.7B）为小档变体，本期 MMMU 榜面无行。",
+  "specs": [
+   {
+    "label": "输入",
+    "value": "文本 / 图像；输出文本"
+   },
+   {
+    "label": "上下文",
+    "value": "1M tokens"
+   },
+   {
+    "label": "参数",
+    "value": "MoE 422.1B 总 / 24.1B 激活（513 专家，每 token 选 10）；视觉编码器 1.6B"
+   },
+   {
+    "label": "推理档位",
+    "value": "low / high / max 三档"
+   },
+   {
+    "label": "通用",
+    "value": "AA Intelligence Index 40.4（max）；通用指数，非视觉"
+   },
+   {
+    "label": "价格",
+    "value": "$0.21 / $0.60 每百万 token（输入 / 输出，preview 定价；第三方聚合口径，待官方页复核）"
+   },
+   {
+    "label": "开放",
+    "value": "开放权重预览；MXFP4 检查点 258.3 GB；参考实现为 Mistral vLLM fork"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-mmmu-pro",
+    "label": "MMMU-Pro（AA 独立评测）",
+    "rank": 22,
+    "total": 27,
+    "score": "82%",
+    "date": "26-12-19",
+    "note": "26-12-19 读数；max 档；AA 独立评测，当期 27 个模型实测"
+   },
+   {
+    "label": "AA Intelligence Index（通用，非视觉）",
+    "metric": "AA Intelligence Index",
+    "value": "40.4（max）",
+    "date": "26-12-17",
+    "note": "通用智力指数，不参与视觉榜排名；厂商与 AA 口径"
+   }
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "license": "other",
+   "note": "Mistral 5 Ecosystem Open-Weight License（modified MIT）；经营 MaaS 或年收入 >$1B 的机构需与 Mistral 另签协议；preview 权重 ungated 下载。"
+  },
+  "repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "license": "other",
+  "tags": [
+   "Mistral 5 家族",
+   "开放权重",
+   "MoE",
+   "多模态",
+   "1M 上下文"
+  ],
+  "sources": [
+   {
+    "label": "Hugging Face 模型卡",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+   },
+   {
+    "label": "GitHub 预览仓",
+    "url": "https://github.com/mistral/Mistral5-NemoChonk-Preview"
+   },
+   {
+    "label": "Mistral 官网",
+    "url": "https://mistral.ai"
+   }
+  ],
+  "links": [
+   {
+    "label": "Hugging Face 模型卡",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+   },
+   {
+    "label": "GitHub 预览仓",
+    "url": "https://github.com/mistral/Mistral5-NemoChonk-Preview"
+   }
+  ],
+  "note": "同族 Mistral 5 Nano（NemoChonk-Nano-95B-A7B-Preview，95.2B/6.7B）同期 preview，无 MMMU-Pro 行；AA Index 35.6（通用）。",
+  "fetched": "2026-12-19",
+  "assessed": true
+ },
+ {
+  "id": "google-deepmind--gemini-helium",
+  "name": "Gemini Helium",
+  "org": "google",
+  "teamId": "google-deepmind",
+  "category": "vision",
+  "date": "26-12-18",
+  "released": "26-12-18",
+  "evidence": [
+   "②"
+  ],
+  "headline": "接替 Gemini Hydrogen；AA 指数 55（xhigh），$1.50/$7.50；本期无第三方视觉榜行",
+  "verdict": "Google 2026-12-18 发布的中端档，接替一个多月前的 Gemini 4 Hydrogen，面向高并发工作流、并行子代理与日常代码 / 任务；多模态，吃文本、图像、视频与 PDF，输出文本。AA Intelligence Index v5.1 55（xhigh）是通用智力口径，不参与视觉榜排名；GraphWalks 86.8%、AutomationBench v1.5 52.0% 等均为 Google 官方自报，无第三方视觉榜位次，视觉能力只能按「能看图 / 视频」记，不能按分数排。",
+  "specs": [
+   {
+    "label": "输入",
+    "value": "文本 / 图像 / 视频 / PDF；输出文本"
+   },
+   {
+    "label": "上下文",
+    "value": "1M tokens"
+   },
+   {
+    "label": "通用",
+    "value": "AA Intelligence Index v5.1 55（xhigh）；通用指数，非视觉"
+   },
+   {
+    "label": "厂商自评",
+    "value": "GraphWalks 长上下文 86.8%（vs Hydrogen 58.5%）；AutomationBench v1.5 52.0%；HLE-Diamond 64.7%（xhigh）；SWE-sweep 9.1%"
+   },
+   {
+    "label": "价格",
+    "value": "$1.50 / $7.50 每百万 token（输入 / 输出）"
+   },
+   {
+    "label": "开放",
+    "value": "Gemini API / AI Studio / Gemini App / Google Antigravity / 企业版；Pro、Ultra 可手选"
+   }
+  ],
+  "benchmarks": [
+   {
+    "label": "AA Intelligence Index（通用，非视觉）",
+    "metric": "AA Intelligence Index",
+    "value": "55（xhigh）",
+    "date": "26-12-18",
+    "note": "通用智力指数 v5.1，不参与视觉榜排名；官方博客引用"
+   },
+   {
+    "label": "GraphWalks（厂商自评）",
+    "metric": "GraphWalks",
+    "value": "86.8%（256k–1M 长上下文）",
+    "date": "26-12-18",
+    "note": "官方博客；长上下文图墙理解，非独立复核"
+   },
+   {
+    "label": "AutomationBench v1.5（厂商引用）",
+    "metric": "AutomationBench v1.5",
+    "value": "52.0%",
+    "date": "26-12-18",
+    "note": "Zapier 榜单，官方博客引用；agentic 工作流，非视觉专项"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "Gemini API / AI Studio / Gemini App / Google Antigravity / 企业版",
+   "price": "$1.50 / $7.50 每百万 token",
+   "note": "2026-12-18 发布；接替 Gemini 4 Hydrogen；API 未单列 EU 端点。"
+  },
+  "tags": [
+   "Gemini 家族",
+   "中端档",
+   "1M 上下文",
+   "多模态",
+   "闭源 API"
+  ],
+  "sources": [
+   {
+    "label": "DeepMind 模型页",
+    "url": "https://deepmind.google/models/gemini/"
+   },
+   {
+    "label": "Google 官方博客（Helium）",
+    "url": "https://blog.google/intl/nl-nl/product/google-zoeken/gemini-helium/"
+   }
+  ],
+  "links": [
+   {
+    "label": "DeepMind 模型页",
+    "url": "https://deepmind.google/models/gemini/"
+   }
+  ],
+  "note": "接替 Gemini 4 Hydrogen；视觉 / 视频指标为 Google 官方自报，MMMU-Pro 与 LMArena 视觉榜本期均无该行。",
+  "fetched": "2026-12-19",
+  "assessed": true
  }
 ]
