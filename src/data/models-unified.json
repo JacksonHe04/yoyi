@@ -9051,7 +9051,7 @@
   "evidence": [
    "②"
   ],
-  "note": "官方表刻意不报 MMMU；且 MathVision/CharXiv 标了「修正标注 + 固定 prompt」的口径（脚注 1/2），与别家表的同名字段不完全可比。 AA 独立评测给了 76%（第 26/27，27B xhigh 档），与官方表不报 MMMU 不冲突。 26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，Qwen3.8（无后缀行） 一行退出实测集。",
+  "note": "官方表刻意不报 MMMU；且 MathVision/CharXiv 标了「修正标注 + 固定 prompt」的口径（脚注 1/2），与别家表的同名字段不完全可比。 AA 独立评测给了 76%（第 26/27，27B xhigh 档），与官方表不报 MMMU 不冲突。 26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，Qwen3.8（无后缀行） 一行退出实测集。 26-12-20 复核：当期 27 行榜面已无非 Max 的 Qwen3.8 行，旧读数保留不删。",
   "availability": null,
   "links": [
    {
@@ -9087,7 +9087,7 @@
     "total": 27,
     "score": "82%",
     "date": "26-12-16",
-    "note": "26-12-16 读数；AA 独立评测，当期 27 个模型实测；另有 Qwen3.8 Max (0902) 快照行 #18/27 83%，为先后快照，不计两个成绩"
+    "note": "26-12-16 读数；AA 独立评测，当期 27 个模型实测；另有 Qwen3.8 Max (0902) 快照行 #18/27 83%，为先后快照，不计两个成绩；26-12-20 复核：当期 27 行榜面已无非 Max 的 Qwen3.8 行，旧读数保留不删。"
    }
   ]
  },
@@ -9887,7 +9887,7 @@
   "evidence": [
    "②"
   ],
-  "note": "MMMU-Pro 是 base 模型 4-shot 口径，与 instruct 模型的 0-shot/带工具分数不可直接比，站内不要把它和 Gemma 4 的 76.9 并列。",
+  "note": "MMMU-Pro 是 base 模型 4-shot 口径，与 instruct 模型的 0-shot/带工具分数不可直接比，站内不要把它和 Gemma 4 的 76.9 并列。 26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。",
   "availability": null,
   "links": [
    {
@@ -9916,7 +9916,7 @@
     "total": 27,
     "score": "81%",
     "date": "26-12-15",
-    "note": "26-12-15 读数；AA 榜面「DeepSeek V4.1 Flash 1017 (max)」#24/27，max 档；AA 独立评测，当期 27 个模型实测；26-12-16 榜面已无该行，读数保留上期"
+    "note": "26-12-15 读数；AA 榜面「DeepSeek V4.1 Flash 1017 (max)」#24/27，max 档；AA 独立评测，当期 27 个模型实测；26-12-16 榜面已无该行，读数保留上期；26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。"
    }
   ]
  },
@@ -15284,7 +15284,7 @@
    "①",
    "②"
   ],
-  "note": "权重公开、可自托管，许可为 Muse Model License（允许商用但有限制），AA 归类「Open Weights (Commercial Use Restricted)」。未核到公开仓库地址，不臆造链接。同门闭源 Muse Wonder 无视觉读数，所以 Meta 侧能拿来比的只有这一条。 26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，Muse Spark Open 一行退出实测集。",
+  "note": "权重公开、可自托管，许可为 Muse Model License（允许商用但有限制），AA 归类「Open Weights (Commercial Use Restricted)」。未核到公开仓库地址，不臆造链接。同门闭源 Muse Wonder 无视觉读数，所以 Meta 侧能拿来比的只有这一条。 26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，Muse Spark Open 一行退出实测集。 26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。",
   "benchmarks": [
    {
     "label": "AA Intelligence Index v5.0.1",
@@ -15300,7 +15300,7 @@
     "total": 27,
     "score": "81%",
     "date": "26-12-02",
-    "note": "26-12-02 读数；26-12-06、26-12-10 复核：当期 27 行榜面已无「Muse Spark Open」行，保留该次读数不刷新；26-12-16 榜面已无该行，读数保留上期"
+    "note": "26-12-02 读数；26-12-06、26-12-10 复核：当期 27 行榜面已无「Muse Spark Open」行，保留该次读数不刷新；26-12-16 榜面已无该行，读数保留上期；26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。"
    }
   ],
   "availability": {
@@ -17481,7 +17481,7 @@
     "total": 27,
     "score": "81%",
     "date": "26-11-19",
-    "note": "26-11-19 读数；AA 独立评测，当期 27 个模型；26-12-06 复核：当期 27 行榜面已无「GPT-5.6 Terra」行，故保留该次读数不刷新；26-12-16 榜面已无该行，读数保留上期"
+    "note": "26-11-19 读数；AA 独立评测，当期 27 个模型；26-12-06 复核：当期 27 行榜面已无「GPT-5.6 Terra」行，故保留该次读数不刷新；26-12-16 榜面已无该行，读数保留上期；26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。"
    }
   ],
   "links": [
@@ -17506,7 +17506,7 @@
   "kind": null,
   "availability": null,
   "tags": [],
-  "note": "26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，GPT-5.6 Terra 一行退出实测集。"
+  "note": "26-12-06 MMMU-Pro 榜面换血：新增 MiniMax-M4 / GLM-5.4 / Qwen4 35B A3B / Gemini 3.1 Pro Preview / Step 5 五行，GPT-5.6 Terra 一行退出实测集。 26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。"
  },
  {
   "id": "openai--gpt-5-5",
@@ -17548,7 +17548,7 @@
     "total": 27,
     "score": "81%",
     "date": "26-12-16",
-    "note": "26-12-16 读数；AA 独立评测；26-12-19 复核当期 27 行榜面已无该行，旧读数保留不删"
+    "note": "26-12-16 读数；AA 独立评测；26-12-19 复核当期 27 行榜面已无该行，旧读数保留不删；26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。"
    }
   ],
   "links": [
@@ -17573,7 +17573,7 @@
   "kind": null,
   "availability": null,
   "tags": [],
-  "note": "26-12-10 复入 MMMU-Pro 实测集：AA 榜面 GPT-5.5 (medium) #23/27 81%；26-12-06 期曾退出。"
+  "note": "26-12-10 复入 MMMU-Pro 实测集：AA 榜面 GPT-5.5 (medium) #23/27 81%；26-12-06 期曾退出。 26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。"
  },
  {
   "id": "anthropic--claude-opus-5",
@@ -17850,12 +17850,12 @@
   "evidence": [
    "①"
   ],
-  "headline": "MMMU-Pro 82%（第 19/27，AA 独立评测）",
-  "verdict": "AA 独立评测读数条目：MMMU-Pro 82%（第 19/27，无后缀主行；AA 另列 0902 快照档 #17（83%，26-12-06 复核）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "MMMU-Pro 82%（第 20/27，AA 独立评测）",
+  "verdict": "AA 独立评测读数条目：MMMU-Pro 82%（第 20/27，无后缀主行；AA 另列 0902 快照档 #18（83%，26-12-20 复核）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "视觉（AA）",
-    "value": "MMMU-Pro 82%（第 19/27，独立评测）"
+    "value": "MMMU-Pro 82%（第 20/27，独立评测）"
    },
    {
     "label": "发布",
@@ -17875,11 +17875,11 @@
    {
     "evalId": "aa-mmmu-pro",
     "label": "MMMU-Pro（AA 独立评测）",
-    "rank": 19,
+    "rank": 20,
     "total": 27,
     "score": "82%",
-    "date": "26-12-06",
-    "note": "26-12-06 读数（名次与分数与 26-12-02 一致）；AA 独立评测，当期 27 个模型实测；26-12-16 榜面已无该行，读数保留上期"
+    "date": "26-12-20",
+    "note": "26-12-20 读数；AA 独立评测，当期 27 个模型实测；无后缀主行"
    }
   ],
   "links": [
@@ -17904,7 +17904,7 @@
   "kind": null,
   "availability": null,
   "tags": [],
-  "note": "AA MMMU-Pro 榜面同模型占两行：无后缀行 #19/27（82%）与带日期的 (0902) 快照行 #17/27（83%）；本条取无后缀行，两行是同一评测的先后快照，不可相加或当成两个成绩。26-12-06 复核名次未变。"
+  "note": "AA MMMU-Pro 榜面同模型占两行：无后缀主行 #20/27（82%）与带日期的 (0902) 快照行 #18/27（83%）；两行是同一评测的先后快照，不可相加或当成两个成绩。26-12-20 复核名次。"
  },
  {
   "id": "meta--muse-spark-1-3",
@@ -17946,7 +17946,7 @@
     "total": 27,
     "score": "82%",
     "date": "26-12-16",
-    "note": "26-12-16 读数；AA 独立评测，当期 27 个模型实测"
+    "note": "26-12-16 读数；AA 独立评测，当期 27 个模型实测；26-12-20 复核：当期 27 行榜面已无 Muse Spark 1.3 行，旧读数保留不删。"
    }
   ],
   "links": [
@@ -17983,8 +17983,8 @@
   "evidence": [
    "①"
   ],
-  "headline": "MMMU-Pro 82%（第 21/27，AA 独立评测）",
-  "verdict": "AA 独立评测读数条目：MMMU-Pro 82%（第 21/27）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "MMMU-Pro 82%（第 22/27，AA 独立评测）",
+  "verdict": "AA 独立评测读数条目：MMMU-Pro 82%（第 22/27）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "视觉（AA）",
@@ -18008,11 +18008,11 @@
    {
     "evalId": "aa-mmmu-pro",
     "label": "MMMU-Pro（AA 独立评测）",
-    "rank": 23,
+    "rank": 22,
     "total": 27,
     "score": "82%",
-    "date": "26-12-19",
-    "note": "26-12-19 读数；AA 独立评测，当期 27 个模型实测；新进 Mistral 5 Flash 压入 #22，本行下移一位"
+    "date": "26-12-20",
+    "note": "26-12-20 读数；AA 独立评测，当期 27 个模型实测"
    },
    {
     "label": "MMMU-Pro（厂商自评，Mini 档）",
@@ -23835,7 +23835,7 @@
     "total": 27,
     "score": "76%",
     "date": "26-12-06",
-    "note": "26-12-06 榜面「Step 5」#27/27 76%；26-12-10 复核：当期榜面已无该行，保留读数不刷新。与 Step 5 Preview 是两代，榜上分列"
+    "note": "26-12-06 榜面「Step 5」#27/27 76%；26-12-10 复核：当期榜面已无该行，保留读数不刷新。与 Step 5 Preview 是两代，榜上分列；26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。"
    },
    {
     "label": "AA Intelligence Index v5.0（通用榜）",
@@ -23855,7 +23855,7 @@
    "AA 指数 40",
    "MMMU-Pro 76%"
   ],
-  "note": "站内与 step-5-preview（26-09-20）分列两条：架构同源但榜面是两个型号行、读数各一份。AA 榜面当日另有「Gemini 3.1 Pro Preview」「MiniMax-M4」「GLM-5.4 (max)」「Qwen4 35B A3B (xhigh)」三行同期入档。",
+  "note": "站内与 step-5-preview（26-09-20）分列两条：架构同源但榜面是两个型号行、读数各一份。AA 榜面当日另有「Gemini 3.1 Pro Preview」「MiniMax-M4」「GLM-5.4 (max)」「Qwen4 35B A3B (xhigh)」三行同期入档。 26-12-20 复核：当期 27 行榜面仍无该行，旧读数保留不删。",
   "sources": [
    {
     "label": "阶跃官方发布页",
@@ -23985,7 +23985,7 @@
    "②"
   ],
   "headline": "MiniMax 原生多模态旗舰：2.74T 总参 / 激活 660B，权重仍未开放",
-  "verdict": "M4 是 MiniMax 迄今最智能的一代，官方口径总参数 2.74 万亿、单 token 激活 660 亿、1M 上下文，输入含文本/图片/视频；AA 独立 MMMU-Pro 给 81%（第 22/27），在榜上属中下游，说明它的主力仍是编码与 agent，不是视觉。要留意两处口径：官方宣称的评测名次全部来自自建集合，且发布说明自述公开版本限制了部分高危能力（漏洞利用/密码类），「开源」目前只是承诺。",
+  "verdict": "M4 是 MiniMax 迄今最智能的一代，官方口径总参数 2.74 万亿、单 token 激活 660 亿、1M 上下文，输入含文本/图片/视频；AA 独立 MMMU-Pro 给 81%（第 23/27），在榜上属中下游，说明它的主力仍是编码与 agent，不是视觉。要留意两处口径：官方宣称的评测名次全部来自自建集合，且发布说明自述公开版本限制了部分高危能力（漏洞利用/密码类），「开源」目前只是承诺。",
   "specs": [
    {
     "label": "视觉（AA）",
@@ -24012,11 +24012,11 @@
    {
     "evalId": "aa-mmmu-pro",
     "label": "MMMU-Pro（AA 独立评测）",
-    "rank": 24,
+    "rank": 23,
     "total": 27,
     "score": "81%",
-    "date": "26-12-19",
-    "note": "26-12-19 读数；AA 独立评测，当期 27 个模型实测；新进 Mistral 5 Flash 压入 #22，本行下移一位"
+    "date": "26-12-20",
+    "note": "26-12-20 读数；AA 独立评测，当期 27 个模型实测"
    }
   ],
   "availability": {
@@ -26185,8 +26185,8 @@
   "evidence": [
    "①②"
   ],
-  "headline": "MMMU-Pro #22/27 82%；开放权重 MoE 422.1B/24.1B，与 NVIDIA 联合预训练",
-  "verdict": "Mistral 5 代 Flash 档（代号 NemoChonk），2026-12-17 以 preview 开放权重发布，与 NVIDIA 经 Nemotron coalition 联合预训练、Mistral 完成后训练。AA 独立评测 MMMU-Pro 27 行里排第 22（82%，max 档）；AA Intelligence Index 40.4（max）是通用智力口径，不参与视觉榜排名。官方称「pound-for-pound 最强开放模型之一」为厂商自评，不写成第三方结论。同族 Mistral 5 Nano（95.2B/6.7B）为小档变体，本期 MMMU 榜面无行。",
+  "headline": "MMMU-Pro #21/27 82%；开放权重 MoE 422.1B/24.1B，与 NVIDIA 联合预训练",
+  "verdict": "Mistral 5 代 Flash 档（代号 NemoChonk），2026-12-17 以 preview 开放权重发布，与 NVIDIA 经 Nemotron coalition 联合预训练、Mistral 完成后训练。AA 独立评测 MMMU-Pro 27 行里排第 21（82%，max 档）；AA Intelligence Index 40.4（max）是通用智力口径，不参与视觉榜排名。官方称「pound-for-pound 最强开放模型之一」为厂商自评，不写成第三方结论。同族 Mistral 5 Nano（95.2B/6.7B）为小档变体，本期 MMMU 榜面无行。",
   "specs": [
    {
     "label": "输入",
@@ -26221,11 +26221,11 @@
    {
     "evalId": "aa-mmmu-pro",
     "label": "MMMU-Pro（AA 独立评测）",
-    "rank": 22,
+    "rank": 21,
     "total": 27,
     "score": "82%",
-    "date": "26-12-19",
-    "note": "26-12-19 读数；max 档；AA 独立评测，当期 27 个模型实测"
+    "date": "26-12-20",
+    "note": "26-12-20 读数；max 档；AA 独立评测，当期 27 个模型实测"
    },
    {
     "label": "AA Intelligence Index（通用，非视觉）",
