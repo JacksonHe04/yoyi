@@ -26372,5 +26372,205 @@
   "note": "接替 Gemini 4 Hydrogen；视觉 / 视频指标为 Google 官方自报，MMMU-Pro 与 LMArena 视觉榜本期均无该行。",
   "fetched": "2026-12-19",
   "assessed": true
+ },
+ {
+  "id": "meta--muse-glimmer-1-5",
+  "name": "Muse Glimmer 1.5",
+  "org": "Meta",
+  "teamId": "meta",
+  "category": "vision",
+  "date": "26-12-18",
+  "released": "26-12-18",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "MMMU-Pro #24/27 80%（xhigh）；30B 开放权重 Apache 2.0，原生图像/视频输入",
+  "verdict": "Meta Superintelligence Labs 的本地编码/agent 向 30B 多模态模型，2026-12-18 以 Apache 2.0 开放权重发布，沿用 Glimmer 1.0 架构、未扩参数。AA 独立评测 MMMU-Pro 27 行里排第 24（80%，xhigh 档）；AA Intelligence Index 31（v5.1）是通用智力口径，不参与视觉榜排名。官方/AA 转述的 OSWorld v2.1 32.1、VideoMME v2 66.0、HLE Diamond-AA 24.7 为厂商/第三方混合口径，编码与 agent 读数（DeepSWE v1.1 74.1、Terminal-Bench 4.1-AA 34.9 等）不属视觉能力，不在此并列。",
+  "specs": [
+   {
+    "label": "输入",
+    "value": "文本 / 图像 / 视频；输出文本"
+   },
+   {
+    "label": "参数",
+    "value": "约 30B dense（含约 1.8B 感知编码器）"
+   },
+   {
+    "label": "上下文",
+    "value": "1M+ tokens；32GB 内存经 4-bit KV 量化可承载"
+   },
+   {
+    "label": "视觉（AA）",
+    "value": "MMMU-Pro 80%（第 24/27，xhigh，AA 独立评测）"
+   },
+   {
+    "label": "多模态（厂商/AA 口径 ②）",
+    "value": "VideoMME v2 66.0、OSWorld v2.1 32.1、HLE Diamond-AA 24.7"
+   },
+   {
+    "label": "通用",
+    "value": "AA Intelligence Index 31（v5.1，通用智力，非视觉）"
+   },
+   {
+    "label": "开放",
+    "value": "Apache 2.0 权重；HF 官方集合（full precision / INT4 / NVFP4）与 dev.meta.ai；配套开源推理引擎 muse-inference"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-mmmu-pro",
+    "label": "MMMU-Pro（AA 独立评测）",
+    "rank": 24,
+    "total": 27,
+    "score": "80%",
+    "date": "26-12-20",
+    "note": "26-12-20 读数；xhigh 档；AA 独立评测，当期 27 个模型实测"
+   },
+   {
+    "label": "AA Intelligence Index（通用，非视觉）",
+    "metric": "AA Intelligence Index",
+    "value": "31（v5.1）",
+    "date": "26-12-18",
+    "note": "通用智力指数，不参与视觉榜排名；厂商与 AA 口径"
+   },
+   {
+    "label": "VideoMME v2（厂商/AA 口径 ②）",
+    "metric": "VideoMME v2",
+    "value": "66.0",
+    "date": "26-12-18",
+    "note": "官方发布表转述，非 AA 独立视觉榜；口径以官方模型卡为准"
+   }
+  ],
+  "availability": {
+   "weights": "open",
+   "license": "Apache-2.0",
+   "note": "Apache 2.0 开放权重；HF 官方集合与 dev.meta.ai 提供 full precision / INT4 / NVFP4 检查点；仓库 slug 与下载量待核。"
+  },
+  "tags": [
+   "开放权重",
+   "Apache 2.0",
+   "多模态",
+   "Agent / 编码",
+   "1M 上下文"
+  ],
+  "sources": [
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   },
+   {
+    "label": "Meta AI 博客",
+    "url": "https://ai.meta.com/blog/"
+   }
+  ],
+  "links": [
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   },
+   {
+    "label": "Meta AI 博客",
+    "url": "https://ai.meta.com/blog/"
+   }
+  ],
+  "note": "同族 Glimmer 1.0 为前代；编码/agent 向定位，视觉输入为原生多模态能力。HF 官方权重仓库 slug 未在本轮核到具体路径，repo 字段留空待下一轮补。",
+  "fetched": "2026-12-20",
+  "assessed": true
+ },
+ {
+  "id": "apple--adm-3-cloud-image",
+  "name": "ADM 3 Cloud (Image)",
+  "org": "Apple",
+  "teamId": "apple",
+  "category": "image-gen",
+  "date": "26-06-08",
+  "released": "26-06-08",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "AA 文生图 #82/86 912、图像编辑 #50/61 1034；Apple 服务端图像生成/编辑模型，闭源",
+  "verdict": "Apple 第三代 Foundation Models 里的服务端扩散模型，原生做图像生成、编辑与 Genmoji，专用适配器驱动照片的 Spatial Reframing、触控修改与 Image Playground 个性化。模型跑在 Private Cloud Compute，闭源、无公开 API 与权重，随 Apple Intelligence 功能（Image Playground、照片编辑、Genmoji）分发。AA 两榜为通用偏好投票读数；官方 2026-06-08 WWDC26 公布，AA 记产品落地为 2026-09。",
+  "specs": [
+   {
+    "label": "任务",
+    "value": "图像生成 / 图像编辑 / Genmoji"
+   },
+   {
+    "label": "输入",
+    "value": "文本 / 图像；输出图像"
+   },
+   {
+    "label": "部署",
+    "value": "Private Cloud Compute（服务端），按 Apple silicon 优化"
+   },
+   {
+    "label": "文生图（AA）",
+    "value": "AA 文生图 #82/86（912，4,048 票；AA 记 Sep 2026，Coming soon）"
+   },
+   {
+    "label": "图像编辑（AA）",
+    "value": "AA 图像编辑 #50/61（1034，4,668 票；Sep 2026）"
+   },
+   {
+    "label": "开放",
+    "value": "闭源；无公开 API 与权重，随 Apple Intelligence 功能分发"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 文生图",
+    "rank": 82,
+    "total": 86,
+    "score": "912",
+    "date": "26-12-20",
+    "note": "26-12-20 读数；4,048 票；AA 记 Sep 2026，价格列 Coming soon"
+   },
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 图像编辑",
+    "rank": 50,
+    "total": 61,
+    "score": "1034",
+    "date": "26-12-20",
+    "note": "26-12-20 读数；4,668 票；AA 记 Sep 2026，价格列 Coming soon"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "note": "闭源；无公开 API 与权重，随 Apple Intelligence（Image Playground / 照片编辑 / Genmoji）分发；AA 价格列 Coming soon。"
+  },
+  "tags": [
+   "Apple",
+   "图像生成",
+   "图像编辑",
+   "闭源",
+   "扩散模型"
+  ],
+  "sources": [
+   {
+    "label": "Apple ML Research 博客",
+    "url": "https://pr-mlr-shield-prod.apple.com/research/introducing-third-generation-of-apple-foundation-models"
+   },
+   {
+    "label": "AA 文生图榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   }
+  ],
+  "links": [
+   {
+    "label": "Apple ML Research 博客",
+    "url": "https://pr-mlr-shield-prod.apple.com/research/introducing-third-generation-of-apple-foundation-models"
+   },
+   {
+    "label": "AA 文生图榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   }
+  ],
+  "note": "公布日 2026-06-08（WWDC26，Apple ML Research 博客）；AA 榜面记产品落地 2026-09。属第三代 Apple Foundation Models 家族（AFM 3 Core / Core Advanced / Cloud / Cloud Pro 之外的图像模型）。",
+  "fetched": "2026-12-20",
+  "assessed": true
  }
 ]

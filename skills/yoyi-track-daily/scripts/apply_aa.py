@@ -154,6 +154,7 @@ IMAGE_ROWS = {
     "bfl--flux-3-1-image": ("FLUX 3.1 Image (Quality)", "FLUX 3.1 Image (Quality)"),
     "bfl--flux-3-image": ("FLUX 3 Image", "FLUX 3 Image"),
     "baai--omnigen-2": ("OmniGen V2", "OmniGen V2"),
+    "apple--adm-3-cloud-image": ("ADM 3 Cloud (Image)", "ADM 3 Cloud (Image)"),
 }
 IMAGE_NOTES = {
     "alibaba--qwen-image-2-1": "；Pro 档见榜上 Qwen-Image-2.1-Pro 行",
