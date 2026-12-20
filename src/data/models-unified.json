@@ -1,5 +1,91 @@
 [
  {
+  "id": "hidream--hidream-o1-video-1-1",
+  "name": "HiDream-O1-Video-1.1",
+  "org": "HiDream.ai",
+  "teamId": "hidream",
+  "category": "video-gen",
+  "released": "26-12-14",
+  "date": "26-12-14",
+  "tags": [
+   "视频生成",
+   "AA 图生第 14",
+   "闭源云端"
+  ],
+  "sources": [
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "arXiv 2612.22396 HiDream Video",
+    "url": "https://arxiv.org/abs/2612.22396"
+   }
+  ],
+  "links": [
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   },
+   {
+    "label": "arXiv 2612.22396",
+    "url": "https://arxiv.org/abs/2612.22396"
+   }
+  ],
+  "fetched": "2026-12-21",
+  "headline": "AA 图生 #14/46（1125，$6.00/min）：HiDream 视频 1.1，原生文-视-音 5–20s",
+  "verdict": "智象未来 HiDream-O1-Video-1.1，AA 图生视频榜 #14/46（1125，26-12-21 读数），文生与视频编辑榜当期无行。技术报告 arXiv 2612.22396（14 Dec 2026）称原生文-视-音同步生成、5–20s 1080p；VBench Total 89.74 第一为论文自评（②），未经第三方复测。仅云端 API，未公开权重与许可。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文/图 → 视频；原生音频；5–20s，1080p（论文口径）"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；AA 标价 $6.00/min"
+   },
+   {
+    "label": "开放度",
+    "value": "闭源云端；GitHub 仅 agentic harness 与 API World Bench，无 O1-Video 权重"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA 图生 #14/46（1125），26-12-21 读数；VBench Total 89.74（论文自评）"
+   }
+  ],
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "note": "一手来源为 arXiv 2612.22396（14 Dec 2026）；报告 AA 快照（无声 #4 1131、有声 #9 1129）系撰写时旧值，不采用。同族 1.0 见 hidream--hidream-o1-video-1-0。HiDream-A1 为 agentic harness + API World Bench（方法/复现库），非模型权重，不入模型库。",
+  "availability": {
+   "weights": "closed",
+   "api": "云端 API，AA 标 $6.00/min",
+   "note": "未公开权重与许可；GitHub HiDream-ai 名下无视频权重仓库"
+  },
+  "baseline": false,
+  "kind": null,
+  "assessed": true,
+  "benchmarks": [
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 图生视频",
+    "rank": 14,
+    "total": 46,
+    "score": "1125",
+    "date": "26-12-21",
+    "note": "26-12-21 读数；6,801 票；主榜 46 个模型"
+   },
+   {
+    "label": "VBench Total（论文自评）",
+    "metric": "VBench Total",
+    "value": "89.74（第一）",
+    "date": "26-12-14",
+    "note": "arXiv 2612.22396 论文自评口径；与 VBench 2.0 分数不可混用"
+   }
+  ]
+ },
+ {
   "id": "bfl--flux-3-image-klein-comfy",
   "name": "FLUX.3 Image [klein]",
   "org": "black-forest-labs",
@@ -15406,72 +15492,6 @@
   "assessed": true
  },
  {
-  "id": "hidream--hidream-o1-video-1-0",
-  "name": "HiDream-O1-Video-1.0",
-  "org": "HiDream.ai",
-  "teamId": "hidream",
-  "category": "video-gen",
-  "released": "26-08-01",
-  "date": "26-08-01",
-  "tags": [
-   "视频生成",
-   "AA 图生第 21",
-   "日期为月精度（AA 记 Aug 2026）"
-  ],
-  "sources": [
-   {
-    "label": "AA 图生视频榜",
-    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
-   }
-  ],
-  "links": [
-   {
-    "label": "AA 图生视频榜",
-    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
-   }
-  ],
-  "fetched": "2026-12-19",
-  "headline": "AA 图生第 21（1101，$5.80/min）：智象未来首次进视频榜",
-  "verdict": "智象未来（HiDream.ai）的视频模型在 AA 图生榜排第 19/43（1101，26-12-19 读数），低于 MAGI-2（1156）55 Elo。文生榜与编辑榜当期都没有它，说明目前只走图生这条线；单位时长价格 $5.80/min，处在中位。",
-  "specs": [
-   {
-    "label": "模态",
-    "value": "图 → 视频"
-   },
-   {
-    "label": "参数或规模",
-    "value": "未公开；AA 标价 $5.80/min"
-   },
-   {
-    "label": "能力指标",
-    "value": "AA 图生第 21/46（1101），26-12-19 读数"
-   }
-  ],
-  "evidence": [
-   "①"
-  ],
-  "note": "AA 单模型页 /models/hidream-o1-video-1-0 返回 404，官网未见该型号页面，官方命名、发布日与开放范围均未核实；日期按 AA 的「Aug 2026」取当月 1 日。文生榜与编辑榜当期无该型号（编辑榜当期 13 行）。榜上另有「HiDream-O1-Video-1.1」一行（26-12-15 图生 #12/43，1125，AA 记 Nov 2026），同样只查到二手报道与 AA 榜行、核不到官方发布物，按 §1.1 暂不建条目。",
-  "availability": {
-   "weights": "unknown",
-   "api": "未核到",
-   "price": "AA 标 $5.80/min"
-  },
-  "benchmarks": [
-   {
-    "evalId": "aa-video-arena",
-    "label": "AA 图生视频",
-    "rank": 21,
-    "total": 46,
-    "score": "1101",
-    "date": "26-12-19",
-    "note": "26-12-19 读数；9,152 票；主榜 46 个模型"
-   }
-  ],
-  "baseline": false,
-  "kind": null,
-  "assessed": true
- },
- {
   "id": "openai--gpt-image-2",
   "name": "GPT Image 2",
   "org": "OpenAI",
@@ -26571,6 +26591,72 @@
   ],
   "note": "公布日 2026-06-08（WWDC26，Apple ML Research 博客）；AA 榜面记产品落地 2026-09。属第三代 Apple Foundation Models 家族（AFM 3 Core / Core Advanced / Cloud / Cloud Pro 之外的图像模型）。",
   "fetched": "2026-12-20",
+  "assessed": true
+ },
+ {
+  "id": "hidream--hidream-o1-video-1-0",
+  "name": "HiDream-O1-Video-1.0",
+  "org": "HiDream.ai",
+  "teamId": "hidream",
+  "category": "video-gen",
+  "released": "26-08-01",
+  "date": "26-08-01",
+  "tags": [
+   "视频生成",
+   "AA 图生第 21",
+   "日期为月精度（AA 记 Aug 2026）"
+  ],
+  "sources": [
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   }
+  ],
+  "links": [
+   {
+    "label": "AA 图生视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+   }
+  ],
+  "fetched": "2026-12-19",
+  "headline": "AA 图生第 21（1101，$5.80/min）：智象未来首次进视频榜",
+  "verdict": "智象未来（HiDream.ai）的视频模型在 AA 图生榜排第 19/43（1101，26-12-19 读数），低于 MAGI-2（1156）55 Elo。文生榜与编辑榜当期都没有它，说明目前只走图生这条线；单位时长价格 $5.80/min，处在中位。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "图 → 视频"
+   },
+   {
+    "label": "参数或规模",
+    "value": "未公开；AA 标价 $5.80/min"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA 图生第 21/46（1101），26-12-19 读数"
+   }
+  ],
+  "evidence": [
+   "①"
+  ],
+  "note": "AA 单模型页 /models/hidream-o1-video-1-0 返回 404，官网未见该型号页面，官方命名、发布日与开放范围均未核实；日期按 AA 的「Aug 2026」取当月 1 日。文生榜与编辑榜当期无该型号。同族 1.1 已另建条目 hidream--hidream-o1-video-1-1（arXiv 2612.22396 一手报告，AA 图生 #14/46 1125）。",
+  "availability": {
+   "weights": "unknown",
+   "api": "未核到",
+   "price": "AA 标 $5.80/min"
+  },
+  "benchmarks": [
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 图生视频",
+    "rank": 21,
+    "total": 46,
+    "score": "1101",
+    "date": "26-12-19",
+    "note": "26-12-19 读数；9,152 票；主榜 46 个模型"
+   }
+  ],
+  "baseline": false,
+  "kind": null,
   "assessed": true
  }
 ]

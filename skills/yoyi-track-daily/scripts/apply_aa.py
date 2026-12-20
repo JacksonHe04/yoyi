@@ -57,6 +57,7 @@ VIDEO_ROWS = {
     ("t2v", "FLUX 3.1 (Quality)"): "bfl--flux-3-1-video",
     ("i2v", "FLUX 3.1 (Quality)"): "bfl--flux-3-1-video",
     ("edit", "FLUX 3.1 (Quality)"): "bfl--flux-3-1-video",
+    ("i2v", "HiDream-O1-Video-1.1"): "hidream--hidream-o1-video-1-1",
     ("t2v", "Utopai X"): "utopai--x",
     ("i2v", "Utopai X"): "utopai--x",
     ("t2v", "Muse Video 2 (720p)"): "meta--muse-video-2",
