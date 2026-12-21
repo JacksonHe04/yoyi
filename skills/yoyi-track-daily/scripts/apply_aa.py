@@ -132,6 +132,7 @@ IMAGE_ROWS = {
     "microsoft--mai-image-2-6": ("MAI-Image-2.6", "MAI-Image-2.6"),
     "microsoft--mai-image-2-7": ("MAI-Image-2.7", "MAI-Image-2.7"),
     "meta--muse-image": ("Muse Image", "Muse Image"),
+    "meta--muse-image-2": ("Muse Image 2", "Muse Image 2"),
     "bria--fibo-2-0": ("Fibo 2.0", "Fibo 2.0"),
     "alibaba--wan-2-6-image": ("Wan 2.6 Image", "Wan 2.6 Image"),
     "alibaba--wan-2-7-image": ("Wan 2.7", "Wan 2.7"),
