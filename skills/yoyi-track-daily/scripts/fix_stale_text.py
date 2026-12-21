@@ -32,13 +32,13 @@ DATA = Path(__file__).resolve().parents[3] / "src/data/models-unified.json"
 
 # total -> benchmark label（当期；榜面行数变了要同步这里）
 TOTAL2LABEL = {
-    "39": "AA 文生视频",
-    "40": "AA 图生视频",
-    "41": "AA 图生视频",
-    "12": "AA 视频编辑",
+    "44": "AA 文生视频",
+    "46": "AA 图生视频",
+    "16": "AA 视频编辑",
     "118": "AA 文生图",
     "120": "AA 文生图",
-    "87": "AA 图像编辑",
+    "87": "AA 文生图",
+    "62": "AA 图像编辑",
     "89": "AA 图像编辑",
 }
 
