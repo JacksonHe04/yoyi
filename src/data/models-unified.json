@@ -26677,5 +26677,240 @@
     "note": "26-12-23 读数；6,904 票；主榜 44 个模型"
    }
   ]
+ },
+ {
+  "id": "moonshot--kimi-k3-2-flash",
+  "name": "Kimi K3.2 Flash",
+  "org": "月之暗面",
+  "teamId": "moonshot",
+  "category": "vision",
+  "released": "26-12-22",
+  "date": "26-12-22",
+  "tags": [
+   "原生视觉",
+   "1M 上下文",
+   "Flash",
+   "权重待开放"
+  ],
+  "sources": [
+   {
+    "label": "官方博客",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+   },
+   {
+    "label": "AA MMMU-Pro",
+    "url": "https://artificialanalysis.ai/evaluations/mmmu-pro"
+   }
+  ],
+  "links": [
+   {
+    "label": "官方博客",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+   },
+   {
+    "label": "API 文档",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+   }
+  ],
+  "fetched": "2026-12-23",
+  "headline": "MMMU-Pro #18/27 83%；月之暗面首个 Flash 档，1M 上下文、原生图像/视频输入",
+  "verdict": "Kimi K3 家族的小档 Flash，主打速度与成本，2026-12-22 随 Kimi 产品族上线。原生支持图像与视频输入、文本输出，1M tokens 上下文；AA 独立评测 MMMU-Pro 27 行排第 18（83%）。官方自陈在复杂任务上 K3.1 Pro 仍更强、与前沿模型尚有差距。参数规模官方未披露；API 与开放权重数周内放出，当前产品族可用、权重待确认。",
+  "specs": [
+   {
+    "label": "输入 → 输出",
+    "value": "文本 / 图像 / 视频 → 文本"
+   },
+   {
+    "label": "上下文",
+    "value": "1M tokens"
+   },
+   {
+    "label": "价格",
+    "value": "API $0.30 / $1.20 每百万 token（输入 / 输出），缓存输入 $0.006"
+   },
+   {
+    "label": "推理档位",
+    "value": "Low / High / Max"
+   }
+  ],
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "note": "参数规模官方博客未披露；厂商自陈 K3.1 Pro 在复杂规划、代码评审与高难任务上仍更强。API 与权重开放节奏为「未来几周」，本次未在 HF 核到仓库。",
+  "benchmarks": [
+   {
+    "evalId": "aa-mmmu-pro",
+    "label": "MMMU-Pro（AA 独立评测）",
+    "rank": 18,
+    "total": 27,
+    "score": "83%",
+    "date": "26-12-23",
+    "note": "26-12-23 读数；AA 独立评测，当期 27 个模型实测"
+   }
+  ],
+  "availability": {
+   "weights": "partial",
+   "api": "kimi-k3.2-flash",
+   "price": "$0.30 / $1.20 per 1M tokens（cache $0.006）",
+   "note": "已上线 Kimi.ai / App / Kimi Work / Kimi Code；API 与开放权重数周内放出"
+  },
+  "baseline": false,
+  "assessed": true
+ },
+ {
+  "id": "apple--flito",
+  "name": "FLiTo",
+  "org": "Apple",
+  "teamId": "apple",
+  "category": "three-d",
+  "released": "26-12-17",
+  "date": "26-12-17",
+  "tags": [
+   "3D 生成",
+   "image-to-3D",
+   "高斯泼溅",
+   "开源研究"
+  ],
+  "sources": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.29504"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/apple/FLiTo"
+   }
+  ],
+  "links": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.29504"
+   },
+   {
+    "label": "项目页",
+    "url": "https://apple-aiml-research.github.io/ml-flito/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/apple-aiml-research/ml-flito"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/apple/FLiTo"
+   }
+  ],
+  "fetched": "2026-12-23",
+  "headline": "一步 image-to-3D：单图生成 3D 高斯场景与 mesh，Apple 研究院开源研究模型",
+  "verdict": "FLiTo 是一步式图像到 3D 生成模型：由 LiTo tokenizer 的潜变量解码出带视角相关外观的 3D 高斯，并可导出 mesh。蒸馏自 LiTo flow-matching 教师，1 步生成；B200 上 0.2 秒、M5 Max 上 3.2 秒（50 个 Objaverse 物体均值，不含背景移除与存盘）。ICLR 2027 论文，权重与代码在 HF / GitHub 开放，许可以 apple-amlr 研究许可为准。无第三方生成 / 视觉榜位次。",
+  "specs": [
+   {
+    "label": "输入 → 输出",
+    "value": "518×518 图像 → 3D Gaussians / mesh"
+   },
+   {
+    "label": "档位",
+    "value": "1-step 4.1 GB；4-step 3.6–4.1 GB（DMD init / MF init）"
+   },
+   {
+    "label": "基座",
+    "value": "LiTo tokenizer；图像编码器为 DINOv2（运行时经 torch.hub 下载）"
+   },
+   {
+    "label": "许可",
+    "value": "apple-amlr（Apple 研究许可）"
+   }
+  ],
+  "evidence": [
+   "③"
+  ],
+  "note": "研究模型，评测数字来自论文自述（50 个 Objaverse 物体均值）；无第三方 benchmark 榜位次。",
+  "availability": {
+   "weights": "open",
+   "repo": "apple/FLiTo",
+   "license": "apple-amlr"
+  },
+  "baseline": false,
+  "assessed": true
+ },
+ {
+  "id": "tencent-hunyuan--hy-world-3",
+  "name": "Hy World 3",
+  "org": "tencent",
+  "teamId": "tencent-hunyuan",
+  "category": "realtime",
+  "released": "26-12-21",
+  "date": "26-12-21",
+  "tags": [
+   "世界生成",
+   "可漫游 3D",
+   "Agent 编辑",
+   "混元"
+  ],
+  "sources": [
+   {
+    "label": "官方产品页",
+    "url": "https://3d-models.hunyuan.tencent.com/world/"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.34622"
+   }
+  ],
+  "links": [
+   {
+    "label": "官方产品页",
+    "url": "https://3d-models.hunyuan.tencent.com/world/"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.34622"
+   },
+   {
+    "label": "在线体验",
+    "url": "https://3d.hunyuan.tencent.com/sceneTo3D"
+   }
+  ],
+  "fetched": "2026-12-23",
+  "headline": "文/图 → 可漫游 3D 世界；Generator / Reconstructor / Composer 三模块，混元世界模型新一代",
+  "verdict": "Hy World 3 是腾讯混元 3D 团队的世界生成模型：文字、单图、多图或全景输入，生成可漫游的 3D 场景，Agent 可拆分场景组件、替换 3D 资产并做局部修复。框架分 Generator（全景生成与视角扩展）、Reconstructor（位姿 / 深度 / 点云 / 高斯联合重建）、Composer（Agent 编辑与组合）三模块。评测为游戏美术背景评测者人工五维等权打分（厂商自跑 harness，总体 3.07/5），无第三方榜位次。经 TokenHub 与 3d.hunyuan.tencent.com 体验；权重与代码本期未见开放。",
+  "specs": [
+   {
+    "label": "输入 → 输出",
+    "value": "文本 / 图像 / 全景 → 可漫游 3D 场景（3DGS + mesh 资产）"
+   },
+   {
+    "label": "模块",
+    "value": "Generator / Reconstructor / Composer"
+   },
+   {
+    "label": "人工评测（厂商自评）",
+    "value": "输入遵循 3.05、3D 几何 2.66、视觉纹理 3.08、空间可探索 3.29、场景美学 3.27，总体 3.07（5 分制，五维等权）"
+   },
+   {
+    "label": "开放",
+    "value": "产品页在线体验；权重 / 代码未见开放"
+   }
+  ],
+  "evidence": [
+   "②",
+   "③"
+  ],
+  "note": "世界生成方向，评测口径是可漫游世界而非 3D 资产榜；五维人工评分为厂商自跑，引用须带「厂商自评」。",
+  "benchmarks": [
+   {
+    "label": "人工五维评分（厂商自评）",
+    "metric": "总体均分",
+    "value": "3.07 / 5",
+    "date": "26-12-21",
+    "note": "游戏美术背景评测者人工打分，五维等权；厂商自跑 harness，非第三方评测"
+   }
+  ],
+  "availability": {
+   "weights": "partial",
+   "note": "经产品页与 TokenHub 在线体验；权重 / 代码本期未见开放"
+  },
+  "baseline": false,
+  "assessed": true
  }
 ]
