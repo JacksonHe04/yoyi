@@ -40,6 +40,8 @@ VIDEO_ROWS = {
     ("edit", "Kling 3.0 Omni 1080p (Pro)"): "kuaishou--kling-video-v3-0-omni",
     ("t2v", "Kling 4.0"): "kuaishou--kling-4-0",
     ("i2v", "Kling 4.0"): "kuaishou--kling-4-0",
+    ("t2v", "Kling 4.5 Preview"): "kuaishou--kling-4-5-preview",
+    ("i2v", "Kling 4.5 Preview"): "kuaishou--kling-4-5-preview",
     ("t2v", "MAGI-2"): "sandai--magi-2",
     ("i2v", "MAGI-2"): "sandai--magi-2",
     ("t2v", "Kling 3.0 1080p (Pro)"): "kuaishou--kling-video-v3-0-pro",
