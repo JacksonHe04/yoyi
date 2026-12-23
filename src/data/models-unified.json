@@ -26912,5 +26912,90 @@
   },
   "baseline": false,
   "assessed": true
+ },
+ {
+  "id": "kuaishou--kling-4-5-preview",
+  "name": "Kling 4.5 Preview",
+  "org": "快手可灵",
+  "teamId": "kuaishou",
+  "category": "video-gen",
+  "released": "26-12-14",
+  "date": "26-12-14",
+  "tags": [
+   "45s 单段",
+   "16k 提示词",
+   "Draft 480p",
+   "Preview"
+  ],
+  "sources": [
+   {
+    "label": "官方博客",
+    "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+   },
+   {
+    "label": "AA 视频榜",
+    "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+   }
+  ],
+  "links": [
+   {
+    "label": "官方博客",
+    "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+   }
+  ],
+  "fetched": "2026-12-24",
+  "headline": "AA 文生 #1/44（1269）、图生 #1/45（1246）；45 秒单段 + 16k 提示词，Preview 版",
+  "verdict": "可灵 4.5 的预览版，2026-12-14 海外发布、12-16 国内开放体验。单次最长 45 秒，提示词上限 16,000 token，可同时指定镜头顺序、画面特征、人物动作与叙事节奏；新增 480p 样片模式（先出草稿、满意后再渲染 1080p 正片），企业用户可经 API 选用 Precision Mode。音频侧升级多语种对白、音乐与音效，新增 18 种语言及多种方言口音，双声道立体声。当前面向订阅者开放，部分企业客户与开发者可接 API，支持 MCP / CLI；正式版仍在迭代。",
+  "specs": [
+   {
+    "label": "输入 → 输出",
+    "value": "文本提示词（≤16,000 token）→ 视频（文本/关键帧/参考件以官网为准）"
+   },
+   {
+    "label": "时长 / 分辨率",
+    "value": "单次最长 45s；Draft 480p 草稿 → 1080p 正片"
+   },
+   {
+    "label": "音频",
+    "value": "多语种对白（新增 18 种语言）、音乐、分层音效；双声道立体声；多方言口音"
+   },
+   {
+    "label": "获取",
+    "value": "网页版 / 桌面端面向订阅者开放；部分企业与开发者经 API 接入，支持 MCP / CLI；App 端即将上线"
+   }
+  ],
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "note": "Preview 版，正式版规格以后续发布为准；Precision Mode 仅向有脚本/分镜的企业用户开放 API。国内会员限时价 1080p 正片 0.57 元/秒起，AA 标价 $14.76/min。",
+  "benchmarks": [
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 图生视频",
+    "rank": 1,
+    "total": 45,
+    "score": "1246",
+    "date": "26-12-24",
+    "note": "26-12-24 读数；4,942 票；主榜 45 个模型"
+   },
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 文生视频",
+    "rank": 1,
+    "total": 44,
+    "score": "1269",
+    "date": "26-12-24",
+    "note": "26-12-24 读数；4,842 票；主榜 44 个模型"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "partial",
+   "price": "$14.76 / min（AA 标价）",
+   "note": "订阅者网页/桌面端可用；部分企业客户与开发者开放 API 接入；App 端即将上线"
+  },
+  "baseline": false,
+  "assessed": true
  }
 ]
