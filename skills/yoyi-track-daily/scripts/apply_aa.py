@@ -65,6 +65,9 @@ VIDEO_ROWS = {
     ("t2v", "Muse Video 2 (720p)"): "meta--muse-video-2",
     ("i2v", "Muse Video 2 (720p)"): "meta--muse-video-2",
     ("edit", "Muse Video 2 (720p)"): "meta--muse-video-2",
+    ("t2v", "Dreamina Seedance 2.6"): "bytedance--seedance-2-6",
+    ("i2v", "Dreamina Seedance 2.6"): "bytedance--seedance-2-6",
+    ("edit", "Dreamina Seedance 2.6"): "bytedance--seedance-2-6",
 }
 VIDEO_NOTES = {
     # 只放与读数无关的口径说明；带数字的变体读数由 VARIANT_ROWS 每轮生成
