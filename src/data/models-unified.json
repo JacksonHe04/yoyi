@@ -26997,5 +26997,95 @@
   },
   "baseline": false,
   "assessed": true
+ },
+ {
+  "id": "bytedance--seedance-2-6",
+  "name": "Seedance 2.6",
+  "org": "bytedance",
+  "teamId": "bytedance",
+  "category": "video-gen",
+  "released": "26-12-16",
+  "downloads": null,
+  "likes": null,
+  "license": null,
+  "repo": null,
+  "tags": [
+   "视频生成 API"
+  ],
+  "variants": 1,
+  "api": "bytedance/seedance-2.6",
+  "pricePerSecond": null,
+  "sources": [
+   {
+    "label": "BytePlus ModelArk 文档",
+    "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-and-2-6"
+   }
+  ],
+  "fetched": "2026-12-25",
+  "arch": [
+   "Diffusion",
+   "DiT"
+  ],
+  "headline": "AA 文生第 3（1238）、图生第 2（1217）、编辑第 3（1218），$37.32/min",
+  "verdict": "三榜同处头部：文生 1238 排第 3，图生 1217 排第 2，编辑 1218 排第 3。榜单位次为 AA 独立盲测；官方称其为能力覆盖最全、表现最均衡的 SOTA 视频模型，属厂商自评口径，别当第三方结论引用。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 / 图片 / 视频 / 音频参考 → 最长 30s 视频；720p / 1080p / 4K（4K 不支持 Flash 档）"
+   },
+   {
+    "label": "能力指标",
+    "value": "AA T2V 第 3（1238）、I2V 第 2（1217）、编辑第 3（1218），26-12-25"
+   },
+   {
+    "label": "价格",
+    "value": "$37.32 / min（AA 列价；编辑榜 $44.91 / min）"
+   }
+  ],
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "note": "26-12-16 火山引擎 FORCE 大会发布；标准档 API 于 12-22 经火山方舟 / BytePlus 开放，Flash 档 API 待上线。官方文档：2.6 支持 30 张图 / 10 个视频参考，单段 [2,30]s；4K 10-bit。",
+  "availability": {
+   "weights": "closed",
+   "api": "火山方舟 / BytePlus ModelArk（标准档已开放，Flash 档待上线）",
+   "price": "按 video token 计费；AA 列价 $37.32 / min（编辑 $44.91 / min）",
+   "note": "标准档对开发者开放；Flash 档 API 尚未开放，勿写成已可用。"
+  },
+  "links": [],
+  "baseline": true,
+  "kind": null,
+  "assessed": true,
+  "date": "26-12-16",
+  "benchmarks": [
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 视频编辑",
+    "rank": 3,
+    "total": 17,
+    "score": "1218",
+    "date": "26-12-25",
+    "note": "26-12-25 读数；4,840 票；主榜 17 个模型"
+   },
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 图生视频",
+    "rank": 2,
+    "total": 46,
+    "score": "1217",
+    "date": "26-12-25",
+    "note": "26-12-25 读数；4,527 票；主榜 46 个模型"
+   },
+   {
+    "evalId": "aa-video-arena",
+    "label": "AA 文生视频",
+    "rank": 3,
+    "total": 45,
+    "score": "1238",
+    "date": "26-12-25",
+    "note": "26-12-25 读数；4,480 票；主榜 45 个模型"
+   }
+  ]
  }
 ]
