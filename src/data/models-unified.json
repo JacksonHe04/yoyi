@@ -27087,5 +27087,111 @@
     "note": "26-12-25 读数；4,480 票；主榜 45 个模型"
    }
   ]
+ },
+ {
+  "id": "tencent-hunyuan--hy4-1-flash",
+  "name": "Hy4.1 flash",
+  "org": "腾讯混元",
+  "teamId": "tencent-hunyuan",
+  "category": "vision",
+  "released": "26-12-22",
+  "date": "26-12-22",
+  "evidence": [
+   "②"
+  ],
+  "headline": "220B MoE/12B 激活、1M 上下文，混元开源多模态 flash 档；MMMU-Pro 52.0（厂商自评）",
+  "verdict": "Hy4 家族的 cost-effective flash 档（12-22 开放权重，含 INT4 量化版），原生文本+图像输入、SigLIP2 视觉编码器。视觉读数均来自厂商自家 few-shot harness：MMMU-Pro Standard 10 opts 4-shot 52.0、OSWorld 2.1 任务成功率 74.9%（较 Hy4 flash +6.8），无第三方横评；引用时必须标「厂商自评」，不写成第三方结论。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 + 图像 → 文本；支持 computer use"
+   },
+   {
+    "label": "参数",
+    "value": "MoE 220B 总 / 12B 激活（64B Engram；512 专家选 16 + 1 共享专家）"
+   },
+   {
+    "label": "上下文",
+    "value": "1M tokens"
+   },
+   {
+    "label": "视觉编码器",
+    "value": "SigLIP2-So400m-Patch16-Res512，经 MLP projector 接入主干"
+   },
+   {
+    "label": "投机解码",
+    "value": "DFly2.1 五层草稿模型（0.85B，复用目标模型 KV cache 与稀疏索引）"
+   },
+   {
+    "label": "视觉读数（厂商自评 Base 档）",
+    "value": "MMMU-Pro Standard 10 opts 4-shot 52.0；SimpleVQA 48.5 / CVBench 83.4 / RealWorldQA 71.1 / TextVQA 73.4 / CountBenchQA 86.6"
+   },
+   {
+    "label": "电脑操作",
+    "value": "OSWorld 2.1 任务成功率 74.9%（较 Hy4 flash +6.8，厂商自评）"
+   },
+   {
+    "label": "许可",
+    "value": "Tencent Hy License（Apache 2.0 派生；MaaS 商业使用另有授权条款）"
+   },
+   {
+    "label": "开放",
+    "value": "开放权重（HF / ModelScope / AtomGit）；API 经腾讯云 TokenHub、WorkBuddy、元宝等，定价同 Hy4 flash"
+   }
+  ],
+  "benchmarks": [
+   {
+    "label": "MMMU-Pro（厂商自评，4-shot Standard 10 opts）",
+    "metric": "MMMU-Pro",
+    "value": "52.0%",
+    "date": "26-12-22",
+    "note": "厂商自家 harness、Base 档；Hy4 Base 59.6；不可与 AA 独立 MMMU-Pro 混"
+   },
+   {
+    "label": "OSWorld 2.1（厂商自评）",
+    "metric": "OSWorld 2.1 任务成功率",
+    "value": "74.9%",
+    "date": "26-12-22",
+    "note": "较 Hy4 flash +6.8；厂商 WorkBuddy harness，非第三方横评"
+   }
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "tencent/Hy4.1-flash",
+   "license": "other",
+   "licenseLink": "https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE",
+   "api": "腾讯云 TokenHub / WorkBuddy / 元宝",
+   "note": "开放权重，含 Hy4.1 flash-INT4 量化版；API 定价同 Hy4 flash"
+  },
+  "note": "AA 视频/图像/MMMU 榜当期无该模型行，不进位次排序；视觉分数均为厂商自评 Base 档。",
+  "tags": [
+   "MoE",
+   "1M 上下文",
+   "原生视觉",
+   "开放权重"
+  ],
+  "sources": [
+   {
+    "label": "Hugging Face",
+    "url": "https://huggingface.co/tencent/Hy4.1-flash"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+   },
+   {
+    "label": "ModelScope",
+    "url": "https://modelscope.cn/models/Tencent-Hunyuan/Hy4.1-flash"
+   }
+  ],
+  "links": [
+   {
+    "label": "官方模型卡",
+    "url": "https://huggingface.co/tencent/Hy4.1-flash"
+   }
+  ],
+  "fetched": "2026-12-26",
+  "assessed": true,
+  "baseline": false
  }
 ]
