@@ -27193,5 +27193,291 @@
   "fetched": "2026-12-26",
   "assessed": true,
   "baseline": false
+ },
+ {
+  "id": "anthropic--claude-opus-5-6",
+  "name": "Claude Opus 5.6",
+  "org": "Anthropic",
+  "teamId": "anthropic",
+  "category": "vision",
+  "released": "26-12-21",
+  "date": "26-12-21",
+  "tags": [
+   "闭源",
+   "多模态理解",
+   "长程 agent",
+   "1M 上下文"
+  ],
+  "sources": [
+   {
+    "label": "Anthropic 公告",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "label": "Claude 平台文档",
+    "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+   }
+  ],
+  "links": [
+   {
+    "label": "Anthropic 公告",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "label": "Claude 平台文档",
+    "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+   }
+  ],
+  "fetched": "2026-12-27",
+  "headline": "AA 通用第 1（65）；文本+图像输入，1M 上下文，闭源 API $4/$20",
+  "verdict": "Anthropic 26-12-21 发布的 Opus 继任旗舰，定位长程 agent 与知识工作，视觉是其中一环。输入仅文本+图像（无视频/音频），输出文本。MMMU-Pro 当期 27 行无该行，BenchCAD 2.1 91.4% 为官方自测口径，不能与第三方视觉榜分数横比；AA Intelligence Index 65 是通用智力指数，不参与视觉排名。",
+  "specs": [
+   {
+    "label": "输入",
+    "value": "文本 + 图像（无视频 / 音频）；输出文本"
+   },
+   {
+    "label": "上下文",
+    "value": "1M 输入 / 128K 输出"
+   },
+   {
+    "label": "视觉（官方自测）",
+    "value": "BenchCAD 2.1（with tools）91.4%；HealthBench Professional 76.7%"
+   },
+   {
+    "label": "通用",
+    "value": "AA Intelligence Index v5.1 65（max）；通用指数，非视觉"
+   },
+   {
+    "label": "价格",
+    "value": "$4 / $20 每百万 token（cache read $0.20；batch 五折）"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "Anthropic 官方未给 MMMU-Pro 视觉基准；公告表内 BenchCAD、HealthBench 为官方自测/AA raw 口径。知识截止 2026-10。",
+  "benchmarks": [
+   {
+    "label": "AA Intelligence Index v5.1（通用，非视觉）",
+    "metric": "AA Intelligence Index",
+    "value": "65（max）",
+    "date": "26-12-21",
+    "note": "第三方 AA 口径；通用指数，不参与视觉榜排名"
+   },
+   {
+    "label": "BenchCAD 2.1（with tools，厂商自评）",
+    "metric": "BenchCAD 2.1",
+    "value": "91.4%",
+    "date": "26-12-21",
+    "note": "官方公告自测口径；非第三方视觉榜"
+   },
+   {
+    "label": "HealthBench Professional（AA, raw，官方表）",
+    "metric": "HealthBench Professional",
+    "value": "76.7%",
+    "date": "26-12-21",
+    "note": "公告对比表口径"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "claude-opus-5-6",
+   "price": "$4 / $20 per 1M tokens",
+   "note": "全平台：Claude API / Amazon Bedrock / Google Cloud / Microsoft Foundry；知识截止 2026-10"
+  },
+  "baseline": false,
+  "assessed": true
+ },
+ {
+  "id": "anthropic--claude-sonnet-5-6",
+  "name": "Claude Sonnet 5.6",
+  "org": "Anthropic",
+  "teamId": "anthropic",
+  "category": "vision",
+  "released": "26-12-21",
+  "date": "26-12-21",
+  "tags": [
+   "闭源",
+   "多模态理解",
+   "1M 上下文",
+   "高速档"
+  ],
+  "sources": [
+   {
+    "label": "Anthropic 公告",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "label": "Claude 平台文档",
+    "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+   }
+  ],
+  "links": [
+   {
+    "label": "Anthropic 公告",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "label": "Claude 平台文档",
+    "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+   }
+  ],
+  "fetched": "2026-12-27",
+  "headline": "AA 通用 59；文本+图像输入，1M 上下文，闭源 API $2/$10，速度优先",
+  "verdict": "与 Opus 5.6 同批 26-12-21 发布，主打速度与智能平衡，输入文本+图像、输出文本。MMMU-Pro 当期无行；BenchCAD 82.0% 为官方自测；AA Index 59 为通用指数，不参与视觉排名。免费用户在 Claude 应用默认可用 Sonnet 5.6。",
+  "specs": [
+   {
+    "label": "输入",
+    "value": "文本 + 图像（无视频 / 音频）；输出文本"
+   },
+   {
+    "label": "上下文",
+    "value": "1M 输入 / 128K 输出"
+   },
+   {
+    "label": "视觉（官方自测）",
+    "value": "BenchCAD 2.1（with tools）82.0%；HealthBench Professional 76.1%"
+   },
+   {
+    "label": "通用",
+    "value": "AA Intelligence Index v5.1 59（max）；通用指数，非视觉"
+   },
+   {
+    "label": "价格",
+    "value": "$2 / $10 每百万 token（cache read $0.10；batch 五折）"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "官方未给 MMMU-Pro 视觉基准；公告表内 BenchCAD、HealthBench 为官方自测/AA raw 口径。知识截止 2026-10。",
+  "benchmarks": [
+   {
+    "label": "AA Intelligence Index v5.1（通用，非视觉）",
+    "metric": "AA Intelligence Index",
+    "value": "59（max）",
+    "date": "26-12-21",
+    "note": "第三方 AA 口径；通用指数，不参与视觉榜排名"
+   },
+   {
+    "label": "BenchCAD 2.1（with tools，厂商自评）",
+    "metric": "BenchCAD 2.1",
+    "value": "82.0%",
+    "date": "26-12-21",
+    "note": "官方公告自测口径；非第三方视觉榜"
+   },
+   {
+    "label": "HealthBench Professional（AA, raw，官方表）",
+    "metric": "HealthBench Professional",
+    "value": "76.1%",
+    "date": "26-12-21",
+    "note": "公告对比表口径"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "claude-sonnet-5-6",
+   "price": "$2 / $10 per 1M tokens",
+   "note": "免费用户在 Claude 应用默认可用；知识截止 2026-10"
+  },
+  "baseline": false,
+  "assessed": true
+ },
+ {
+  "id": "inclusionai--ling-3-3-flash",
+  "name": "Ling-3.3-flash",
+  "org": "inclusionAI",
+  "teamId": "inclusionai",
+  "category": "vision",
+  "released": "26-12-24",
+  "date": "26-12-24",
+  "tags": [
+   "开源",
+   "多模态理解",
+   "MoE",
+   "长上下文"
+  ],
+  "sources": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+   },
+   {
+    "label": "ModelScope",
+    "url": "https://modelscope.cn/models/inclusionAI/Ling-3.3-flash"
+   }
+  ],
+  "links": [
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+   }
+  ],
+  "fetched": "2026-12-27",
+  "headline": "560B MoE 多模态 VLM，1M 上下文，文本/图像/视频输入；AA 通用指数 41",
+  "verdict": "蚂蚁百灵原生多模态 MoE，与 Ling-3.2-flash 同规模的新一代，图像/视频/文本走同一 VLM 骨干。卡片读数除 AA Index 外均为厂商自评；AA 视觉榜（MMMU-Pro）当期无该行，不能与主力 VLM 按视觉分数横比。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "560B 总 / 25B 激活（512 路由专家 + 1 共享，激活 8）"
+   },
+   {
+    "label": "上下文",
+    "value": "1M tokens"
+   },
+   {
+    "label": "输入",
+    "value": "文本 / 图像 / 视频；输出文本"
+   },
+   {
+    "label": "厂商自评",
+    "value": "GDP.pdf 任务完成 38.0%；AA-Omniscience 准确率 34.0%（幻觉率 20.8%）；Terminal-Bench-Science 39.0%"
+   },
+   {
+    "label": "许可",
+    "value": "MIT"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "AA 视觉榜（MMMU-Pro）当期无该模型行；自评基准见官方模型卡。HF 仓创建于 2026-12-24。",
+  "benchmarks": [
+   {
+    "label": "AA Intelligence Index v5.1.1（通用，非视觉）",
+    "metric": "AA Intelligence Index",
+    "value": "41",
+    "date": "26-12-24",
+    "note": "第三方 AA 口径；通用指数，不参与视觉榜排名"
+   },
+   {
+    "label": "GDP.pdf（厂商自评）",
+    "metric": "GDP.pdf 任务完成率",
+    "value": "38.0%",
+    "date": "26-12-24",
+    "note": "官方模型卡自评口径；文档理解"
+   },
+   {
+    "label": "AA-Omniscience（厂商自评）",
+    "metric": "AA-Omniscience 准确率",
+    "value": "34.0%",
+    "date": "26-12-24",
+    "note": "幻觉率 20.8%（较 Ling-3.2-flash 降 40%）；官方自评"
+   }
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "inclusionAI/Ling-3.3-flash",
+   "license": "mit",
+   "downloads": 1283,
+   "note": "HF 权重开放，ModelScope 同发；API 经蚂蚁百灵 / 开放平台"
+  },
+  "repo": "inclusionAI/Ling-3.3-flash",
+  "license": "mit",
+  "downloads": 1283,
+  "likes": 316,
+  "baseline": false,
+  "assessed": true
  }
 ]
