@@ -27479,5 +27479,220 @@
   "likes": 316,
   "baseline": false,
   "assessed": true
+ },
+ {
+  "id": "inclusionai--agent-venus-125b-a6b",
+  "name": "Agent-Venus-125BA6B",
+  "org": "inclusionAI",
+  "teamId": "inclusionai",
+  "category": "vision",
+  "released": "26-12-22",
+  "date": "26-12-22",
+  "tags": [
+   "开源",
+   "多模态理解",
+   "MoE",
+   "Agent / 编码",
+   "桌面操作"
+  ],
+  "sources": [
+   {
+    "label": "HuggingFace 125BA6B",
+    "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B"
+   },
+   {
+    "label": "HuggingFace 35BA3B",
+    "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B"
+   },
+   {
+    "label": "技术报告 arXiv",
+    "url": "https://arxiv.org/abs/2612.39625"
+   },
+   {
+    "label": "项目页",
+    "url": "https://www.inclusion-ai.org/Agent-Venus/"
+   }
+  ],
+  "links": [
+   {
+    "label": "HuggingFace 125BA6B",
+    "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B"
+   }
+  ],
+  "fetched": "2026-12-28",
+  "headline": "125B/6B MoE 多模态 Agent，Apache 2.0；20 项能力均分 68.2，桌面/浏览器操作向，无第三方视觉榜行",
+  "verdict": "蚂蚁百灵 Venus Team 的多模态 MoE Agent 族，面向工具调用、文件、浏览器与桌面应用；主档 125BA6B（base Qwen3.8-Flash-Next，125B 总 / 6B 激活），同档 35BA3B（base Qwen4-35B-A3B，35B / 3B 激活）。视觉输入为屏幕截图、GUI 与浏览器页面，输出动作与文本。卡片读数除 AA Safety Index 外均为厂商自家 harness；AA MMMU-Pro 当期无该行，属 Agent/CUA 向，不能与生成式 VLM 按视觉分数横比。",
+  "specs": [
+   {
+    "label": "参数",
+    "value": "125BA6B：125B 总 / 6B 激活（base Qwen3.8-Flash-Next）；35BA3B：35B / 3B（base Qwen4-35B-A3B）"
+   },
+   {
+    "label": "上下文",
+    "value": "256K tokens（262144）"
+   },
+   {
+    "label": "输入 → 输出",
+    "value": "文本 / 图像 / 截图 / 浏览器页面 → 工具调用与文本"
+   },
+   {
+    "label": "能力均分（厂商自评，125B / 35B）",
+    "value": "20 项能力均分 68.2 / 64.3；VisBrowse 74.6 / 72.8；OSWorld-Verified 85.9 / 83.1；SaaS-Bench 81.5 / 76.9；WebArena-Verified 67.2 / 65.5"
+   },
+   {
+    "label": "安全（厂商自评）",
+    "value": "行为安全 10 项均分 85.6 / 81.6；AA Safety Index v1 Overall 77.9 / 75.8"
+   },
+   {
+    "label": "许可",
+    "value": "Apache-2.0 权重；vLLM 部署，配 19 个原生桌面工具（CUA Skill）"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "Agent/CUA 向，视觉输入为截图/GUI/浏览器；读数均为厂商自评 harness，AA 视觉榜（MMMU-Pro）当期无该行。35BA3B 为同族小档，不单独建条目。125BA6B 仓 HF 卡片声明 Apache-2.0，仓库元数据 license 字段标 other，以卡片 LICENSE 为准。",
+  "benchmarks": [
+   {
+    "label": "20 项能力均分（厂商自评）",
+    "metric": "Capability mean",
+    "value": "68.2（125B）/ 64.3（35B）",
+    "date": "26-12-22",
+    "note": "官方模型卡 20 项能力基准均分；同 harness 对比，非第三方横评"
+   },
+   {
+    "label": "OSWorld-Verified（厂商自评）",
+    "metric": "OSWorld-Verified",
+    "value": "85.9%（125B）/ 83.1%（35B）",
+    "date": "26-12-22",
+    "note": "桌面操作评测，官方自跑 harness"
+   },
+   {
+    "label": "VisBrowse（厂商自评）",
+    "metric": "VisBrowse",
+    "value": "74.6%（125B）/ 72.8%（35B）",
+    "date": "26-12-22",
+    "note": "浏览器浏览评测，官方自跑 harness"
+   },
+   {
+    "label": "AA Safety Index v1（第三方决策/安全榜）",
+    "metric": "AA Safety Index v1 Overall",
+    "value": "77.9（125B）/ 75.8（35B）",
+    "date": "26-12-22",
+    "note": "安全综合指数，非视觉能力排名"
+   }
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "inclusionAI/Agent-Venus-125BA6B",
+   "license": "apache-2.0",
+   "downloads": 3566,
+   "note": "Apache-2.0 权重开放（HF 两仓同发）；vLLM 部署；35BA3B 仓 downloads 5713、likes 161，125BA6B likes 133"
+  },
+  "repo": "inclusionAI/Agent-Venus-125BA6B",
+  "license": "apache-2.0",
+  "downloads": 3566,
+  "likes": 133,
+  "baseline": false,
+  "assessed": true
+ },
+ {
+  "id": "google-deepmind--gemini-decision-2",
+  "name": "Gemini Decision 2",
+  "org": "Google DeepMind",
+  "teamId": "google-deepmind",
+  "category": "vision",
+  "released": "26-12-15",
+  "date": "26-12-15",
+  "tags": [
+   "Preview",
+   "多模态理解",
+   "决策模型",
+   "256K 上下文",
+   "闭源 API"
+  ],
+  "sources": [
+   {
+    "label": "Google 官方博客",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+   },
+   {
+    "label": "Google Cloud 文档",
+    "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/decision"
+   }
+  ],
+  "links": [
+   {
+    "label": "Google 官方博客",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+   }
+  ],
+  "fetched": "2026-12-28",
+  "headline": "多模态决策模型，图/视频/PDF 输入返回概率；AA Decision Index 79 并列第一，256K",
+  "verdict": "Google DeepMind 的专用决策模型（gemini-decision-2），与逐词生成文本的模型不同：输入文本、图像、音频、视频或 PDF，连同固定问题一步返回各选项的校准概率（noul / choice / score），不生成输出 token。视觉定位是屏幕状态核验、视频帧打分与图像/视频判定；读数为官方决策 harness 口径，不与生成式 VLM 按视觉分数横比。当前 Preview，经 Gemini Decisions API 提供。",
+  "specs": [
+   {
+    "label": "输入 → 输出",
+    "value": "文本 / 图像 / 音频 / 视频 / PDF → 各选项概率（noul / choice / score），零生成 token"
+   },
+   {
+    "label": "上下文",
+    "value": "256K tokens（262144）"
+   },
+   {
+    "label": "价格 / 延迟",
+    "value": "$0.10 / 1M 输入，$0 输出；端到端延迟 120–170ms"
+   },
+   {
+    "label": "视觉读数（官方表 ②）",
+    "value": "MMMU-Pro 70.9%；Video-MME 83.7%；ImageLoc 85.9%；GlobalUnderstanding v2 84.0%；LongBench v2 64.0%；MMLU-Pro 79.0%"
+   },
+   {
+    "label": "开放",
+    "value": "Google AI Studio 与 Gemini for business 公共预览；Decisions API（gemini-decision-2）"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "判别式决策模型，不生成文本；视觉读数为官方决策 harness 口径，AA MMMU-Pro 独立 27 行当期无该行。前代 Gemini Decision 1（2026-11-11）本轮未单独建条。",
+  "benchmarks": [
+   {
+    "label": "AA Decision Index（第三方决策专用榜，非视觉排名）",
+    "metric": "AA Decision Index",
+    "value": "79（并列第一）",
+    "date": "26-12-15",
+    "note": "决策专用榜，不参与视觉位次排序；第三方 AA 口径"
+   },
+   {
+    "label": "MMMU-Pro（官方表 ②）",
+    "metric": "MMMU-Pro",
+    "value": "70.9%",
+    "date": "26-12-15",
+    "note": "官方对比表决策 harness 口径，非 AA 独立 27 行实测"
+   },
+   {
+    "label": "Video-MME（官方表 ②）",
+    "metric": "Video-MME",
+    "value": "83.7%",
+    "date": "26-12-15",
+    "note": "视频理解，官方自跑 harness"
+   },
+   {
+    "label": "ImageLoc（官方表 ②）",
+    "metric": "ImageLoc",
+    "value": "85.9%",
+    "date": "26-12-15",
+    "note": "图像定位，官方自跑 harness"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "gemini-decision-2",
+   "price": "$0.10 / 1M 输入，$0 输出",
+   "note": "Preview：Google AI Studio 与 Gemini for business 公共预览；Decisions API；无权重开放"
+  },
+  "baseline": false,
+  "assessed": true
  }
 ]
