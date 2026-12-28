@@ -2600,5 +2600,49 @@
     "url": "https://huggingface.co/collections/Sandflow/dust-6b1bbe646519381be3a9e4d9"
    }
   ]
+ },
+ {
+  "id": "hust-embodvis",
+  "name": "华中科技大学 Embodied Vision 组",
+  "nameEn": "HUST Embodied Vision (H-EmbodVis)",
+  "kind": "高校",
+  "region": "国内",
+  "focus": [
+   "3D 重建",
+   "空间推理"
+  ],
+  "note": "华中科技大学具身视觉组（GitHub H-EmbodVis），Uspace 流式空间推理与 3D 重建出自该组。",
+  "links": [
+   {
+    "label": "项目页",
+    "url": "https://h-embodvis.github.io/Uspace/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/H-EmbodVis/Uspace"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Catalan258/Uspace-4B"
+   }
+  ]
+ },
+ {
+  "id": "elorian",
+  "name": "Elorian",
+  "nameEn": "Elorian AI, Inc.",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "视觉推理",
+   "多模态理解"
+  ],
+  "note": "Palo Alto 视觉 AI 初创，前 Google DeepMind 团队创立，Nvidia 参投；Glimpse 为其首个模型。",
+  "links": [
+   {
+    "label": "官方博客",
+    "url": "https://elorian.ai/blog/introducing-glimpse"
+   }
+  ]
  }
 ]

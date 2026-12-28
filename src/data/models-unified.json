@@ -27694,5 +27694,179 @@
   },
   "baseline": false,
   "assessed": true
+ },
+ {
+  "id": "hust-embodvis--uspace-4b",
+  "name": "Uspace-4B",
+  "org": "华中科技大学 Embodied Vision 组",
+  "teamId": "hust-embodvis",
+  "category": "three-d",
+  "released": "26-12-24",
+  "date": "26-12-24",
+  "tags": [
+   "开源",
+   "3D 重建",
+   "空间推理",
+   "流式视频",
+   "深度估计"
+  ],
+  "sources": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.41456"
+   },
+   {
+    "label": "项目页",
+    "url": "https://h-embodvis.github.io/Uspace/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/H-EmbodVis/Uspace"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/Catalan258/Uspace-4B"
+   }
+  ],
+  "links": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.41456"
+   },
+   {
+    "label": "项目页",
+    "url": "https://h-embodvis.github.io/Uspace/"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/H-EmbodVis/Uspace"
+   },
+   {
+    "label": "HuggingFace 4B",
+    "url": "https://huggingface.co/Catalan258/Uspace-4B"
+   },
+   {
+    "label": "HuggingFace 9B",
+    "url": "https://huggingface.co/Catalan258/Uspace-9B"
+   }
+  ],
+  "fetched": "2026-12-29",
+  "headline": "流式视频单趟解码深度/位姿并答空间问题，Qwen3.5-4B + StreamLink，Apache-2.0 开源权重",
+  "verdict": "原生 MLLM 统一流式空间推理与 3D 重建：单次因果遍历输入视频，预测头从 MLLM 隐藏状态解码逐帧稠密深度与相机位姿，同源状态回答空间问题并自主判断应答时机；StreamLink 在视觉编码器前端加早期时序建模，把当前帧关联到历史帧。所列基准为论文在公开 benchmark 上的自跑对比口径，无第三方独立榜位次，引用时不要当成公开榜单成绩。",
+  "specs": [
+   {
+    "label": "输入 → 输出",
+    "value": "流式视频帧 → 逐帧稠密深度 + 相机位姿 + 空间问答文本"
+   },
+   {
+    "label": "基座",
+    "value": "Qwen3.5-4B（LoRA rank16 / alpha32 合并权重）+ StreamLink + DPT 深度头 / 相机头"
+   },
+   {
+    "label": "能力指标（论文自评）",
+    "value": "VSI-Bench 74.2（base Qwen3.5-4B 54.4，+19.8）；Co3Dv2 AUC@30 75.80；KITTI 视频深度 δ1 0.944；OST-Bench 65.9；Stream3D-Bench Avg 67.5 / ATA 96.1；MindCube-Tiny 88.8"
+   },
+   {
+    "label": "速度",
+    "value": "单张 H100 约 33ms/帧（含深度与位姿）"
+   },
+   {
+    "label": "开源",
+    "value": "代码 + 权重 Apache-2.0；基座 Qwen3.5-4B 同为 Apache-2.0"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "同族 Uspace-9B（base Qwen3.5-9B）：Co3Dv2 74.78、KITTI δ1 0.941、VSI-Bench 74.0、OST-Bench 66.3、Stream3D 67.2/ATA 96.1、MindCube-Tiny 92.5。HF 权重 12-08 上线，arXiv 26-12-24；自包含合并权重，加载无需另下基座；论文表为未合并 fp32 LoRA 结果，合并回 bf16 后差异最多到末位小数。",
+  "benchmarks": [
+   {
+    "label": "VSI-Bench（论文自评）",
+    "metric": "VSI-Bench",
+    "value": "74.2",
+    "date": "26-12-24",
+    "note": "公开基准论文自跑对比；Co3Dv2 AUC@30 75.80、KITTI δ1 0.944、OST-Bench 65.9、Stream3D 67.5/ATA 96.1、MindCube-Tiny 88.8；base Qwen3.5-4B 54.4"
+   }
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "Catalan258/Uspace-4B",
+   "license": "apache-2.0",
+   "downloads": 41,
+   "likes": 0,
+   "note": "同族 Uspace-9B 见 note；HF 权重 12-08 上线，arXiv 26-12-24"
+  },
+  "repo": "Catalan258/Uspace-4B",
+  "downloads": 41,
+  "likes": 0,
+  "license": "apache-2.0",
+  "baseline": false,
+  "assessed": true
+ },
+ {
+  "id": "elorian--glimpse",
+  "name": "Glimpse",
+  "org": "Elorian AI, Inc.",
+  "teamId": "elorian",
+  "category": "vision",
+  "released": "26-10-16",
+  "date": "26-10-16",
+  "tags": [
+   "Preview",
+   "视觉理解",
+   "视频理解",
+   "视觉推理",
+   "闭源 API"
+  ],
+  "sources": [
+   {
+    "label": "官方博客",
+    "url": "https://elorian.ai/blog/introducing-glimpse"
+   }
+  ],
+  "links": [
+   {
+    "label": "官方博客",
+    "url": "https://elorian.ai/blog/introducing-glimpse"
+   }
+  ],
+  "fetched": "2026-12-29",
+  "headline": "视觉思维 VLM，图像/视频输入在视觉表征上反复推敲后作答；闭源 API preview，厂商自评对比",
+  "verdict": "Elorian 首个模型，定位 visual thinking：不把图像转成文本再推理，而是在内部视觉表征上反复推敲、回到视觉证据后作答；图像/视频输入、文本输出，可编排写代码、改图、看视频等多模态子代理。全部读数为 Elorian 官方发布表自评对比（竞品 effort 设置不一，HSS 为其共发布基准），AA 当期无该行、不进位次排序。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "图像 / 视频输入 → 文本输出；可编排多模态子代理"
+   },
+   {
+    "label": "定价",
+    "value": "$0.60 / 1M 输入，$3.00 / 1M 输出（uncached）"
+   },
+   {
+    "label": "能力指标（厂商自评）",
+    "value": "WGO Bench 42.70、ERQA 83.75、CharXiv-R 92.90、UGC-VideoCap 82.66、FSC-147 83.36、E.T. Bench 63.55、Video-MME v2 56.68、TOMATO 93.60、BabyVision 95.36、DREAM-1K 76.04、CountQA 82.66、HSS 46.36"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "Palo Alto 初创，前 Google DeepMind 团队创立，Nvidia 参投；11 项自评对比 GPT-6 Astra / 6.1 Sol / Opus 5.5 / Gemini 3.8 Flash，无第三方独立榜位次；HSS 为其共发布基准。",
+  "benchmarks": [
+   {
+    "label": "WGO Bench（厂商自评）",
+    "metric": "WGO Bench",
+    "value": "42.70",
+    "date": "26-10-16",
+    "note": "官方表 11 项对比 GPT-6 Astra / 6.1 Sol / Opus 5.5 / Gemini 3.8 Flash；ERQA 83.75、CharXiv-R 92.90、UGC-VideoCap 82.66、FSC-147 83.36、E.T. Bench 63.55、Video-MME v2 56.68、TOMATO 93.60、BabyVision 95.36、DREAM-1K 76.04、CountQA 82.66、HSS 46.36"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "Glimpse",
+   "price": "$0.60 / 1M 输入，$3.00 / 1M 输出",
+   "note": "Research Preview；API 与 chat 界面注册（waitlist 邀请）；无开放权重，post-train 自未具名 open-weights 基座；HF 无仓库"
+  },
+  "baseline": false,
+  "assessed": true
  }
 ]
