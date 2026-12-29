@@ -27868,5 +27868,152 @@
   },
   "baseline": false,
   "assessed": true
+ },
+ {
+  "id": "openbmb--minicpm-o-5-5",
+  "name": "MiniCPM-o 5.5",
+  "org": "OpenBMB（面壁智能）",
+  "teamId": "modelbest",
+  "category": "vision",
+  "released": "26-12-28",
+  "date": "26-12-28",
+  "tags": [
+   "端侧全双工",
+   "omni-modal",
+   "视觉理解",
+   "视频理解",
+   "开源权重"
+  ],
+  "sources": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/OpenBMB/MiniCPM-o"
+   },
+   {
+    "label": "ModelScope",
+    "url": "https://modelscope.cn/models/OpenBMB/MiniCPM-o-5_5"
+   }
+  ],
+  "links": [
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/OpenBMB/MiniCPM-o"
+   },
+   {
+    "label": "ModelScope",
+    "url": "https://modelscope.cn/models/OpenBMB/MiniCPM-o-5_5"
+   }
+  ],
+  "fetched": "2026-12-30",
+  "headline": "35B-A3B 端侧全双工 omni-agent，视频/音频输入，Apache-2.0 开放权重；官方自评 AVG 70.7",
+  "verdict": "MiniCPM-o 5.5 是面壁智能开源的原生全双工 omni-modal agent：35B-A3B MoE，在统一时间线上并行视频/音频感知、语音生成、推理与工具调用，持续感知 live 视频与音频流，支持打断与后台委派。视觉语言读数来自官方公开报告与本地官方 API 评测（instruct 模式，厂商自评 harness），对比 MiniCPM-V 4.7 / Qwen3.5-Omni-Flash / Gemini 3.5 Flash-Lite；AA 当期无该行，不进第三方位次排序。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "视频 / 音频输入 → 语音 + 文本 / 工具调用输出"
+   },
+   {
+    "label": "规模",
+    "value": "35B-A3B MoE；LES 2.0 预填充专家调度"
+   },
+   {
+    "label": "部署",
+    "value": "BF16 / GGUF / GPTQ / AWQ；端侧 M4 iPad 可跑"
+   },
+   {
+    "label": "许可",
+    "value": "Apache-2.0"
+   },
+   {
+    "label": "能力指标（厂商自评）",
+    "value": "AVG 70.7；MMMU 80.3、MMMU-Pro 70.6、CharXiv Reasoning 75.8、OCRBench 90.8、Video-MME 76.4、LongVideoBench 69.1；Omni-StreamingEval 76.6、FDB v1.5 86.4、FDB v3 60.0"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "视觉/多模态基准为官方公开报告与本地官方 API 评测（instruct 模式）；对比 MiniCPM-V 4.7 35B-A3B、Qwen3.5-Omni-Flash、Gemini 3.5 Flash-Lite；无第三方独立榜位次。MMMU-Pro 为官方自家 harness，非 AA MMMU-Pro 独立实测。",
+  "benchmarks": [
+   {
+    "label": "MMMU（厂商自评）",
+    "metric": "MMMU",
+    "value": "80.3",
+    "date": "26-12-28",
+    "note": "instruct 模式，官方公开报告 + 本地官方 API 评测"
+   },
+   {
+    "label": "MMMU-Pro（厂商自评）",
+    "metric": "MMMU-Pro",
+    "value": "70.6",
+    "date": "26-12-28",
+    "note": "官方自家 harness，非 AA MMMU-Pro 独立实测；对比 MiniCPM-V 4.7 69.7"
+   },
+   {
+    "label": "CharXiv Reasoning（厂商自评）",
+    "metric": "CharXiv Reasoning",
+    "value": "75.8",
+    "date": "26-12-28"
+   },
+   {
+    "label": "OCRBench（厂商自评）",
+    "metric": "OCRBench",
+    "value": "90.8",
+    "date": "26-12-28"
+   },
+   {
+    "label": "Video-MME（w/o subs，厂商自评）",
+    "metric": "Video-MME",
+    "value": "76.4",
+    "date": "26-12-28"
+   },
+   {
+    "label": "LongVideoBench（厂商自评）",
+    "metric": "LongVideoBench",
+    "value": "69.1",
+    "date": "26-12-28"
+   },
+   {
+    "label": "Omni-StreamingEval（厂商自评）",
+    "metric": "Omni-StreamingEval",
+    "value": "76.6",
+    "date": "26-12-28",
+    "note": "全双工 omni-modal；对比 Doubao-Seed-Realtime-1.0 61.5"
+   },
+   {
+    "label": "FDB v1.5（厂商自评）",
+    "metric": "FDB v1.5",
+    "value": "86.4",
+    "date": "26-12-28",
+    "note": "对比 GPT-Live-1 80.1"
+   },
+   {
+    "label": "FDB v3（厂商自评）",
+    "metric": "FDB v3",
+    "value": "60.0",
+    "date": "26-12-28",
+    "note": "对比 Gemini 4 Live 59.0"
+   }
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "license": "apache-2.0",
+   "api": "modelbest 平台 Playground / API",
+   "note": "权重 BF16/GGUF/GPTQ/AWQ 开放；另有 VL-only DSpark 草稿档（不支持全双工）"
+  },
+  "repo": "openbmb/MiniCPM-o-5_5",
+  "license": "apache-2.0",
+  "downloads": 43,
+  "likes": 148,
+  "baseline": false,
+  "assessed": true
  }
 ]
