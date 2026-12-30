@@ -23171,11 +23171,11 @@
    "②"
   ],
   "headline": "AA 图生第 7（1156）、文生第 14（1149）：480B 总参，30 秒 1080p 音画",
-  "verdict": "正式版上榜就站进 I2V 头名区间：AA 图生第 7/46（1156，落后 Seedance 2.5 1158 两分）、文生第 14/45（1149），单段 30 秒原生 1080p 25fps，最多 20 个图像/视频/音频参考，支持时间轴切点与视频编辑。官方另称 AA Video Arena v2.1 四任务均分 1150.3（Preview 998.5），与榜位方向一致但仍是厂商引用；权重按系列路线会开源，480B 的还没上架，引用「已开源」要标版本。",
+  "verdict": "正式版上榜就站进 I2V 头名区间：AA 图生第 7/46（1156，落后 Seedance 2.5 1158 两分）、文生第 14/45（1149），单段 30 秒原生 1080p 25fps，最多 20 个图像/视频/音频参考，支持时间轴切点与视频编辑。官方另称 AA Video Arena v2.1 四任务均分 1150.3（Preview 998.5），与榜位方向一致但仍是厂商引用；26-12-28 权重与推理代码已放出（482B，HF sand-ai/MAGI-2 + GitHub SandAI-org/MAGI-2），但许可换成 MAGI Model Community License v1.0（非商用免费，商业与企业内部评测均需书面授权），开源权重版直接输出 540p/720p；Preview 仍是 Apache-2.0，引用「已开源」要标版本与许可。",
   "specs": [
    {
     "label": "参数",
-    "value": "480B 总参、约 28B 激活；预训练 4T token（Preview 为 114B / 6B / 约 1.3T）"
+    "value": "480B 总参、约 28B 激活；预训练 4T token（Preview 为 114B / 6B / 约 1.3T）；HF 开源权重卡口径 482B / 约 27B 激活"
    },
    {
     "label": "输入",
@@ -23184,6 +23184,10 @@
    {
     "label": "输出",
     "value": "单段最长 30 秒、1080p 25fps、原生音画同出"
+   },
+   {
+    "label": "开源权重",
+    "value": "2026-12-28 放出（HF sand-ai/MAGI-2，约 965GB bf16；推理代码 GitHub SandAI-org/MAGI-2）；权重版直接输出 540p / 720p、25 或 12.5fps、立体声 44.1kHz、16 步采样；需 8 卡每卡约 240GB（80/140GB 卡装不下）"
    },
    {
     "label": "控制",
@@ -23229,13 +23233,13 @@
    "weights": "open",
    "api": "Sand.ai API Platform（官网申请）；另有第三方平台免费体验（媒体口径）",
    "price": "约 ¥0.5 / 秒（1080p，媒体报道；未在官方页核到价目）",
-   "note": "MAGI 系列走开源路线：Preview 已放权重与推理代码（Apache-2.0），480B 正式版的权重官方称随后开源并随技术报告发布；截至 26-11-25 HF 只有 Preview，引用「已开源」时要标版本"
+   "note": "2026-12-28 放版权重与推理代码（HF sand-ai/MAGI-2、GitHub SandAI-org/MAGI-2），适用 MAGI Model Community License v1.0：非商用免费，商业用途与企业内部评测均需另行书面授权，未经许可不得用其蒸馏其他模型。Preview 仍为 Apache-2.0。托管版为 1080p 30 秒，开源权重版直接出 540p/720p。"
   },
   "tags": [
    "480B MoE",
    "30 秒 1080p 音画",
    "多模态参考 ≤20",
-   "开源路线（权重随技术报告）"
+   "社区许可开源权重（非商用）"
   ],
   "sources": [
    {
@@ -23245,16 +23249,38 @@
    {
     "label": "Sand.ai 官网",
     "url": "https://sand.ai/"
+   },
+   {
+    "label": "HuggingFace（MAGI-2 权重）",
+    "url": "https://huggingface.co/sand-ai/MAGI-2"
+   },
+   {
+    "label": "GitHub（推理代码）",
+    "url": "https://github.com/SandAI-org/MAGI-2"
    }
   ],
   "links": [
    {
     "label": "Sand.ai 官方博客（MAGI-2）",
     "url": "https://sand.ai/blog/magi-2"
+   },
+   {
+    "label": "HuggingFace 权重",
+    "url": "https://huggingface.co/sand-ai/MAGI-2"
+   },
+   {
+    "label": "GitHub 推理代码",
+    "url": "https://github.com/SandAI-org/MAGI-2"
    }
   ],
-  "fetched": "2026-12-25",
-  "assessed": true
+  "fetched": "2026-12-30",
+  "assessed": true,
+  "repo": "sand-ai/MAGI-2",
+  "license": "magi-model-community-license",
+  "licenseLink": "https://huggingface.co/sand-ai/MAGI-2/blob/main/LICENSE",
+  "downloads": 80,
+  "likes": 542,
+  "note": "26-12-28 开源：HF 模型卡写 482B 总参 / 约 27B 激活，发布稿写 480B / 约 28B，两处口径并存；许可为社区许可（非商用免费），不是 Preview 的 Apache-2.0。AA 读数仍为 26-12-25 快照。"
  },
  {
   "id": "inclusionai--ming-image-0-2-design",
@@ -28130,6 +28156,82 @@
    "weights": "closed",
    "note": "SeedWorld 1.0 Preview 仅面向受邀企业合作伙伴，候补名单申请；权重 / API 未公开"
   },
+  "baseline": false,
+  "kind": null,
+  "variants": 1,
+  "assessed": true
+ },
+ {
+  "id": "sandai--magi-2-5",
+  "name": "MAGI-2.5",
+  "org": "Sand.ai",
+  "teamId": "sandai",
+  "category": "video-gen",
+  "released": "26-12-28",
+  "date": "26-12-28",
+  "evidence": [
+   "③"
+  ],
+  "headline": "官方通稿：单次 30 秒原生 1080p 音画，多模态参考、精准编辑、自主运镜",
+  "verdict": "MAGI-2 之后的下一代视频模型，Sand.ai 官网列为 New Model：官方主打高精度指令遵循、复杂构图、时空一致性与长视频稳定，单次最长 30 秒原生 1080p 有声视频，支持多模态参考、精准编辑与自主运镜规划。目前只有官方产品文案与样片，没有公开 benchmark 表，AA 也无该行；Higgsfield 自营 Video Arena 上虽有它的行，但平台即发行方、票数尚少，不作第三方榜引用。闭源托管：12-28 上线（Higgsfield 首发），Sand.ai 官网导流到官方合作伙伴 VidMuse；未见权重或独立 API 发布。",
+  "specs": [
+   {
+    "label": "模态输入",
+    "value": "文本 + 多模态参考（官方通稿未给参考素材上限）"
+   },
+   {
+    "label": "模态输出",
+    "value": "单次最长 30 秒原生 1080p 有声视频（对白 / 音效 / 音乐，官方文案口径）"
+   },
+   {
+    "label": "主要能力",
+    "value": "高精度指令遵循、复杂构图、时空一致性、长视频稳定；多模态参考、精准编辑、自主运镜规划（官方文案）"
+   },
+   {
+    "label": "参数 / 规格",
+    "value": "未公开（参数量、帧率、许可均无公开口径）"
+   },
+   {
+    "label": "能力指标",
+    "value": "无第三方或量化读数：AA 尚无该行，官方未给 benchmark 表"
+   },
+   {
+    "label": "获取",
+    "value": "闭源托管：12-28 上线 Higgsfield；Sand.ai 官网导流至 VidMuse（官方合作伙伴）；权重 / API 未见发布"
+   }
+  ],
+  "note": "证据只有官方产品通稿与样片，按 ③ 记方向不记分数；Higgsfield 自营 Video Arena 的位次来自发行方平台、票数尚少，不进 benchmarks；AA 上榜后再补 ① 读数。时长与分辨率是官方文案口径，未见独立复测。",
+  "availability": {
+   "weights": "closed",
+   "note": "闭源托管，Higgsfield 与 VidMuse 使用；权重未开放"
+  },
+  "tags": [
+   "30 秒 1080p 音画",
+   "多模态参考",
+   "精准编辑",
+   "闭源托管"
+  ],
+  "sources": [
+   {
+    "label": "Sand.ai 官网（Introducing MAGI-2.5）",
+    "url": "https://sand.ai/"
+   },
+   {
+    "label": "VidMuse MAGI-2.5 页",
+    "url": "https://vidmuse.ai/en/magi-2.5"
+   }
+  ],
+  "links": [
+   {
+    "label": "Sand.ai 官网",
+    "url": "https://sand.ai/"
+   },
+   {
+    "label": "VidMuse MAGI-2.5",
+    "url": "https://vidmuse.ai/en/magi-2.5"
+   }
+  ],
+  "fetched": "2026-12-30",
   "baseline": false,
   "kind": null,
   "variants": 1,
