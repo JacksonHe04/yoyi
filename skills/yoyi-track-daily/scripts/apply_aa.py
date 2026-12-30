@@ -97,6 +97,7 @@ IMAGE_ROWS = {
     "alibaba--qwen-image-2-1": ("Qwen-Image-2.1", "Qwen-Image-2.1"),
     "alibaba--qwen-image-edit": (None, "Qwen Image Edit"),
     "alibaba--qwen-image-3-0": ("Qwen-Image-3.0", "Qwen-Image-3.0"),
+    "alibaba--qwen-image-3-5": ("Qwen-Image-3.5", "Qwen-Image-3.5"),
     "tencent-hunyuan--hunyuanimage-3-0": (
         "HunyuanImage 3.0 Instruct",
         "HunyuanImage 3.0 Instruct",

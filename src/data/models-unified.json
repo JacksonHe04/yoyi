@@ -28236,5 +28236,103 @@
   "kind": null,
   "variants": 1,
   "assessed": true
+ },
+ {
+  "id": "alibaba--qwen-image-3-5",
+  "name": "Qwen-Image-3.5",
+  "org": "Alibaba",
+  "teamId": "alibaba",
+  "category": "image-gen",
+  "date": "26-12-30",
+  "released": "26-12-30",
+  "evidence": [
+   "①",
+   "②"
+  ],
+  "headline": "AA 文生图 1190（#8/88）、编辑 1197（#5/63），$12/千张",
+  "verdict": "千问图像第三代之后的 3.5 版，AA 文生图第 8（1190）、图像编辑第 5（1197），两榜都进了前八，比 Qwen-Image-3.0 的 1078 / 1070 高 112–127 Elo。官方口径的 100+ 轮多轮编辑、最多 10 张参考图、RGBA 透明通道、数十种语言文字与 agent mode 联网检索均为厂商自评，第三方目前只有 AA Elo 名次。闭源，仅经阿里云百炼 / QwenCloud API 提供。",
+  "specs": [
+   {
+    "label": "榜单",
+    "value": "AA 文生图 #8/88（1190，名次区间 7–11）、AA 图像编辑 #5/63（1197，名次区间 3–7），26-12-31 读数"
+   },
+   {
+    "label": "能力指标（厂商自评）",
+    "value": "最多 10 张参考图、100+ 轮编辑、RGBA 透明通道、数十种语言文字渲染、agent mode 联网检索（官方博客口径）"
+   },
+   {
+    "label": "发布",
+    "value": "Qwen 官方博客 2026-12-30"
+   },
+   {
+    "label": "价格",
+    "value": "$12 / 千张（约 $0.012/张，AA 榜面口径）"
+   },
+   {
+    "label": "获取",
+    "value": "闭源，阿里云百炼 / Model Studio 与 QwenCloud API"
+   }
+  ],
+  "benchmarks": [
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 文生图",
+    "rank": 8,
+    "total": 88,
+    "score": "1190",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；6,103 票；名次区间 7–11"
+   },
+   {
+    "evalId": "aa-image-arena",
+    "label": "AA 图像编辑",
+    "rank": 5,
+    "total": 63,
+    "score": "1197",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；6,016 票；名次区间 3–7"
+   }
+  ],
+  "note": "收录理由：官方博客 26-12-30 发布，AA 两榜当日已单列，按 ①② 收录。厂商口径的 100+ 轮编辑、10 张参考图、RGBA、agent mode 等未经第三方复测，勿与 Elo 混合引用。",
+  "links": [
+   {
+    "label": "AA 文生图榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   },
+   {
+    "label": "AA 图像编辑榜",
+    "url": "https://artificialanalysis.ai/image/leaderboard/image-editing"
+   },
+   {
+    "label": "官方博客",
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Qwen 官方博客",
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+   },
+   {
+    "label": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "api": "Qwen-Image-3.5（阿里云百炼 / QwenCloud API）",
+   "price": "约 $0.012/张（$12/千张）",
+   "note": "仅云端 API，权重未开放"
+  },
+  "tags": [
+   "文生图",
+   "图像编辑",
+   "多参考图",
+   "透明通道"
+  ],
+  "fetched": "2026-12-31",
+  "assessed": true,
+  "baseline": false,
+  "kind": null
  }
 ]
