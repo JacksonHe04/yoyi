@@ -28015,5 +28015,124 @@
   "likes": 148,
   "baseline": false,
   "assessed": true
+ },
+ {
+  "id": "bytedance--seedworld",
+  "name": "SeedWorld",
+  "org": "字节跳动 Seed",
+  "teamId": "bytedance",
+  "category": "realtime",
+  "released": "26-12-29",
+  "date": "26-12-29",
+  "tags": [
+   "世界模型",
+   "Programmable WM",
+   "实时交互",
+   "原生音频"
+  ],
+  "sources": [
+   {
+    "label": "官方博客",
+    "url": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83"
+   },
+   {
+    "label": "模型页",
+    "url": "https://seed.bytedance.com/seedworld"
+   }
+  ],
+  "links": [
+   {
+    "label": "官方博客（中）",
+    "url": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83"
+   },
+   {
+    "label": "模型页",
+    "url": "https://seed.bytedance.com/seedworld"
+   }
+  ],
+  "fetched": "2026-12-30",
+  "headline": "五项世界模型基准厂商自评均超前最佳：WBench 87.64、Physics-IQ Verified 61.00",
+  "verdict": "字节 Seed 的世界模型，卖点是 Programmable World Model：把空间布局、物体运动、相机轨迹和事件逻辑做成可编程对象，与真实感生成解耦再重组——控制走键盘/鼠标/自然语言/拖拽轨迹/Coding Agent，真实感走生成模型。交互中保持物理（重力/惯性/碰撞）、记忆与视听（环境声、对白、音乐）一致，支持新视角、子弹时间、流式视频与类 3D 引擎渲染，并用于 VLA 策略的仿真 RL。5 项公开基准全部为厂商自报（数据截至 26-12-15，未公开 harness 细节），无第三方独立榜位次，引用须带「厂商自评」；开放仅为受邀企业合作伙伴 + 候补名单。",
+  "specs": [
+   {
+    "label": "模态输入",
+    "value": "文本提示 / 图像 / 视频 / 草图 / 3D 几何体；控制信号含键盘、鼠标、自然语言、拖拽轨迹、Coding Agent"
+   },
+   {
+    "label": "模态输出",
+    "value": "交互式世界视频 + 原生同步音频（环境声、对白、音乐）"
+   },
+   {
+    "label": "主要能力",
+    "value": "4D 世界构建、新视角生成、子弹时间、时间/事件/声音可编程、交互中物理与长时记忆一致、流式视频、类 3D 引擎渲染"
+   },
+   {
+    "label": "能力指标（厂商自评）",
+    "value": "WBench 87.64、Physics-IQ Verified 61.00、Camera Movement 1612、AV-Phys Bench 82.46%、SANA-WM-Bench 83.01，五项均超前最佳（数据截至 26-12-15）"
+   },
+   {
+    "label": "参数 / 规格",
+    "value": "未公开（模型结构、参数量、分辨率、帧率均未口径化）"
+   },
+   {
+    "label": "机器人仿真（厂商自评）",
+    "value": "适配后的 SeedWorld 在 5 个 VLA 策略真机轨迹上预测成功率与真机实测接近；RL 训练算力 1X→64X，真机任务成功率稳步提升"
+   },
+   {
+    "label": "获取",
+    "value": "SeedWorld 1.0 Preview，面向受邀企业合作伙伴，候补名单申请；权重 / API 未公开"
+   }
+  ],
+  "evidence": [
+   "②"
+  ],
+  "note": "收录理由：官方博客与模型页发布（26-12-29），预览版按口径收录。五项基准为厂商自跑自报，未说明对话/评审设置，勿与第三方榜混写；开放范围是受邀企业候补名单，不等于通用可用。",
+  "benchmarks": [
+   {
+    "evalId": "wbench",
+    "label": "WBench（厂商自评）",
+    "metric": "WBench",
+    "value": "87.64",
+    "date": "26-12-29",
+    "note": "厂商自评，前最佳 MiracleVision-World 85.68；数据截至 26-12-15"
+   },
+   {
+    "evalId": "physics-iq-verified",
+    "label": "Physics-IQ Verified（厂商自评）",
+    "metric": "Physics-IQ Verified",
+    "value": "61.00",
+    "date": "26-12-29",
+    "note": "厂商自评，前最佳 Cosmos3-Super 55.10；数据截至 26-12-15"
+   },
+   {
+    "label": "Camera Movement（厂商自评）",
+    "metric": "Camera Movement",
+    "value": "1612",
+    "date": "26-12-29",
+    "note": "Human preference Elo，前最佳 Atlas 1434；数据截至 26-12-15"
+   },
+   {
+    "label": "AV-Phys Bench（厂商自评）",
+    "metric": "AV-Phys Bench",
+    "value": "82.46%",
+    "date": "26-12-29",
+    "note": "厂商自评，前最佳 Seedance 2.5 63.43%；数据截至 26-12-15"
+   },
+   {
+    "label": "SANA-WM-Bench（厂商自评）",
+    "metric": "SANA-WM-Bench",
+    "value": "83.01",
+    "date": "26-12-29",
+    "note": "长时模拟，前最佳 LingBot-World 81.86；数据截至 26-12-15"
+   }
+  ],
+  "availability": {
+   "weights": "closed",
+   "note": "SeedWorld 1.0 Preview 仅面向受邀企业合作伙伴，候补名单申请；权重 / API 未公开"
+  },
+  "baseline": false,
+  "kind": null,
+  "variants": 1,
+  "assessed": true
  }
 ]
