@@ -20,16 +20,16 @@
     "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "checkedAt": "26-10-28",
   "licenseSource": "huggingface",
   "licenseLink": "LICENSE.md",
-  "headline": "AA 文生图 1037（#35/87）、编辑 1063（#40/62）；同门满血版 1116 / 1120 领先",
+  "headline": "AA 文生图 1037（#36/88）、编辑 1064（#41/63）；同门满血版 1116 / 1120 领先",
   "verdict": "BFL 最新一代的开放权重小尺寸版，进 AA 主榜就站到中上游，是当前最强的可下载 FLUX 之一。但与同门满血版 FLUX 3 Image 差 51–74 Elo（1116 / 1120），且许可证不是 Apache（HF 标 other），「开放」的商用边界要单独核。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 1037（#35/87）；AA 编辑 1063（#40/62）；同门 FLUX 3 Image 1116 / 1120（26-11-13）"
+    "value": "AA 文生图 1037（#36/88）；AA 编辑 1064（#41/63）；同门 FLUX 3 Image 1116 / 1120（26-11-13）"
    },
    {
     "label": "时间",
@@ -63,20 +63,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 35,
-    "total": 87,
+    "rank": 36,
+    "total": 88,
     "score": "1037",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；6,852 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；6,852 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 40,
-    "total": 62,
-    "score": "1063",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,005 票"
+    "rank": 41,
+    "total": 63,
+    "score": "1064",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,099 票"
    }
   ]
  },
@@ -99,14 +99,14 @@
     "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "licenseSource": "huggingface",
-  "headline": "AA 文生图 935（#80/87）",
-  "verdict": "AA 主榜读数条目：AA 文生图 935（#80/87）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "AA 文生图 935（#81/88）",
+  "verdict": "AA 主榜读数条目：AA 文生图 935（#81/88）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #80/87（935），26-12-25 读数"
+    "value": "AA 文生图 #81/88（935），26-12-31 读数"
    },
    {
     "label": "参数",
@@ -148,11 +148,11 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 80,
-    "total": 87,
+    "rank": 81,
+    "total": 88,
     "score": "935",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；9,842 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；9,842 票"
    }
   ]
  },
@@ -177,10 +177,10 @@
     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "licenseSource": "huggingface",
-  "headline": "AA 文生图 835（#85/87）、编辑 935（#62/62）；4B 小模型的编辑强于出图",
-  "verdict": "典型的能力错位：4B 小模型在编辑上还能咬住中游（934，#62/62），纯文生图只有 835（#85/87）。选它当编辑骨架、别当生成底座；9B 支（932 / 1014）明显更强。",
+  "headline": "AA 文生图 835（#86/88）、编辑 935（#63/63）；4B 小模型的编辑强于出图",
+  "verdict": "典型的能力错位：4B 小模型在编辑上还能咬住中游（934，#63/63），纯文生图只有 835（#86/88）。选它当编辑骨架、别当生成底座；9B 支（932 / 1014）明显更强。",
   "specs": [
    {
     "label": "参数",
@@ -188,7 +188,7 @@
    },
    {
     "label": "榜单",
-    "value": "AA 文生图 4B 835（#85/87）、编辑 935（#62/62）；9B 支 932 / 1014（26-11-13）"
+    "value": "AA 文生图 4B 835（#86/88）、编辑 935（#63/63）；9B 支 932 / 1014（26-11-13）"
    },
    {
     "label": "体量",
@@ -218,20 +218,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 85,
-    "total": 87,
+    "rank": 86,
+    "total": 88,
     "score": "835",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；8,119 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；8,119 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 62,
-    "total": 62,
+    "rank": 63,
+    "total": 63,
     "score": "935",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；5,670 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；5,772 票"
    }
   ]
  },
@@ -256,7 +256,7 @@
     "url": "https://huggingface.co/Qwen/Qwen-Image-Edit-2509"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "licenseSource": "huggingface",
   "headline": "AA 图像编辑 962（#71/90）；HF 50.5 万下载（Apache-2.0）",
   "verdict": "AA 主榜给了独立行（962，#71/90），比 2511（992）低 30 Elo——月度版本号没有被折叠。下载量高说明社区在用，但用量不等于能力。",
@@ -312,14 +312,14 @@
     "url": "https://huggingface.co/black-forest-labs/FLUX.2-dev"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "licenseSource": "huggingface",
-  "headline": "AA 文生图 1000（#58/87）、AA 图像编辑 1000（#57/62）",
-  "verdict": "AA 主榜读数条目：AA 文生图 1000（#58/87）、AA 图像编辑 1000（#57/62）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "AA 文生图 1000（#59/88）、AA 图像编辑 1000（#58/63）",
+  "verdict": "AA 主榜读数条目：AA 文生图 1000（#59/88）、AA 图像编辑 1000（#58/63）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #58/87（1000）；AA 图像编辑 #57/62（1000），26-12-25 读数"
+    "value": "AA 文生图 #59/88（1000）；AA 图像编辑 #58/63（1000），26-12-31 读数"
    },
    {
     "label": "许可",
@@ -349,20 +349,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 58,
-    "total": 87,
+    "rank": 59,
+    "total": 88,
     "score": "1000",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；19,737 票；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；19,737 票；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 57,
-    "total": 62,
+    "rank": 58,
+    "total": 63,
     "score": "1000",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；10,992 票；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；11,095 票；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测；1000 为 AA 锚点常数，非实测"
    }
   ]
  },
@@ -387,7 +387,7 @@
     "url": "https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "licenseSource": "huggingface",
   "licenseLink": "LICENSE.md",
   "headline": "AA 编辑 885（#83/90）；HF 33.4 万下载 / 2922 likes",
@@ -438,10 +438,10 @@
     "url": "https://huggingface.co/Qwen/Qwen-Image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "licenseSource": "huggingface",
-  "headline": "AA 文生图 910（#84/87）；同族最新 Qwen-Image-3.0 1074",
-  "verdict": "2025-08 的开源标杆，如今在自家产品线里已被 Qwen-Image-2.1/3.0 全面取代：AA 主榜 #84/87（910）。机制值得记：MMDiT 双流 + 中文文字渲染是国产开源第一次在文字维度追平闭源。",
+  "headline": "AA 文生图 910（#85/88）；同族最新 Qwen-Image-3.0 1078",
+  "verdict": "2025-08 的开源标杆，如今在自家产品线里已被 Qwen-Image-2.1/3.0 全面取代：AA 主榜 #85/88（910）。机制值得记：MMDiT 双流 + 中文文字渲染是国产开源第一次在文字维度追平闭源。",
   "specs": [
    {
     "label": "参数",
@@ -449,7 +449,7 @@
    },
    {
     "label": "榜单",
-    "value": "AA 文生图 910（#84/87）；同族 Qwen-Image-3.0 1074、2.1 1046（26-11-13）"
+    "value": "AA 文生图 910（#85/88）；同族 Qwen-Image-3.0 1074、2.1 1046（26-11-13）"
    },
    {
     "label": "开源",
@@ -479,11 +479,11 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 84,
-    "total": 87,
+    "rank": 85,
+    "total": 88,
     "score": "910",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；4,027 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；4,027 票"
    }
   ]
  },
@@ -508,7 +508,7 @@
     "url": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "licenseSource": "huggingface",
   "headline": "AA 编辑 992（#65/90）；2509 为 962、初代 Edit 882",
   "verdict": "Qwen 开源编辑的最新一版：AA 主榜 #65/90（992），比 2509 高 30、比初代 Edit 高 110，但落后 FLUX.2 [dev]（1000）与 HunyuanImage 3.0 Instruct（1062）。同族里它仍是编辑能力最强的一支。",
@@ -566,15 +566,15 @@
     "url": "https://huggingface.co/Qwen/Qwen-Image-2.1"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "licenseSource": "huggingface",
   "licenseLink": "LICENSE",
-  "headline": "AA 文生图 1046（#33/87）、AA 图像编辑 1084（#35/62）",
-  "verdict": "开源侧的主力，但许可只允许研究与评估，不是「免费可商用」。AA 两榜 #34 / #36；与闭源头部（GPT Image 2.6 Sunburst 1266 / 1211）差约 129–220 Elo。",
+  "headline": "AA 文生图 1046（#34/88）、AA 图像编辑 1082（#36/63）",
+  "verdict": "开源侧的主力，但许可只允许研究与评估，不是「免费可商用」。AA 两榜 #34 / #36；与闭源头部（GPT Image 2.6 Sunburst 1265 / 1214）差约 132–219 Elo。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #33/87（1046）；AA 图像编辑 #35/62（1084），26-12-25 读数"
+    "value": "AA 文生图 #34/88（1046）；AA 图像编辑 #36/63（1082），26-12-31 读数"
    },
    {
     "label": "许可",
@@ -584,7 +584,7 @@
   "evidence": [
    "①"
   ],
-  "note": "AA 主榜已给独立行（26-11-11 文生图 #23、编辑 #26）；旧说法「各榜只给分档、不记名次」不再适用。 档位分行：Pro 文生图 #32/87（1057）、编辑 #40/90（1068）；Turbo 文生图 #42/87（1025）、编辑 #45/90（1059）；主行取无后缀 Qwen-Image-2.1（文生 #34 / 编辑 #36），均为 26-12-25 读数。",
+  "note": "AA 主榜已给独立行（26-11-11 文生图 #23、编辑 #26）；旧说法「各榜只给分档、不记名次」不再适用。 档位分行：Pro 文生图 #33/88（1057）、编辑 #40/63（1069）；Turbo 文生图 #43/88（1025）、编辑 #43/63（1060）；主行取无后缀 Qwen-Image-2.1（文生 #34 / 编辑 #36），均为 26-12-31 读数。",
   "availability": {
    "weights": "open",
    "repo": "Qwen/Qwen-Image-2.1",
@@ -605,20 +605,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 33,
-    "total": 87,
+    "rank": 34,
+    "total": 88,
     "score": "1046",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,390 票；Pro 档见榜上 Qwen-Image-2.1-Pro 行"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,390 票；Pro 档见榜上 Qwen-Image-2.1-Pro 行"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 35,
-    "total": 62,
-    "score": "1084",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；8,442 票；Pro 档见榜上 Qwen-Image-2.1-Pro 行"
+    "rank": 36,
+    "total": 63,
+    "score": "1082",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；8,538 票；Pro 档见榜上 Qwen-Image-2.1-Pro 行"
    }
   ]
  },
@@ -694,7 +694,7 @@
     "url": "https://huggingface.co/Qwen/Qwen-Image-Edit"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "licenseSource": "huggingface",
   "headline": "AA 编辑 882（#84/90）；2511 为 993",
   "verdict": "初代开源编辑模型，票数最高、采用度最广，但在 AA 主榜已被自家 2511 拉开 111 Elo（882 vs 993），属「能用但别拿来对标」。",
@@ -1008,17 +1008,17 @@
     "url": "https://gemini.google/"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "checkedAt": "26-10-28",
   "arch": [
    "Diffusion"
   ],
-  "headline": "AA 文生图 1169（#12/87）、编辑 1150（#14/90），$33.6/千张",
-  "verdict": "稳定第一梯队，不是有争议的第一：文生图第 11、编辑第 14。真正的问题是价格只要前代一半。",
+  "headline": "AA 文生图 1169（#13/88）、编辑 1151（#16/63），$33.6/千张",
+  "verdict": "稳定第一梯队，不是有争议的第一：文生图第 13、编辑第 16。真正的问题是价格只要前代一半。",
   "specs": [
    {
     "label": "能力指标",
-    "value": "AA T2I #11 1171；编辑 #14 1150；比自家前代 Nano Banana 2 高 24–27 Elo（26-12-11）"
+    "value": "AA T2I #13/88 1169；编辑 #16/63 1151；比自家前代 Nano Banana 2 高 23 Elo（26-12-31）"
    },
    {
     "label": "价格",
@@ -1052,20 +1052,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 12,
-    "total": 87,
+    "rank": 13,
+    "total": 88,
     "score": "1169",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,831 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,831 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 15,
-    "total": 62,
-    "score": "1150",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；8,949 票"
+    "rank": 16,
+    "total": 63,
+    "score": "1151",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；9,050 票"
    }
   ]
  },
@@ -1075,7 +1075,7 @@
   "license": null,
   "repo": null,
   "variants": 1,
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "id": "bytedance--seedream-5-0-pro",
   "name": "Seedream 5.0 Pro",
   "org": "字节跳动",
@@ -1097,12 +1097,12 @@
    "Diffusion",
    "DiT"
   ],
-  "headline": "AA 文生图 1105（#26/87）、编辑 1138（#17/90）；单价低、票数多",
-  "verdict": "性价比路线：编辑第 17/90（1138）、文生图中游（#23/117，1104），票数都在 1.1 万以上，说明是用出来的读数。",
+  "headline": "AA 文生图 1105（#27/88）、编辑 1139（#19/63）；单价低、票数多",
+  "verdict": "性价比路线：编辑第 19/63（1139）、文生图中游（#27/88，1105），票数都在 1.1 万以上，说明是用出来的读数。",
   "specs": [
    {
     "label": "能力指标",
-    "value": "AA 文生图 1105（#26/87）；AA 编辑 1138（#17/90），26-12-19 读数"
+    "value": "AA 文生图 1105（#27/88）；AA 编辑 1139（#19/63），26-12-31 读数"
    },
    {
     "label": "强项",
@@ -1126,20 +1126,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 26,
-    "total": 87,
+    "rank": 27,
+    "total": 88,
     "score": "1105",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；13,320 票；Lite 档见榜上 Seedream 5.0 Lite 行"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；13,320 票；Lite 档见榜上 Seedream 5.0 Lite 行"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 18,
-    "total": 62,
+    "rank": 19,
+    "total": 63,
     "score": "1139",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；15,484 票；Lite 档见榜上 Seedream 5.0 Lite 行"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；15,572 票；Lite 档见榜上 Seedream 5.0 Lite 行"
    }
   ]
  },
@@ -1655,7 +1655,7 @@
     "url": "https://huggingface.co/baidu/ERNIE-Image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "formerId": "百度--ernie-image",
   "headline": "AA 文生图 906（#97/121）；同代 Turbo 913（#94）",
   "verdict": "自家基线，公开榜上处于中后段 —— 这是要追的差距，不是能对外的成绩。",
@@ -1824,13 +1824,13 @@
   "tags": [],
   "variants": 1,
   "sources": [],
-  "fetched": "2026-12-25",
-  "headline": "AA 文生图 1229（#3/87）、编辑 1206（#4/90）；Flare 1211 / 1189",
-  "verdict": "2.5 的 Sunburst 被 2.6 Sunburst 与 Flare 挤到文生第 3（1227）、编辑第 4（1207）；图片内文字和复杂指令跟随仍是第一梯队的参照物。",
+  "fetched": "2026-12-31",
+  "headline": "AA 文生图 1229（#3/88）、编辑 1206（#4/63）；Flare 1214 / 1190",
+  "verdict": "2.5 的 Sunburst 被 2.6 Sunburst 与 Flare 挤到文生第 3（1229）、编辑第 4（1206）；图片内文字和复杂指令跟随仍是第一梯队的参照物。",
   "specs": [
    {
     "label": "能力指标",
-    "value": "AA T2I #3 1229；AA 编辑 #4 1206；Flare #5 / #6（1211 / 1189），26-12-19 读数"
+    "value": "AA T2I #3 1229；AA 编辑 #4 1206；Flare #4 / #6（1214 / 1190），26-12-31 读数"
    },
    {
     "label": "注意",
@@ -1855,19 +1855,19 @@
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
     "rank": 3,
-    "total": 87,
+    "total": 88,
     "score": "1229",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；14,711 票；Flare 档见榜上 GPT Image 2.5 Flare 行"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；14,711 票；Flare 档见榜上 GPT Image 2.5 Flare 行"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
     "rank": 4,
-    "total": 62,
-    "score": "1207",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；20,347 票；Flare 档见榜上 GPT Image 2.5 Flare 行"
+    "total": 63,
+    "score": "1206",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；20,443 票；Flare 档见榜上 GPT Image 2.5 Flare 行"
    }
   ]
  },
@@ -12663,8 +12663,8 @@
     "url": "https://designarena.ai/"
    }
   ],
-  "fetched": "2026-12-25",
-  "headline": "AA 文生图 1157（#16/87）；DesignArena 首发第 4（Elo 1330），人物与风景两个分项第 1",
+  "fetched": "2026-12-31",
+  "headline": "AA 文生图 1157（#17/88）；DesignArena 首发第 4（Elo 1330），人物与风景两个分项第 1",
   "verdict": "它的架构和主流文生图不是一回事：先由一个规划模型写出构图方案（元素、位置、相对大小、层级、要出现的文字），再交给渲染模型出图。这个顺序解释了两件事——为什么图内文字能读，以及为什么它能拆成可编辑图层。训练数据是几百万份人类做的模板而不是照片，所以它强在版式而不是写实。",
   "note": "没有技术报告，渲染阶段用的是扩散还是自回归，官方没说。DesignArena 是众包投票榜，首发名次会随新模型进场变动（Elo 从 1340 掉到 1330），引用要带日期。AA 只上文生图榜（#10），编辑榜没有这一行。",
   "evidence": [
@@ -12697,17 +12697,17 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 16,
-    "total": 87,
+    "rank": 17,
+    "total": 88,
     "score": "1157",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；6,430 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；6,430 票"
    }
   ],
   "specs": [
    {
     "label": "能力指标",
-    "value": "AA 文生图 #16/87（1157），26-12-25 读数；DesignArena 总榜第 4（Elo 1330，26-10-23 读数）、人物与肖像第 1/87、自然风景第 1/85"
+    "value": "AA 文生图 #17/88（1157），26-12-31 读数；DesignArena 总榜第 4（Elo 1330，26-10-23 读数）、人物与肖像第 1/87、自然风景第 1/85"
    },
    {
     "label": "规格",
@@ -15656,12 +15656,12 @@
   "evidence": [
    "①"
   ],
-  "headline": "AA 文生图 1146（#17/87）、AA 图像编辑 1129（#22/62）",
-  "verdict": "AA 主榜读数条目：AA 文生图 1146（#17/87）、AA 图像编辑 1129（#22/62）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "AA 文生图 1146（#18/88）、AA 图像编辑 1128（#23/63）",
+  "verdict": "AA 主榜读数条目：AA 文生图 1146（#18/88）、AA 图像编辑 1128（#23/63）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #17/87（1146）；AA 图像编辑 #22/62（1129），26-12-25 读数"
+    "value": "AA 文生图 #18/88（1146）；AA 图像编辑 #23/63（1128），26-12-31 读数"
    },
    {
     "label": "发布",
@@ -15676,20 +15676,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 17,
-    "total": 87,
+    "rank": 18,
+    "total": 88,
     "score": "1146",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；17,698 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；17,698 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 22,
-    "total": 62,
-    "score": "1129",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；18,767 票"
+    "rank": 23,
+    "total": 63,
+    "score": "1128",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；18,861 票"
    }
   ],
   "links": [
@@ -15708,13 +15708,13 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
   "availability": null,
   "tags": [],
-  "note": "Lite 支（Jun 2026）文生图 #25/87（1108）、编辑 #47/90（1052）；本条取标准档，26-12-25 读数。"
+  "note": "Lite 支（Jun 2026）文生图 #26/88（1108）、编辑 #47/90（1052）；本条取标准档，26-12-31 读数。"
  },
  {
   "id": "google-deepmind--nano-banana-pro",
@@ -15727,12 +15727,12 @@
   "evidence": [
    "①"
   ],
-  "headline": "AA 文生图 1118（#22/87）、AA 图像编辑 1114（#28/62）",
-  "verdict": "AA 主榜读数条目：AA 文生图 1118（#22/87）、AA 图像编辑 1114（#28/62）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "AA 文生图 1118（#23/88）、AA 图像编辑 1114（#29/63）",
+  "verdict": "AA 主榜读数条目：AA 文生图 1118（#23/88）、AA 图像编辑 1114（#29/63）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #22/87（1118）；AA 图像编辑 #28/62（1114），26-12-25 读数"
+    "value": "AA 文生图 #23/88（1118）；AA 图像编辑 #29/63（1114），26-12-31 读数"
    },
    {
     "label": "发布",
@@ -15747,20 +15747,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 22,
-    "total": 87,
+    "rank": 23,
+    "total": 88,
     "score": "1118",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；16,948 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；16,948 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 28,
-    "total": 62,
+    "rank": 29,
+    "total": 63,
     "score": "1114",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；17,621 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；17,720 票"
    }
   ],
   "links": [
@@ -15779,7 +15779,7 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
@@ -16010,12 +16010,12 @@
   "evidence": [
    "①"
   ],
-  "headline": "AA 文生图 1036（#36/87）、AA 图像编辑 1088（#34/62）",
-  "verdict": "AA 主榜读数条目：AA 文生图 1036（#36/87）、AA 图像编辑 1088（#34/62）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "AA 文生图 1036（#37/88）、AA 图像编辑 1088（#35/63）",
+  "verdict": "AA 主榜读数条目：AA 文生图 1036（#37/88）、AA 图像编辑 1088（#35/63）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #36/87（1036）；AA 图像编辑 #34/62（1088），26-12-25 读数"
+    "value": "AA 文生图 #37/88（1036）；AA 图像编辑 #35/63（1088），26-12-31 读数"
    },
    {
     "label": "发布",
@@ -16030,20 +16030,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 36,
-    "total": 87,
+    "rank": 37,
+    "total": 88,
     "score": "1036",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；6,737 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；6,737 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 34,
-    "total": 62,
+    "rank": 35,
+    "total": 63,
     "score": "1088",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,110 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,207 票"
    }
   ],
   "links": [
@@ -16062,7 +16062,7 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
@@ -16143,12 +16143,12 @@
   "evidence": [
    "①"
   ],
-  "headline": "AA 文生图 1030（#39/87）、AA 图像编辑 1038（#50/62）",
-  "verdict": "AA 主榜读数条目：AA 文生图 1030（#39/87）、AA 图像编辑 1038（#50/62）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "AA 文生图 1030（#40/88）、AA 图像编辑 1038（#51/63）",
+  "verdict": "AA 主榜读数条目：AA 文生图 1030（#40/88）、AA 图像编辑 1038（#51/63）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #39/87（1030）；AA 图像编辑 #50/62（1038），26-12-25 读数"
+    "value": "AA 文生图 #40/88（1030）；AA 图像编辑 #51/63（1038），26-12-31 读数"
    },
    {
     "label": "发布",
@@ -16163,20 +16163,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 39,
-    "total": 87,
+    "rank": 40,
+    "total": 88,
     "score": "1030",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；8,053 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；8,053 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 50,
-    "total": 62,
+    "rank": 51,
+    "total": 63,
     "score": "1038",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,522 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,613 票"
    }
   ],
   "links": [
@@ -16195,7 +16195,7 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
@@ -16213,12 +16213,12 @@
   "evidence": [
    "①"
   ],
-  "headline": "AA 文生图 1026（#40/87）、AA 图像编辑 1041（#48/62）",
-  "verdict": "AA 主榜读数条目：AA 文生图 1026（#40/87）、AA 图像编辑 1041（#48/62）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "AA 文生图 1026（#41/88）、AA 图像编辑 1042（#49/63）",
+  "verdict": "AA 主榜读数条目：AA 文生图 1026（#41/88）、AA 图像编辑 1042（#49/63）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #40/87（1026）；AA 图像编辑 #48/62（1041），26-12-25 读数"
+    "value": "AA 文生图 #41/88（1026）；AA 图像编辑 #49/63（1042），26-12-31 读数"
    },
    {
     "label": "发布",
@@ -16233,20 +16233,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 40,
-    "total": 87,
+    "rank": 41,
+    "total": 88,
     "score": "1026",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,020 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,020 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 48,
-    "total": 62,
-    "score": "1041",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；8,357 票"
+    "rank": 49,
+    "total": 63,
+    "score": "1042",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；8,463 票"
    }
   ],
   "links": [
@@ -16265,13 +16265,13 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
   "availability": null,
   "tags": [],
-  "note": "榜上只有「Wan 2.6 Image」一行（26-11-11 期另有 Wan2.6 Text to Image #40/108），本条取该行；26-12-25 读数。"
+  "note": "榜上只有「Wan 2.6 Image」一行（26-11-11 期另有 Wan2.6 Text to Image #40/108），本条取该行；26-12-31 读数。"
  },
  {
   "id": "alibaba--wan-2-7-image",
@@ -16284,12 +16284,12 @@
   "evidence": [
    "①"
   ],
-  "headline": "AA 文生图 990（#64/87）、AA 图像编辑 1041（#49/62）",
-  "verdict": "AA 主榜读数条目：AA 文生图 990（#64/87）、AA 图像编辑 1041（#49/62）。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "AA 文生图 990（#65/88）、AA 图像编辑 1041（#50/63）",
+  "verdict": "AA 主榜读数条目：AA 文生图 990（#65/88）、AA 图像编辑 1041（#50/63）。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #64/87（990）；AA 图像编辑 #49/62（1041），26-12-25 读数"
+    "value": "AA 文生图 #65/88（990）；AA 图像编辑 #50/63（1041），26-12-31 读数"
    },
    {
     "label": "发布",
@@ -16304,20 +16304,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 64,
-    "total": 87,
+    "rank": 65,
+    "total": 88,
     "score": "990",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,158 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,158 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 49,
-    "total": 62,
+    "rank": 50,
+    "total": 63,
     "score": "1041",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；9,654 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；9,750 票"
    }
   ],
   "links": [
@@ -16336,13 +16336,13 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
   "availability": null,
   "tags": [],
-  "note": "Pro 档文生图 #69/87（984）、编辑 #46/62（1050）；本条取标准档，26-12-25 读数。"
+  "note": "Pro 档文生图 #70/88（984）、编辑 #46/62（1050）；本条取标准档，26-12-31 读数。"
  },
  {
   "id": "hidream--hidream-o1-image",
@@ -16355,12 +16355,12 @@
   "evidence": [
    "①"
   ],
-  "headline": "AA 文生图 979（#73/87）；编辑榜上期快照 950（#74/90），当期无行",
-  "verdict": "AA 主榜读数条目：AA 文生图 979（#73/87）；图像编辑 950（#74/90）为上期快照，当期无行。能力判断与厂商口径待补，引用只作榜面事实。",
+  "headline": "AA 文生图 979（#74/88）；编辑榜上期快照 950（#74/90），当期无行",
+  "verdict": "AA 主榜读数条目：AA 文生图 979（#74/88）；图像编辑 950（#74/90）为上期快照，当期无行。能力判断与厂商口径待补，引用只作榜面事实。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #73/87（979）；AA 图像编辑上期快照 #74/90（950），当期无行"
+    "value": "AA 文生图 #74/88（979）；AA 图像编辑上期快照 #74/90（950），当期无行"
    },
    {
     "label": "发布",
@@ -16375,11 +16375,11 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 73,
-    "total": 87,
+    "rank": 74,
+    "total": 88,
     "score": "979",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；12,357 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；12,357 票"
    }
   ],
   "links": [
@@ -16402,13 +16402,13 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
   "availability": null,
   "tags": [],
-  "note": "1.5 支文生图 #47/87（1021），已单独立条（HiDream-O1-Image-1.5）；Dev 支 #117/121（807）、编辑 #85/90（878）；编辑专用档 O1-Edit 2.0（AA 记 Nov 2026）编辑 #29/62（1106）、当期未上文生榜，只查到第三方镜像站转抄 AA，核不到官方发布物，未建条目；26-12-25 读数。"
+  "note": "1.5 支文生图 #48/88（1021），已单独立条（HiDream-O1-Image-1.5）；Dev 支 #117/121（807）、编辑 #85/90（878）；编辑专用档 O1-Edit 2.0（AA 记 Nov 2026）编辑 #30/63（1106）、当期未上文生榜，只查到第三方镜像站转抄 AA，核不到官方发布物，未建条目；26-12-31 读数。"
  },
  {
   "id": "ideogram--p-image",
@@ -16578,7 +16578,7 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
@@ -16909,7 +16909,7 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
@@ -16961,7 +16961,7 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": false,
   "baseline": false,
   "kind": null,
@@ -20742,12 +20742,12 @@
    "①",
    "②"
   ],
-  "headline": "AA 文生图 1078（#29/87）、编辑 1071（#38/62）；Pro 档 1090 / 1093",
-  "verdict": "千问图像第三代主力，AA 两张主榜都在中上游（文生第 29、编辑第 38），文生比上一代 2.1 高 30 Elo、编辑低 12 Elo。厂商口径强调密集文字与版面：4.5k token 长指令、10px 小字、12 国语言与 20+ 字体，但这些都是官方自评，第三方只有 Elo 名次。",
+  "headline": "AA 文生图 1078（#30/88）、编辑 1070（#39/63）；Pro 档 1093 / 1091",
+  "verdict": "千问图像第三代主力，AA 两张主榜都在中上游（文生第 30、编辑第 39），文生比上一代 2.1 高 32 Elo、编辑低 12 Elo。厂商口径强调密集文字与版面：4.5k token 长指令、10px 小字、12 国语言与 20+ 字体，但这些都是官方自评，第三方只有 Elo 名次。",
   "specs": [
    {
     "label": "榜单",
-    "value": "AA 文生图 #29/87（1078）、AA 编辑 #38/62（1071）；Pro 档 #28/87（1092）/ #31/62（1093），26-12-19 读数"
+    "value": "AA 文生图 #30/88（1078）、AA 编辑 #39/63（1070）；Pro 档 #29/88（1093）/ #32/63（1091），26-12-31 读数"
    },
    {
     "label": "能力指标",
@@ -20766,23 +20766,23 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 29,
-    "total": 87,
+    "rank": 30,
+    "total": 88,
     "score": "1078",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,795 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,795 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 38,
-    "total": 62,
-    "score": "1071",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；10,198 票"
+    "rank": 39,
+    "total": 63,
+    "score": "1070",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；10,299 票"
    }
   ],
-  "note": "一族一条：主行取标准档，Pro 读数写在 specs/benchmark note。AA 行名按 Qwen-Image-3.0 与 Qwen-Image-3.0-Pro 分列：Pro 档文生图 #28/87（1093）、编辑 #31/62（1093），标准档文生图 #29/121（1076）、编辑 #39/90（1072）。厂商文字渲染指标未经第三方复测。",
+  "note": "一族一条：主行取标准档，Pro 读数写在 specs/benchmark note。AA 行名按 Qwen-Image-3.0 与 Qwen-Image-3.0-Pro 分列：Pro 档文生图 #29/88（1093）、编辑 #32/63（1091），标准档文生图 #30/88（1078）、编辑 #39/63（1070）。厂商文字渲染指标未经第三方复测。",
   "links": [
    {
     "label": "AA 文生图榜",
@@ -20819,7 +20819,7 @@
    "长指令 4.5k",
    "密集文字渲染"
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": true,
   "baseline": false,
   "kind": null
@@ -21098,12 +21098,12 @@
    "①",
    "②"
   ],
-  "headline": "AA 文生图 1134（#18/87）、编辑 1155（#14/62）；官方主打 100 轮编辑一致性",
+  "headline": "AA 文生图 1134（#19/88）、编辑 1154（#15/63）；官方主打 100 轮编辑一致性",
   "verdict": "Seedream 5.0 Pro 的下一版，官方落点是「更真实 + 长链编辑不漂」，AA 编辑榜第 13、文生第 16，比 5.0 Pro 高 30（文生）/ 17（编辑）Elo。编辑榜第 10 是国产阵营当前最高的几条之一，但官方没给可复核的量化表，能力判断只能停在榜面。",
   "specs": [
    {
     "label": "能力指标",
-    "value": "AA 文生图 #18/87（1134）、图像编辑 #14/62（1155），26-12-25 读数"
+    "value": "AA 文生图 #19/88（1134）、图像编辑 #15/63（1154），26-12-31 读数"
    },
    {
     "label": "官方口径",
@@ -21118,20 +21118,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 18,
-    "total": 87,
+    "rank": 19,
+    "total": 88,
     "score": "1134",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；6,356 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；6,356 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 14,
-    "total": 62,
-    "score": "1155",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；6,499 票"
+    "rank": 15,
+    "total": 63,
+    "score": "1154",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；6,604 票"
    }
   ],
   "availability": {
@@ -21164,7 +21164,7 @@
     "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": true,
   "baseline": false,
   "repo": null,
@@ -23642,12 +23642,12 @@
    "①",
    "②"
   ],
-  "headline": "AA 文生图第 10（1183）、图像编辑第 9（1168）；官方主打 3 秒级生成与编辑",
-  "verdict": "BFL 这一代把卖点放在速度×量产成本：官方称它是「全球最快的前沿图像模型」，1MP 约 3 秒、16MP 15 秒内（厂商自评，fast 2.7s / quality 3.2s 是 blog 图表口径）。第三方侧 AA 当天即收录：文生图 Quality 档 #10/87（1183）、图像编辑 #9/62（1168），比自家 FLUX 3 Image（#23 / #24）高出约 70 分，官方转述的「较上一代前进 14 位、高于 Nano Banana 2.1」与榜面方向一致，但「快过任何模型」仍是厂商口径，AA 榜只给质量分、不给时延排名。引用时把它当 BFL 当前主力图像模型，别再用 FLUX 3 Image 当代次。",
+  "headline": "AA 文生图第 11（1183）、图像编辑第 10（1167）；官方主打 3 秒级生成与编辑",
+  "verdict": "BFL 这一代把卖点放在速度×量产成本：官方称它是「全球最快的前沿图像模型」，1MP 约 3 秒、16MP 15 秒内（厂商自评，fast 2.7s / quality 3.2s 是 blog 图表口径）。第三方侧 AA 当天即收录：文生图 Quality 档 #11/88（1183）、图像编辑 #10/63（1167），比自家 FLUX 3 Image（#25 / #27）高出约 46–68 分，官方转述的「较上一代前进 14 位、高于 Nano Banana 2.1」与榜面方向一致，但「快过任何模型」仍是厂商口径，AA 榜只给质量分、不给时延排名。引用时把它当 BFL 当前主力图像模型，别再用 FLUX 3 Image 当代次。",
   "specs": [
    {
     "label": "能力指标",
-    "value": "AA 文生图 Quality 档第 10、图像编辑第 9；Fast 档文生图第 9、编辑第 10"
+    "value": "AA 文生图 Quality 档第 11、图像编辑第 10；Fast 档文生图第 10、编辑第 11"
    },
    {
     "label": "规格",
@@ -23662,20 +23662,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 10,
-    "total": 87,
+    "rank": 11,
+    "total": 88,
     "score": "1183",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；6,782 票；Fast 档见榜上 FLUX 3.1 Image (Fast) 行"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；6,782 票；Fast 档见榜上 FLUX 3.1 Image (Fast) 行"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 9,
-    "total": 62,
-    "score": "1168",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,177 票；Fast 档见榜上 FLUX 3.1 Image (Fast) 行"
+    "rank": 10,
+    "total": 63,
+    "score": "1167",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,283 票；Fast 档见榜上 FLUX 3.1 Image (Fast) 行"
    }
   ],
   "availability": {
@@ -23686,11 +23686,11 @@
   },
   "tags": [
    "AA 文生图第 9（1185）",
-   "AA 编辑第 9（1171）",
+   "AA 编辑第 10（1171）",
    "3 秒级",
    "fast/quality 两档"
   ],
-  "note": "AA 榜面 Quality 与 Fast 分行：Fast 档文生图 #9（1185）、编辑 #10（1162），$15.00 /1k；本条取 Quality 主行。官方 blog 称「third-party Elo 上较 FLUX 3 Image 前进 14 位」，属厂商转述第三方，榜面名次以 AA 当日读数为准。",
+  "note": "AA 榜面 Quality 与 Fast 分行：Fast 档文生图 #10（1185）、编辑 #11（1163），$15.00 /1k；本条取 Quality 主行。官方 blog 称「third-party Elo 上较 FLUX 3 Image 前进 14 位」，属厂商转述第三方，榜面名次以 AA 当日读数为准。",
   "sources": [
    {
     "label": "BFL 官方博客",
@@ -23715,7 +23715,7 @@
     "url": "https://bfl.ai/models/flux-3-1-image"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": true,
   "baseline": false,
   "repo": null,
@@ -23736,12 +23736,12 @@
    "①",
    "②"
   ],
-  "headline": "AA 文生图 #24/87（1115）、图像编辑 #26/62（1121）；BFL 上一代图像主力",
-  "verdict": "补记条目：它一直在两张图像主榜上，此前库里只有 Klein 档。官方 FLUX 3 blog（2026-07-23）里图像部分还写着「初步结果、未来几周开早期访问」，AA 榜标注发布月 Oct 2026，故日期取月精度。榜面上文生图 #24/87（1115）、编辑 #26/62（1121），单档无 Quality/Fast 分行；26-12-03 FLUX 3.1 Image 上线后一次拉开约 70 分，代次已让位，引用「BFL 最新图像模型」应指向 3.1。",
+  "headline": "AA 文生图 #25/88（1115）、图像编辑 #27/63（1121）；BFL 上一代图像主力",
+  "verdict": "补记条目：它一直在两张图像主榜上，此前库里只有 Klein 档。官方 FLUX 3 blog（2026-07-23）里图像部分还写着「初步结果、未来几周开早期访问」，AA 榜标注发布月 Oct 2026，故日期取月精度。榜面上文生图 #25/88（1115）、编辑 #27/63（1121），单档无 Quality/Fast 分行；26-12-03 FLUX 3.1 Image 上线后一次拉开约 70 分，代次已让位，引用「BFL 最新图像模型」应指向 3.1。",
   "specs": [
    {
     "label": "能力指标",
-    "value": "AA 文生图第 23、图像编辑第 24；同族 Klein 档两榜都在其后十几位"
+    "value": "AA 文生图第 25、图像编辑第 27；同族 Klein 档两榜都在其后十几位"
    },
    {
     "label": "规格",
@@ -23756,20 +23756,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 24,
-    "total": 87,
+    "rank": 25,
+    "total": 88,
     "score": "1115",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,770 票；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,770 票；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 26,
-    "total": 62,
+    "rank": 27,
+    "total": 63,
     "score": "1121",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；7,000 票；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；7,105 票；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行；同族 Klein 档见榜上 FLUX 3 Image Klein 行"
    }
   ],
   "availability": {
@@ -23808,7 +23808,7 @@
     "url": "https://bfl.ai/blog/flux-3"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": true,
   "baseline": false,
   "repo": null,
@@ -24388,7 +24388,7 @@
     "url": "https://arxiv.org/abs/2506.18871"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "headline": "BAAI 全开源统一图像模型：AA 两榜垫段位（文生 #120/121、编辑 #87/90）",
   "verdict": "智源在图像生成/编辑上的开源主力线，2025-06-06 同日放权重（HF）与代码（GitHub），Apache-2.0、可商用，报告 2506.18871 把它定义成 any-to-any 的统一多模态生成。榜面上它属于被后续版本甩开的一档：26-12-16 期 AA 文生图 121 行里第 120（699）、图像编辑 90 行里第 87（781），与当期榜首（GPT Image 2.6 Sunburst 1266、MAI-Image-2.7 1217）差 500 分以上，引用时把它当「统一架构的开源样本」而不是能力候选。社区侧仍在用（月度下载 5506、463 likes），这也是它值得入档的理由；同族的 OmniGen（2024-11）发布月早于站内窗口，不另立条目。",
   "specs": [
@@ -24969,14 +24969,14 @@
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
    }
   ],
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "checkedAt": "26-12-11",
-  "headline": "AA 文生图 1214（#5/87）、编辑 1190（#6/62），$33.6/千张",
+  "headline": "AA 文生图 1214（#5/88）、编辑 1189（#7/63），$33.6/千张",
   "verdict": "Google 第三代 Nano Banana，主打对象级精准编辑：对象隔离、图层拆分、透明背景、多轮角色一致性，输出可上探 4K/8K 超分；生成图带 SynthID 水印与 C2PA 凭证。AA 两榜均处第一梯队。",
   "specs": [
    {
     "label": "能力指标",
-    "value": "AA T2I #5/87（1214）；编辑 #6/62（1190），26-12-25 读数"
+    "value": "AA T2I #5/88（1214）；编辑 #7/63（1189），26-12-31 读数"
    },
    {
     "label": "价格",
@@ -25016,19 +25016,19 @@
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
     "rank": 5,
-    "total": 87,
+    "total": 88,
     "score": "1214",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；5,504 票"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；5,504 票"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 6,
-    "total": 62,
-    "score": "1190",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；5,703 票"
+    "rank": 7,
+    "total": 63,
+    "score": "1189",
+    "date": "26-12-31",
+    "note": "26-12-31 读数；5,815 票"
    }
   ]
  },
@@ -26535,7 +26535,7 @@
    "①",
    "②"
   ],
-  "headline": "AA 文生图 #83/87 912、图像编辑 #51/62 1033；Apple 服务端图像生成/编辑模型，闭源",
+  "headline": "AA 文生图 #84/88 912、图像编辑 #52/63 1033；Apple 服务端图像生成/编辑模型，闭源",
   "verdict": "Apple 第三代 Foundation Models 里的服务端扩散模型，原生做图像生成、编辑与 Genmoji，专用适配器驱动照片的 Spatial Reframing、触控修改与 Image Playground 个性化。模型跑在 Private Cloud Compute，闭源、无公开 API 与权重，随 Apple Intelligence 功能（Image Playground、照片编辑、Genmoji）分发。AA 两榜为通用偏好投票读数；官方 2026-06-08 WWDC26 公布，AA 记产品落地为 2026-09。",
   "specs": [
    {
@@ -26552,11 +26552,11 @@
    },
    {
     "label": "文生图（AA）",
-    "value": "AA 文生图 #83/87（913，4,048 票；AA 记 Sep 2026，Coming soon）"
+    "value": "AA 文生图 #84/88（913，4,048 票；AA 记 Sep 2026，Coming soon）"
    },
    {
     "label": "图像编辑（AA）",
-    "value": "AA 图像编辑 #51/62（1034，4,668 票；Sep 2026）"
+    "value": "AA 图像编辑 #52/63（1034，4,668 票；Sep 2026）"
    },
    {
     "label": "开放",
@@ -26567,20 +26567,20 @@
    {
     "evalId": "aa-image-arena",
     "label": "AA 文生图",
-    "rank": 83,
-    "total": 87,
+    "rank": 84,
+    "total": 88,
     "score": "913",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；4,201 票；AA 记 Sep 2026，价格列 Coming soon"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；4,201 票；AA 记 Sep 2026，价格列 Coming soon"
    },
    {
     "evalId": "aa-image-arena",
     "label": "AA 图像编辑",
-    "rank": 51,
-    "total": 62,
+    "rank": 52,
+    "total": 63,
     "score": "1034",
-    "date": "26-12-25",
-    "note": "26-12-25 读数；4,967 票；AA 记 Sep 2026，价格列 Coming soon"
+    "date": "26-12-31",
+    "note": "26-12-31 读数；5,046 票；AA 记 Sep 2026，价格列 Coming soon"
    }
   ],
   "availability": {
@@ -26615,7 +26615,7 @@
    }
   ],
   "note": "公布日 2026-06-08（WWDC26，Apple ML Research 博客）；AA 榜面记产品落地 2026-09。属第三代 Apple Foundation Models 家族（AFM 3 Core / Core Advanced / Cloud / Cloud Pro 之外的图像模型）。",
-  "fetched": "2026-12-25",
+  "fetched": "2026-12-31",
   "assessed": true
  },
  {
