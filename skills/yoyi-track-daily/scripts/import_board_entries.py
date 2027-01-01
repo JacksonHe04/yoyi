@@ -139,6 +139,13 @@ def build(cfg, rows, totals):
             raise SystemExit(f"{mid}: 榜上找不到 {board} / {model_name}")
         r = cand[0]
         label = LABELS[board]
+        samples = str(r.get("samples") or "").strip()
+        samples_note = f"{READ_DATE} 读数"
+        if samples and samples != "-":
+            try:
+                samples_note += f"；{int(samples.replace(',', '')):,} 票"
+            except ValueError:
+                pass
         benches.append({
             "evalId": "aa-image-arena" if board in ("t2i", "edit") else "aa-video-arena",
             "label": label,
@@ -146,7 +153,7 @@ def build(cfg, rows, totals):
             "total": totals[board],
             "score": r["elo"],
             "date": READ_DATE,
-            "note": f"{READ_DATE} 读数；{int(r['samples'].replace(',', '')):,} 票",
+            "note": samples_note,
         })
         parts.append(f"{label} {r['elo']}（#{r['rank']}/{totals[board]}）")
         specs_parts.append(f"{label} #{r['rank']}/{totals[board]}（{r['elo']}）")

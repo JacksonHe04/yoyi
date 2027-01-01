@@ -26,19 +26,34 @@ def parse(path, board):
             continue
         rank, rng = int(m.group(1)), m.group(2)
         name = lines[i + 1].strip()
-        elo = None
-        for j in range(i + 2, min(i + 9, len(lines))):
+        elo, elo_idx, old_row = None, None, None
+        for j in range(i + 2, min(i + 26, len(lines))):
             line = lines[j]
-            if ELO.match(line.strip()):
-                elo = int(line.strip())
+            st = line.strip()
+            if ROW.match(line):
+                break
+            if ELO.match(st) and elo is None:
+                elo, elo_idx = int(st), j
             s = SAMPLES.match(line)
             if s and elo is not None:
-                samples, released, price = s.group(1), s.group(2).strip(), s.group(3).strip()
-                out.append(
-                    [board, rank, rng, elo, samples.replace(",", ""), released, price, name]
-                )
-                i = j
+                old_row = (j, s)
                 break
+        if old_row is not None:
+            j, s = old_row
+            samples, released, price = s.group(1), s.group(2).strip(), s.group(3).strip()
+            out.append([board, rank, rng, elo, samples.replace(",", ""), released, price, name])
+            i = j
+        elif elo is not None:
+            # 2027-01 起图像榜改版：去掉 Samples / Released 列，紧跟 Elo 后只有价格与耗时
+            price = ""
+            j = elo_idx + 1
+            while j < len(lines) and not ROW.match(lines[j]):
+                st = lines[j].strip()
+                if st.startswith("$"):
+                    price = st
+                    break
+                j += 1
+            out.append([board, rank, rng, elo, "", "", price, name])
         i += 1
     return out
 

@@ -391,7 +391,13 @@ def main():
                 continue
             old = next((bm for bm in (m.get("benchmarks") or [])
                         if bm.get("evalId") == "aa-image-arena" and bm.get("label") == I_LABEL[b]), None)
-            note = f"{read} 读数；{int(r['samples']):,} 票"
+            samples = str(r.get("samples") or "").strip()
+            note = f"{read} 读数"
+            if samples and samples != "-":
+                try:
+                    note += f"；{int(samples.replace(',', '')):,} 票"
+                except ValueError:
+                    pass
             if old is not None:
                 note += keep_suffix(old.get("note"))
             if mid in ANCHOR:

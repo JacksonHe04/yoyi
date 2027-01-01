@@ -13,11 +13,21 @@ for (const [name, url] of BOARDS) {
   const page = await task.newPage();
   try {
     await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
-    // 首屏只渲染部分行，必须等懒加载补齐
-    await page.waitForTimeout(9000);
+    // 首屏只渲染 15 行，默认折叠为「Show all N models」，必须展开并滚动补齐
+    await page.waitForTimeout(8000);
+    const clicked = await page.evaluate(() => {
+      const bs = [...document.querySelectorAll("button")].filter(x => (x.innerText || "").includes("Show all"));
+      bs.forEach(b => b.click());
+      return bs.length;
+    });
+    await page.waitForTimeout(4000);
+    for (let k = 0; k < 4; k++) {
+      await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+      await page.waitForTimeout(1000);
+    }
     const txt = await page.evaluate("document.body.innerText");
     await fs.writeFile(`/tmp/yoyi-aa-image-${name}.txt`, txt);
-    console.log(`${name} LEN ${txt.length}`);
+    console.log(`${name} LEN ${txt.length} SHOW_ALL ${clicked}`);
   } catch (e) {
     console.log(`${name} ERROR ${e.message}`);
   } finally {
