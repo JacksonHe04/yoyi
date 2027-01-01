@@ -2644,5 +2644,59 @@
     "url": "https://elorian.ai/blog/introducing-glimpse"
    }
   ]
+ },
+ {
+  "id": "river-ai",
+  "name": "River AI",
+  "nameEn": "River AI",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "基础模型",
+   "文本推理"
+  ],
+  "note": "26-12-31 发布 River-1-Base：2.66T 总参数 / 52.8B 激活 MoE 纯文本基座，原生 1M context，HF 开源权重（River Open Model License，衍生模型名需含 River）；当前无视觉输入，暂不单列模型条目。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://river.ai/"
+   },
+   {
+    "label": "River-1-Base",
+    "url": "https://river.ai/river-1-base"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/riverai-org/River-1-Base"
+   }
+  ],
+  "checkedAt": "27-01-02"
+ },
+ {
+  "id": "apodex",
+  "name": "Apodex",
+  "nameEn": "Apodex AI",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "Agent",
+   "基础模型"
+  ],
+  "note": "26-08-24 发布 Apodex 1.1 与开源 35B Mini（Qwen3.5-35B-A3B 基座）；27-01-01 发布 Apodex Flash 1.0（200B 总参 / 7B 激活 API 模型）。官方视觉输入口径不明确，暂不单列模型条目。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.apodex.com/"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/apodex"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/ApodexAI"
+   }
+  ],
+  "checkedAt": "27-01-02"
  }
 ]

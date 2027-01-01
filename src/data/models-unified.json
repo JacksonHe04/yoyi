@@ -28334,5 +28334,109 @@
   "assessed": true,
   "baseline": false,
   "kind": null
+ },
+ {
+  "id": "meta--spacetimer",
+  "name": "Spacetimer",
+  "org": "Meta",
+  "teamId": "meta",
+  "category": "video-gen",
+  "date": "26-12-31",
+  "released": "26-12-31",
+  "evidence": [
+   "③"
+  ],
+  "headline": "Meta 时空视频重拍：新相机路径 + 时间重映射，480p/81 帧",
+  "verdict": "Meta Reality Labs 的时空视频重拍模型：给定源视频、内容描述与目标相机/时间锚点，重拍出新视角与时间映射，可做环绕、慢动作、倒放。官方只有定性 demo，未见公开量化或第三方榜；当前仅 480p、81 帧且为非商用研究许可，适合当视频重拍/新视角合成线索，不是通用视频生成主力。",
+  "specs": [
+   {
+    "label": "输入",
+    "value": "源视频（81 帧、480p）+ 内容 caption + 目标相机/时间 anchor video"
+   },
+   {
+    "label": "输出",
+    "value": "81 帧 480p 视频；默认 30 steps / guidance 6.0 / shift 5.0"
+   },
+   {
+    "label": "能力",
+    "value": "新相机路径 + 时间重映射（bullet time、慢动作、倒放等）"
+   },
+   {
+    "label": "参数",
+    "value": "Spacetimer 31.2B；Spacetimer-Nano 7.0B"
+   },
+   {
+    "label": "开放",
+    "value": "FAIR 非商用研究许可；官方仓库只含相对 NVIDIA Cosmos3-Super / Cosmos3-Nano 的微调 delta，需另行下载 base 并接受 OpenMDW-1.1"
+   }
+  ],
+  "variants": 2,
+  "variantNames": [
+   "Spacetimer",
+   "Spacetimer-Nano"
+  ],
+  "variantRepos": [
+   "facebook/spacetimer",
+   "facebook/spacetimer-nano"
+  ],
+  "repo": "facebook/spacetimer",
+  "downloads": 0,
+  "likes": 10,
+  "license": "fair-noncommercial-research-license",
+  "licenseLink": "https://huggingface.co/facebook/spacetimer/blob/main/LICENSE",
+  "tags": [
+   "视频重拍",
+   "新视角合成",
+   "时间重映射",
+   "非商用"
+  ],
+  "availability": {
+   "weights": "open",
+   "repo": "facebook/spacetimer",
+   "license": "fair-noncommercial-research-license",
+   "downloads": 0,
+   "note": "官方权重为基于 NVIDIA Cosmos3-Super 的微调 delta（Nano 版基于 Cosmos3-Nano）；base 需另行获取并接受 NVIDIA OpenMDW-1.1；FAIR 非商用研究许可；仅支持 480p / 81 帧。"
+  },
+  "links": [
+   {
+    "label": "官方项目页",
+    "url": "https://facebookresearch.github.io/spacetimer/"
+   },
+   {
+    "label": "arXiv 2612.47338",
+    "url": "https://arxiv.org/abs/2612.47338"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/facebookresearch/spacetimer"
+   },
+   {
+    "label": "HuggingFace（Spacetimer）",
+    "url": "https://huggingface.co/facebook/spacetimer"
+   },
+   {
+    "label": "HuggingFace（Spacetimer-Nano）",
+    "url": "https://huggingface.co/facebook/spacetimer-nano"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Meta 官方项目页",
+    "url": "https://facebookresearch.github.io/spacetimer/"
+   },
+   {
+    "label": "arXiv 2612.47338",
+    "url": "https://arxiv.org/abs/2612.47338"
+   },
+   {
+    "label": "HuggingFace 模型卡",
+    "url": "https://huggingface.co/facebook/spacetimer"
+   }
+  ],
+  "note": "收录理由：Meta Reality Labs 官方项目页、arXiv 2612.47338（26-12-29 提交）与两组 HF 权重（26-12-31 更新）开放；只有定性 demo，无公开量化，按 ③ 收录。date 取权重公布日 26-12-31。",
+  "fetched": "2027-01-02",
+  "assessed": true,
+  "baseline": false,
+  "kind": "edit"
  }
 ]
