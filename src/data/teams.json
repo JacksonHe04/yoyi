@@ -2777,5 +2777,27 @@
    }
   ],
   "checkedAt": "27-01-03"
+ },
+ {
+  "id": "china-telecom",
+  "name": "中国电信",
+  "nameEn": "China Telecom",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "语言模型"
+  ],
+  "note": "中国电信旗下 XingChen-AGI 模型团队；26-12-30 发布 Xing4.1-Flash（HuggingFace pipeline text-generation，纯文本，无视觉输入），暂不单列视觉模型条目。",
+  "links": [
+   {
+    "label": "HuggingFace 模型页",
+    "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+   },
+   {
+    "label": "HuggingFace 机构页",
+    "url": "https://huggingface.co/XingChen-AGI"
+   }
+  ],
+  "checkedAt": "27-01-03"
  }
 ]
