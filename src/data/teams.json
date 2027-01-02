@@ -2698,5 +2698,84 @@
    }
   ],
   "checkedAt": "27-01-02"
+ },
+ {
+  "id": "arcee-ai",
+  "name": "Arcee AI",
+  "nameEn": "Arcee AI",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "语言模型"
+  ],
+  "note": "美国开放权重模型实验室；27-01-01 发布第二代预训练基座 Neo-Flash-Base（426B 循环 MoE）与 Neo-Lite-Base（206B），均为纯文本基座、无视觉输入，暂不单列视觉模型条目。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.arcee.ai/"
+   },
+   {
+    "label": "Neo 发布博客",
+    "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/arcee-ai"
+   }
+  ],
+  "checkedAt": "27-01-03"
+ },
+ {
+  "id": "tencent-joi",
+  "name": "腾讯 Joi",
+  "nameEn": "Tencent Joi",
+  "kind": "大厂",
+  "region": "国内",
+  "focus": [
+   "实时数字人",
+   "视频生成"
+  ],
+  "note": "腾讯 Joi C1 实时因果流式数字人团队；26-12-29 公开 Joi C1-Avatar Turbo 推理代码与权重，主干基于 MiniMax H3 社区许可（地域有限制）。",
+  "links": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/Tencent/Joi-C1-Avatar"
+   },
+   {
+    "label": "HuggingFace",
+    "url": "https://huggingface.co/tencent/Joi-C1-Avatar"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.35768"
+   }
+  ],
+  "checkedAt": "27-01-03"
+ },
+ {
+  "id": "topview-ai",
+  "name": "Topview AI",
+  "nameEn": "Topview AI",
+  "kind": "创业",
+  "region": "国外",
+  "focus": [
+   "视频生成"
+  ],
+  "note": "总部新加坡的 AI 视频创作平台；26-10-21 推出首款自研视频模型 Topview T1，闭源，走订阅与 Platform API。",
+  "links": [
+   {
+    "label": "官网",
+    "url": "https://www.topview.ai/"
+   },
+   {
+    "label": "Topview T1 产品页",
+    "url": "https://www.topview.ai/topview-t1"
+   },
+   {
+    "label": "T1 API 文档",
+    "url": "https://platform.topview.ai/docs/models/topview/topview-t1"
+   }
+  ],
+  "checkedAt": "27-01-03"
  }
 ]

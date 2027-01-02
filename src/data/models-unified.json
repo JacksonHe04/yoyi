@@ -28438,5 +28438,319 @@
   "assessed": true,
   "baseline": false,
   "kind": "edit"
+ },
+ {
+  "id": "agnes--agnes-3-1-pro",
+  "name": "Agnes 3.1 Pro",
+  "org": "Agnes AI",
+  "teamId": "agnes",
+  "category": "vision",
+  "date": "26-12-31",
+  "released": "26-12-31",
+  "evidence": [
+   "②"
+  ],
+  "headline": "198B 多模态 MoE 开放权重：图像/视频输入、1M 上下文，无第三方榜位",
+  "verdict": "Agnes 3.1 系列旗舰，约 198B 总参数（147B 语言模型 + 51B n-gram 表 + 0.45B 视觉编码器，约 8.3B 激活/Token），支持文本、图像与视频帧输入、可调推理强度与原生工具调用。官方开放 BF16 权重：Pro 为 Qwen Community License 1.0，Flash 为 Apache 2.0；官方主推 3D 场景生成与代码/办公能力，模型卡所列分数全部为厂商内部评测，无第三方视觉榜位，不能当独立结论引用。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 / 图像 / 视频帧输入 → 文本，支持可调推理强度与原生工具调用（官方模型卡）"
+   },
+   {
+    "label": "规格",
+    "value": "Pro：约 198B（语言 147B / 8.3B 激活 + n-gram 表 51B + 视觉编码器 0.45B），1,000,000 Token 上下文；Flash：语言 42B / 4.4B 激活 + n-gram 表 20B + MTP 0.9B + 视觉 0.45B，1,048,576 Token"
+   },
+   {
+    "label": "能力指标（厂商自评）",
+    "value": "Pro DeepSWE 1.1 79.6、Terminal-Bench 4.1 50.8；Flash MMMU-Pro Standard 74.05、DeepSWE 1.1 73.45（官方模型卡，26-12-31 快照）"
+   },
+   {
+    "label": "许可",
+    "value": "Pro：Qwen Community License 1.0；Flash：Apache 2.0（权重与仓库代码）"
+   },
+   {
+    "label": "获取",
+    "value": "HuggingFace 开放权重（非 gated，BF16；Pro 约 396GB / Flash 约 127GB）"
+   }
+  ],
+  "note": "日期取 HF 权重上线日（createdAt 2026-12-31）。模型卡写明所有分数为厂商内部评测、对照分来自公开榜单，属 ②。一族一条，主行取 Pro 档，Flash 为同族快速档并列在 specs；Pro 未公布 MMMU-Pro，Flash 的 74.05 不得记到 Pro 名下。无 AA 视觉榜行，不进位次排序。",
+  "availability": {
+   "weights": "open",
+   "repo": "Agnes-AI/Agnes-3.1-Pro",
+   "license": "Qwen Community License 1.0",
+   "downloads": 923,
+   "note": "Pro 权重非 gated；同族 Flash 为 Apache 2.0（Agnes-AI/Agnes-3.1-Flash）。Pro 的 Qwen 社区许可对 MaaS / AI 办公助手类商用有额外许可条件。"
+  },
+  "tags": [
+   "多模态",
+   "开放权重",
+   "1M 上下文",
+   "MoE"
+  ],
+  "sources": [
+   {
+    "label": "HF 模型卡（Agnes 3.1 Pro）",
+    "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+   },
+   {
+    "label": "HF 模型卡（Agnes 3.1 Flash）",
+    "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
+   }
+  ],
+  "fetched": "2027-01-03",
+  "assessed": true
+ },
+ {
+  "id": "bytedance--dreamlite2",
+  "name": "DreamLite2",
+  "org": "ByteDance",
+  "teamId": "bytedance",
+  "category": "image-gen",
+  "date": "26-12-30",
+  "released": "26-12-30",
+  "evidence": [
+   "②"
+  ],
+  "headline": "0.39B 端侧统一图像生成/编辑，开放权重但 CC BY-NC 仅非商用",
+  "verdict": "字节跳动 0.39B 混合 DiT（线性 + 全注意力）面向端侧：把文生图、单图编辑与最多 4 张参考图的多图指令编辑统一在同一模型，Mobile 四步档在 iPhone 17 Pro 上生成 1024×1024 约 1.9 秒、单图编辑约 2.8 秒（厂商自测）。官方论文/模型卡给出 GenEval 0.75、GEdit 7.40 等厂商自评分数，未见第三方榜单行；权重为 CC BY-NC 4.0 明确禁止商用，不能当可商用开源模型引用。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 / 单图或最多 4 张参考图 → 1024px 图像；支持自由手绘标注编辑（官方模型卡）"
+   },
+   {
+    "label": "规格",
+    "value": "0.39B DiT backbone + Qwen3.5-0.8B 文本编码器 + TAEF2 轻量自编码器；Base 20 步、Mobile 蒸馏 4 步（官方）"
+   },
+   {
+    "label": "能力指标（厂商自评）",
+    "value": "Base：GenEval 0.75、GenEval2 66.3、DPG 85.1、ImgEdit 4.05、GEdit 7.40；Mobile：GenEval 0.72、ImgEdit 3.83、GEdit 7.26（官方论文/模型卡）"
+   },
+   {
+    "label": "端侧速度（厂商自评）",
+    "value": "iPhone 17 Pro 1024×1024：文生图 1.926s、单图编辑 2.782s、4 参考图 5.333s（不含加载/编译/写盘，四 seed 平均）"
+   },
+   {
+    "label": "许可",
+    "value": "权重 CC BY-NC 4.0（禁止商用）；推理代码 Apache 2.0"
+   }
+  ],
+  "note": "日期取代码/权重公开日 26-12-30（HF createdAt 2026-12-30、GitHub 同日发布）；论文 arXiv:2612.12225 在 26-12-08 先行公开。Base 与 Mobile 同族合一条，Mobile 为四步蒸馏档，性能与速度均为厂商自评。无 AA 榜行，不进位次排序。",
+  "availability": {
+   "weights": "open",
+   "repo": "ByteDance/DreamLite2",
+   "license": "cc-by-nc-4.0",
+   "downloads": 0,
+   "note": "权重 CC BY-NC 4.0 禁止商用；代码 Apache 2.0；仓库分 main（Mobile）与 base 分支，支持 Python 推理与端侧部署。"
+  },
+  "tags": [
+   "端侧",
+   "图像生成",
+   "图像编辑",
+   "非商用权重"
+  ],
+  "sources": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/ByteDance/DreamLite2"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/bytedance/DreamLite2"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12225"
+   },
+   {
+    "label": "项目页",
+    "url": "https://echrao.github.io/DreamLite2/"
+   }
+  ],
+  "fetched": "2027-01-03",
+  "assessed": true
+ },
+ {
+  "id": "tencent-joi--joi-c1-avatar-turbo",
+  "name": "Joi C1-Avatar Turbo",
+  "org": "Tencent",
+  "teamId": "tencent-joi",
+  "category": "realtime",
+  "date": "26-12-29",
+  "released": "26-12-29",
+  "evidence": [
+   "②"
+  ],
+  "headline": "单卡 RTX 4090 实时流式数字人：360p→540p 29fps，开放 Turbo 权重",
+  "verdict": "腾讯 Joi 团队的实时因果流式数字人模型：输入单张肖像与语音流（可选动作提示），即可流式生成口型同步视频。官方模型卡称 Turbo 档在单张 RTX 4090 / RTX 50 系列上 360p→540p 达 29 fps，论文摘要对同一 Turbo 档写 25 fps@540p，两处口径不一致，引用须注明来源与口径。Turbo 推理代码与权重已开放，但主干权重基于 MiniMax H3 Community License，适用地域排除美国、欧盟、英国、韩国；Standard 与 Pro 档尚未发布。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "单张肖像 + 语音流 + 可选动作提示 → 实时口型同步视频（流式 WebSocket / 离线 MP4）"
+   },
+   {
+    "label": "规格",
+    "value": "Turbo 44 层 H3 LipSync backbone（W4A8）；单卡 RTX 4090 24GB 或 RTX 50 系列 ≥16GB；360p → 540p；官方模型卡 29 fps / 论文摘要 25 fps@540p"
+   },
+   {
+    "label": "许可",
+    "value": "推理代码 Apache 2.0；Turbo 主干权重 MiniMax H3 Community License（适用地域排除 EU / UK / KR / US）；可选 720p 超分权重 Apache 2.0"
+   },
+   {
+    "label": "获取",
+    "value": "HuggingFace / GitHub 开放 Turbo 权重与推理代码；Standard（H800/H100/H200，720p，25fps）与 Pro 云服务均标 Coming soon"
+   },
+   {
+    "label": "能力指标",
+    "value": "无第三方视觉榜位；速度 29fps（模型卡）与 25fps@540p（论文）均为自报，未见独立复测"
+   }
+  ],
+  "note": "日期取权重首次公开提交 26-12-29（HF createdAt 2026-12-22 为仓库创建日）；arXiv:2612.35768 于 26-12-21 首版、12-28 v2。模型卡写 Turbo 29 fps，论文摘要写 Turbo 25 fps@540p，保留两口径不合并。首批仅 Turbo；Standard 与 Pro 未发布。无第三方榜行，不进位次排序；许可地域限制须与可用性一起读。",
+  "availability": {
+   "weights": "open",
+   "repo": "tencent/Joi-C1-Avatar",
+   "license": "minimax-h3-community",
+   "downloads": 0,
+   "note": "Turbo 权重开放，但主干为 MiniMax H3 Community License，适用地域排除美国、欧盟、英国、韩国；代码 Apache 2.0；Standard/Pro 尚不可用。"
+  },
+  "tags": [
+   "实时数字人",
+   "流式生成",
+   "开放权重",
+   "单卡 4090"
+  ],
+  "sources": [
+   {
+    "label": "HF 模型卡",
+    "url": "https://huggingface.co/tencent/Joi-C1-Avatar"
+   },
+   {
+    "label": "GitHub",
+    "url": "https://github.com/Tencent/Joi-C1-Avatar"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2612.35768"
+   }
+  ],
+  "fetched": "2027-01-03",
+  "assessed": true
+ },
+ {
+  "id": "xai--grok-5-beta",
+  "name": "Grok 5 Beta",
+  "org": "xAI",
+  "teamId": "xai",
+  "category": "vision",
+  "date": "26-12-31",
+  "released": "26-12-31",
+  "evidence": [
+   "③"
+  ],
+  "headline": "1.8T 循环 Transformer：文本+图像输入、576K 上下文，定向 Beta",
+  "verdict": "xAI（现 SpaceX Super Intelligence）26-12-31 开放 Grok 5 Beta：官方称 1.8T 参数循环 Transformer、100T tokens 训练，面向编码、工程与知识工作；Beta API 文档列为文本与图像输入、文本输出，支持函数调用、结构化输出与四档推理强度，输入+输出上下文 576K。当前为申请制 Beta，API 仅限受邀企业团队，权重未开放；官方只公布工程/编码类厂商自评与通用智力指数，未有第三方视觉读数，按 ③ 记方向不写视觉分数。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 + 图像输入 → 文本；函数调用、结构化输出、四档推理强度（官方 Beta 文档）"
+   },
+   {
+    "label": "规格",
+    "value": "1.8T 循环 Transformer，100T tokens 训练（官方博客）；Beta API 上下文 576K（输入+输出），默认输出上限 128K；Beta 期 API 五折（$1 / $3 每百万 token）"
+   },
+   {
+    "label": "能力指标",
+    "value": "无第三方视觉读数；官方只给工程/编码类厂商自评；AA Intelligence Index 60 属通用智力指数，不参与视觉排名也不作 ① 视觉证据"
+   },
+   {
+    "label": "获取",
+    "value": "申请制 Beta（grok.com/grok-5-beta）；API 仅限受邀企业团队；权重未开放；1M 长上下文计划 Beta 后提供"
+   }
+  ],
+  "note": "按预览版口径收录：官方博客 26-12-31 发布、Beta 申请页与模型文档存在。视觉输入来自 Beta API 文档的文本+图像→文本口径；无 MMMU-Pro 等第三方视觉榜位，证据降 ③。AA Intelligence Index 60 为厂商引用、属通用智力指数，不写入视觉排名。",
+  "availability": {
+   "weights": "closed",
+   "note": "申请制 Beta，API 仅限受邀企业团队；权重未开放；官方称 1M 长上下文将在 Beta 结束后按 3 倍价格提供。"
+  },
+  "tags": [
+   "Beta",
+   "多模态",
+   "1.8T",
+   "576K 上下文"
+  ],
+  "sources": [
+   {
+    "label": "官方发布页",
+    "url": "https://spacexsi.com/news/grok-5"
+   },
+   {
+    "label": "Beta API 文档",
+    "url": "https://docs.grok.com/developers/grok-5-beta"
+   }
+  ],
+  "fetched": "2027-01-03",
+  "assessed": true
+ },
+ {
+  "id": "topview-ai--topview-t1",
+  "name": "Topview T1",
+  "org": "Topview AI",
+  "teamId": "topview-ai",
+  "category": "video-gen",
+  "date": "26-10-21",
+  "released": "26-10-21",
+  "evidence": [
+   "③"
+  ],
+  "headline": "自研视频模型：720p/1080p、最长 30 秒、最多 50 个参考素材",
+  "verdict": "Topview（总部新加坡）首款自研视频生成模型，官方规格为 720p/1080p、单段 4–30 秒（或自动时长）、文本/图像/多参考输入；omni-reference 最多 30 张图 + 10 段视频 + 10 段音频共 50 个素材，默认带音频，支持多语言对白与字幕。API 覆盖文生视频、图生视频与多参考。只有官方产品页、API 文档与厂商自报对比（声称 1080p 质量可比 Seedance 2.5、成本低约 62%），无第三方榜位或可复核 benchmark，按 ③ 记方向不写分数。",
+  "specs": [
+   {
+    "label": "模态",
+    "value": "文本 / 图像 / 最多 50 个图像、视频、音频参考 → 720p/1080p 有声视频，4–30 秒或自动时长（官方 API 文档）"
+   },
+   {
+    "label": "规格",
+    "value": "比例支持 16:9、9:16、1:1、4:3、3:4、21:9、adaptive；默认开启音频；多语言对白与字幕（官方产品页）"
+   },
+   {
+    "label": "价格",
+    "value": "1080p 2.2 credits/s（标价 2.75 credits/s），30 秒 1080p 标价 $6.60；API 720p 文生 $0.1733/s、1080p $0.4265/s（官方页/文档口径）"
+   },
+   {
+    "label": "获取",
+    "value": "闭源，Topview 订阅与 Platform API（平台内同时售卖其他厂商模型）；未见开放权重"
+   },
+   {
+    "label": "能力指标",
+    "value": "无第三方榜单读数；官方对比 Seedance 2.5 的「62% 更低成本 / 1080p 质量相当」为厂商自评，不作 ①"
+   }
+  ],
+  "note": "日期取官方发布日 26-10-21（官方 T1 产品页与 API 文档可核）；本次为漏收补录，无独立榜位。订阅 credits 与 API 每秒价口径不同，引用价格须写清档位。",
+  "availability": {
+   "weights": "closed",
+   "api": "Topview Platform API（text-to-video / image-to-video / omni-reference）",
+   "price": "$0.1733/s（720p T2V）起；1080p $0.4265/s（官方 API 文档）",
+   "note": "闭源，无开放权重；订阅与 API 两套计价，产品页 30 秒 1080p 标价 $6.60。"
+  },
+  "tags": [
+   "视频生成",
+   "多参考",
+   "1080p",
+   "闭源 API"
+  ],
+  "sources": [
+   {
+    "label": "Topview T1 产品页",
+    "url": "https://www.topview.ai/topview-t1"
+   },
+   {
+    "label": "Topview T1 API 文档",
+    "url": "https://platform.topview.ai/docs/models/topview/topview-t1"
+   }
+  ],
+  "fetched": "2027-01-03",
+  "assessed": true
  }
 ]
